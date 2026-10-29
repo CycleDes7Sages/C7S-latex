@@ -1,0 +1,5038 @@
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025/Homebrew)  (format=lualatex 2025.3.7)  29 JUN 2026 11:04
+ restricted system commands enabled.
+**squelette.tex
+(./squelette.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+collection.
+luaotfload | conf : Root cache directory is "/opt/homebrew/Cellar/texlive/202503
+08_1/share/texmf-var/luatex-cache/generic/names".
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/luatex/
+luaotfload/fontloader-2023-12-28.lua".
+Lua-only attribute luaotfload@noligature = 1
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
+Lua-only attribute luaotfload_color_attribute = 2
+luaotfload | conf : Root cache directory is "/opt/homebrew/Cellar/texlive/202503
+08_1/share/texmf-var/luatex-cache/generic/names".
+Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
+Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
+Inserting `luaotfload.harf.glyphstream' in `glyph_stream_provider'.
+Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
+Inserting `luaotfload.harf.finalize_hlist' in `hpack_filter'.
+Inserting `luaotfload.cleanup_files' in `wrapup_run'.
+Inserting `luaotfload.harf.finalize_unicode' in `finish_pdffile'.
+Inserting `luaotfload.glyphinfo' in `glyph_info'.
+Lua-only attribute luaotfload.letterspace_done = 3
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'.
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/memoir/memo
+ir.cls
+Document Class: memoir 2025/03/06 v3.8.3 configurable book, report, article doc
+ument class
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/xpatch/xpat
+ch.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/l3kernel/ex
+pl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/l3backend/l
+3backend-luatex.def
+File: l3backend-luatex.def 2024-05-08 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count194
+Inserting `l3color' in `luaotfload.parse_color'.
+\l__pdf_internal_box=\box52
+))
+Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/l3packages/
+xparse/xparse.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/etoolbox/et
+oolbox.sty
+Package: etoolbox 2025/02/11 v2.5l e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count195
+))
+\onelineskip=\skip49
+\lxvchars=\skip50
+\xlvchars=\skip51
+\@memcnta=\count196
+\c@@memmarkcntra=\count197
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/iftex/ift
+ex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+\trimtop=\skip52
+\trimedge=\skip53
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/memoir/mem1
+1.clo
+File: mem11.clo 2022/07/29 v0.5 memoir class 11pt size option
+luaotfload | db : Font names database loaded from /opt/homebrew/Cellar/texlive/2
+0250308_1/share/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz)
+\binding=\skip54
+\spinemargin=\skip55
+\foremargin=\skip56
+\uppermargin=\skip57
+\lowermargin=\skip58
+\headdrop=\skip59
+\normalrulethickness=\skip60
+\mem@maxheadheight=\skip61
+\mem@maxfootheight=\skip62
+\headwidth=\skip63
+\c@storedpagenumber=\count198
+\memPD=\dimen140
+\m@mabparskip=\skip64
+\thanksmarkwidth=\skip65
+\thanksmarksep=\skip66
+\droptitle=\skip67
+\c@book=\count199
+\c@part=\count266
+\c@chapter=\count267
+\c@section=\count268
+\c@subsection=\count269
+\c@subsubsection=\count270
+\c@paragraph=\count271
+\c@subparagraph=\count272
+\beforechapskip=\skip68
+\midchapskip=\skip69
+\afterchapskip=\skip70
+\chapindent=\skip71
+\bottomsectionskip=\skip72
+\secindent=\skip73
+\beforesecskip=\skip74
+\aftersecskip=\skip75
+\subsecindent=\skip76
+\beforesubsecskip=\skip77
+\aftersubsecskip=\skip78
+\subsubsecindent=\skip79
+\beforesubsubsecskip=\skip80
+\aftersubsubsecskip=\skip81
+\paraindent=\skip82
+\beforeparaskip=\skip83
+\afterparaskip=\skip84
+\subparaindent=\skip85
+\beforesubparaskip=\skip86
+\aftersubparaskip=\skip87
+\pfbreakskip=\skip88
+\c@@ppsavesec=\count273
+\c@@ppsaveapp=\count274
+\ragrparindent=\dimen141
+\everylistparindent=\dimen142
+\parsepi=\skip89
+\topsepi=\skip90
+\itemsepi=\skip91
+\parsepii=\skip92
+\topsepii=\skip93
+\topsepiii=\skip94
+\itemsepii=\skip95
+\itemsepiii=\skip96
+\partopsepii=\skip97
+\partopsepiii=\skip98
+\m@msavetopsep=\skip99
+\m@msavepartopsep=\skip100
+\@enLab=\toks17
+\abstitleskip=\skip101
+\absleftindent=\skip102
+\abs@leftindent=\dimen143
+\absrightindent=\skip103
+\absparindent=\skip104
+\absparsep=\skip105
+\c@vslineno=\count275
+\c@poemline=\count276
+\c@modulo@vs=\count277
+\c@memfvsline=\count278
+\vleftskip=\skip106
+\vrightskip=\skip107
+\stanzaskip=\skip108
+\versewidth=\skip109
+\vgap=\skip110
+\vindent=\skip111
+\vleftmargin=\dimen144
+\c@verse=\count279
+\c@chrsinstr=\count280
+\beforepoemtitleskip=\skip112
+\afterpoemtitleskip=\skip113
+\c@poem=\count281
+\beforePoemTitleskip=\skip114
+\midPoemTitleskip=\skip115
+\afterPoemTitleskip=\skip116
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/array
+.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen145
+\ar@mcellbox=\box53
+\extrarowheight=\dimen146
+\NC@list=\toks18
+\extratabsurround=\skip117
+\backup@length=\skip118
+\ar@cellbox=\box54
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/dcolu
+mn.sty
+Package: dcolumn 2023/07/08 v1.06 decimal alignment package (DPC)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/delar
+ray.sty
+Package: delarray 2014/10/28 v1.01 array delimiter package (DPC)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/tabul
+arx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen147
+\TX@old@table=\dimen148
+\TX@old@col=\dimen149
+\TX@target=\dimen150
+\TX@delta=\dimen151
+\TX@cols=\count282
+\TX@ftn=\toks19
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/booktabs/bo
+oktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen152
+\lightrulewidth=\dimen153
+\cmidrulewidth=\dimen154
+\belowrulesep=\dimen155
+\belowbottomsep=\dimen156
+\aboverulesep=\dimen157
+\abovetopsep=\dimen158
+\cmidrulesep=\dimen159
+\cmidrulekern=\dimen160
+\defaultaddspace=\dimen161
+\@cmidla=\count283
+\@cmidlb=\count284
+\@aboverulesep=\dimen162
+\@belowrulesep=\dimen163
+\@thisruleclass=\count285
+\@lastruleclass=\count286
+\@thisrulewidth=\dimen164
+)
+\ctableftskip=\skip119
+\ctabrightskip=\skip120
+\abovecolumnspenalty=\count287
+\@linestogo=\count288
+\@cellstogo=\count289
+\@cellsincolumn=\count290
+\crtok=\toks20
+\@mincolumnwidth=\dimen165
+\c@newflo@tctr=\count291
+\mem@margin@floatbox=\box55
+\@contcwidth=\skip121
+\@contindw=\skip122
+\abovecaptionskip=\skip123
+\belowcaptionskip=\skip124
+\subfloattopskip=\skip125
+\subfloatcapskip=\skip126
+\subfloatcaptopadj=\skip127
+\subfloatbottomskip=\skip128
+\subfloatlabelskip=\skip129
+\subfloatcapmargin=\dimen166
+\c@@contsubnum=\count292
+\m@mscap@capbox=\box56
+\m@mscap@fbox=\box57
+\sidecapsep=\dimen167
+\sidecapwidth=\dimen168
+\m@m@tempdima=\dimen169
+\m@mscapraise=\dimen170
+\sidecapraise=\dimen171
+\m@mscapmainwidth=\dimen172
+\m@mscaplkern=\dimen173
+\beforeepigraphskip=\skip130
+\afterepigraphskip=\skip131
+\epigraphwidth=\skip132
+\epigraphrule=\skip133
+LaTeX Info: Redefining \em on input line 7017.
+LaTeX Info: Redefining \emph on input line 7025.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/hyperref/na
+meref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/refcount/re
+fcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/ltxcmds/l
+txcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/infwarerr
+/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/gettitles
+tring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/kvoptions/k
+voptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics/ke
+yval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks21
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/kvsetkeys/k
+vsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)))
+\c@section@level=\count293
+)
+\tocentryskip=\skip134
+\tocbaseline=\skip135
+\cftparskip=\skip136
+\cftbeforebookskip=\skip137
+\cftbookindent=\dimen174
+\cftbooknumwidth=\dimen175
+\cftbeforepartskip=\skip138
+\cftpartindent=\skip139
+\cftpartnumwidth=\skip140
+\cftbeforechapterskip=\skip141
+\cftchapterindent=\skip142
+\cftchapternumwidth=\skip143
+\cftbeforesectionskip=\skip144
+\cftsectionindent=\skip145
+\cftsectionnumwidth=\skip146
+\cftbeforesubsectionskip=\skip147
+\cftsubsectionindent=\skip148
+\cftsubsectionnumwidth=\skip149
+\cftbeforesubsubsectionskip=\skip150
+\cftsubsubsectionindent=\skip151
+\cftsubsubsectionnumwidth=\skip152
+\cftbeforeparagraphskip=\skip153
+\cftparagraphindent=\skip154
+\cftparagraphnumwidth=\skip155
+\cftbeforesubparagraphskip=\skip156
+\cftsubparagraphindent=\skip157
+\cftsubparagraphnumwidth=\skip158
+\prechapterprecisshift=\dimen176
+\c@maxsecnumdepth=\count294
+\bibindent=\dimen177
+\bibitemsep=\skip159
+\indexcolsep=\skip160
+\indexrule=\skip161
+\indexmarkstyle=\toks22
+\@indexbox=\insert252
+LaTeX Info: Redefining \raggedbottom on input line 8107.
+LaTeX Info: Redefining \flushbottom on input line 8111.
+\glossarycolsep=\dimen178
+\glossaryrule=\dimen179
+\sideparvshift=\skip162
+\sideins=\insert251
+\sidebartopsep=\skip163
+\sidebarhsep=\skip164
+\sidebarvsep=\skip165
+\sidebarwidth=\skip166
+\footmarkwidth=\skip167
+\footmarksep=\skip168
+\footparindent=\skip169
+\footinsdim=\skip170
+\footinsv@r=\insert250
+\@mpfootinsv@r=\insert249
+\m@m@k=\count295
+\m@m@h=\dimen180
+\m@mipn@skip=\skip171
+\sidefootins=\insert248
+\sidefootadjust=\skip172
+\sidefootheight=\skip173
+\sidefoothsep=\skip174
+\sidefootvsep=\skip175
+\sidefootwidth=\skip176
+\m@mdownsf=\skip177
+\c@sidefootnote=\count296
+\sidefootmarkwidth=\skip178
+\sidefootmarksep=\skip179
+\sidefootparindent=\skip180
+\c@pagenote=\count297
+\c@pagenoteshadow=\count298
+\mem@pn@lastkern=\skip181
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/verba
+tim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks23
+\verbatim@line=\toks24
+\verbatim@in@stream=\read2
+)
+\verbatimindent=\skip182
+\verbatim@out=\write3
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/base/shortv
+rb.sty
+Package: shortvrb 2024/10/23 v3.0q Standard LaTeX documentation package V3 (FMi
+)
+)
+\bvboxsep=\skip183
+\c@memfbvline=\count299
+\c@bvlinectr=\count300
+\bvnumlength=\skip184
+\fb@frw=\dimen181
+\fb@frh=\dimen182
+\FrameRule=\dimen183
+\FrameSep=\dimen184
+\c@cp@cntr=\count301
+\c@ism@mctr=\count302
+\c@xsm@mctr=\count303
+\c@csm@mctr=\count304
+\c@ksm@mctr=\count305
+\c@xksm@mctr=\count306
+\c@cksm@mctr=\count307
+\c@msm@mctr=\count308
+\c@xmsm@mctr=\count309
+\c@cmsm@mctr=\count310
+\c@bsm@mctr=\count311
+\c@workm@mctr=\count312
+\c@sheetsequence=\count313
+\c@lastsheet=\count314
+\c@lastpage=\count315
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/textcase/te
+xtcase.sty
+Package: textcase 2025/02/16 v1.05 Text only upper/lower case changing (DPC)
+Package textcase Info: Defining Legacy names on input line 20.
+)
+\c@figure=\count316
+\c@lofdepth=\count317
+\cftbeforefigureskip=\skip185
+\cftfigureindent=\skip186
+\cftfigurenumwidth=\skip187
+\c@table=\count318
+\c@lotdepth=\count319
+\cftbeforetableskip=\skip188
+\cfttableindent=\skip189
+\cfttablenumwidth=\skip190
+Package abstract [2008/07/23] emulated by memoir.
+Package appendix [2008/07/23] emulated by memoir.
+Package ccaption [2008/07/23] emulated by memoir.
+Package changepage [2008/07/23] emulated by memoir.
+Package chngcntr [2008/07/23] emulated by memoir.
+Package chngpage [2008/07/23] emulated by memoir.
+Package crop emulated by memoir.
+Package enumerate [2008/07/23] emulated by memoir.
+Package epigraph [2008/07/23] emulated by memoir.
+Package ifmtarg [2008/07/23] emulated by memoir.
+Package index [2008/07/23] emulated by memoir.
+Package makeidx [2008/07/23] emulated by memoir.
+Package moreverb [2008/07/23] emulated by memoir.
+Package needspace [2008/07/23] emulated by memoir.
+Package newfile [2008/07/23] emulated by memoir.
+Package nextpage [2008/07/23] emulated by memoir.
+Package pagenote [2008/07/23] emulated by memoir.
+Package parskip [2008/07/23] emulated by memoir.
+Package patchcmd [2008/07/23] emulated by memoir.
+Package setspace [2008/07/23] emulated by memoir.
+Package showidx [2008/07/23] emulated by memoir.
+Package titleref [2008/07/23] emulated by memoir.
+Package titling [2008/07/23] emulated by memoir.
+Package tocbibind [2008/07/23] emulated by memoir.
+Package tocloft [2008/07/23] emulated by memoir.
+Package tocvsec2 [2008/07/23] emulated by memoir.
+Package verse [2008/07/23] emulated by memoir.
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/fontspec/fo
+ntspec.sty
+Package: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+Lua module: fontspec 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaTeX
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/fontspec/fo
+ntspec-luatex.sty
+Package: fontspec-luatex 2024/05/11 v2.9e Font selection for XeLaTeX and LuaLaT
+eX
+\l__fontspec_script_int=\count320
+\l__fontspec_language_int=\count321
+\l__fontspec_strnum_int=\count322
+\l__fontspec_tmp_int=\count323
+\l__fontspec_tmpa_int=\count324
+\l__fontspec_tmpb_int=\count325
+\l__fontspec_tmpc_int=\count326
+\l__fontspec_em_int=\count327
+\l__fontspec_emdef_int=\count328
+\l__fontspec_strong_int=\count329
+\l__fontspec_strongdef_int=\count330
+\l__fontspec_tmpa_dim=\dimen185
+\l__fontspec_tmpb_dim=\dimen186
+\l__fontspec_tmpc_dim=\dimen187
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/base/fonten
+c.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/fontspec/fo
+ntspec.cfg)))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/polyglossia
+/polyglossia.sty
+Package: polyglossia 2025/01/31 v2.4 Modern multilingual typesetting with XeLaT
+eX and LuaLaTeX
+Lua module: polyglossia 2013/05/11 v1.3 Polyglossia
+\l_xpg_alias_keyvals_int=\count331
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/polyglossia
+/gloss-latex.ldf
+File: gloss-latex.ldf polyglossia: module for default language
+)
+
+Package polyglossia Info: Setting LuaTeX font renderer to Harfbuzz
+
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/polyglossia
+/gloss-french.ldf
+File: gloss-french.ldf polyglossia: module for French
+Module polyglossia Info: Language data for french
+(polyglossia)            hyphenation	
+(polyglossia)            lefthyphenmin	2
+(polyglossia)            loader	loadhyph-fr.tex
+(polyglossia)            patterns	hyph-fr.pat.txt
+(polyglossia)            righthyphenmin	2
+(polyglossia)            synonyms	patois,francais on input line 17
+Module polyglossia Info: Language french was not yet loaded; created with id 2 o
+n input line 17
+Lua-only attribute polyglossia_punct = 4
+Inserting `polyglossia-punct.process' in `pre_shaping_filter'.)
+
+Package polyglossia Info: Default language is french
+
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/multi
+col.sty
+Package: multicol 2024/09/14 v1.9i multicolumn formatting (FMi)
+\c@tracingmulticols=\count332
+\mult@box=\box58
+\multicol@leftmargin=\dimen188
+\c@unbalance=\count333
+\c@collectmore=\count334
+\doublecol@number=\count335
+\multicoltolerance=\count336
+\multicolpretolerance=\count337
+\full@width=\dimen189
+\page@free=\dimen190
+\premulticols=\dimen191
+\postmulticols=\dimen192
+\multicolsep=\skip191
+\multicolbaselineskip=\skip192
+\partial@page=\box59
+\last@line=\box60
+\mc@boxedresult=\box61
+\maxbalancingoverflow=\dimen193
+\mult@rightbox=\box62
+\mult@grightbox=\box63
+\mult@firstbox=\box64
+\mult@gfirstbox=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\@tempa=\box101
+\c@minrows=\count338
+\c@columnbadness=\count339
+\c@finalcolumnbadness=\count340
+\last@try=\dimen194
+\multicolovershoot=\dimen195
+\multicolundershoot=\dimen196
+\mult@nat@firstbox=\box102
+\colbreak@box=\box103
+\mc@col@check@num=\count341
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tools/longt
+able.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip193
+\LTright=\skip194
+\LTpre=\skip195
+\LTpost=\skip196
+\LTchunksize=\count342
+\LTcapwidth=\dimen197
+\LT@head=\box104
+\LT@firsthead=\box105
+\LT@foot=\box106
+\LT@lastfoot=\box107
+\LT@gbox=\box108
+\LT@cols=\count343
+\LT@rows=\count344
+\c@LT@tables=\count345
+\c@LT@chunks=\count346
+\LT@p@ftn=\toks25
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/shorttoc/sh
+orttoc.sty
+Package: shorttoc 2002/08/20 v1.3 Short table of contents (JPFD)
+)
+luaotfload | cache : Lookup cache loaded from /opt/homebrew/Cellar/texlive/20250
+308_1/share/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
+
+Package fontspec Warning: 
+(fontspec)                Input mapping not supported in LuaTeX.
+(fontspec)                 Use "Ligatures=TeX" instead of "Mapping=tex-text".
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'LinuxLibertineO(0)' created for font
+(fontspec)             'Linux Libertine O' with options
+(fontspec)             [Renderer=Harfbuzz,Ligatures=TeX,Mapping=tex-text].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"name:Linux
+(fontspec)             Libertine O:mode=harf;script=latn;language=dflt;+tlig;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"name:Linux
+(fontspec)             Libertine
+(fontspec)             O:mode=harf;script=latn;language=dflt;+tlig;+smcp;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"name:Linux
+(fontspec)             Libertine
+(fontspec)             O/B:mode=harf;script=latn;language=dflt;+tlig;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"name:Linux Libertine
+(fontspec)             O/B:mode=harf;script=latn;language=dflt;+tlig;+smcp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"name:Linux
+(fontspec)             Libertine
+(fontspec)             O/I:mode=harf;script=latn;language=dflt;+tlig;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"name:Linux Libertine
+(fontspec)             O/I:mode=harf;script=latn;language=dflt;+tlig;+smcp;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"name:Linux
+(fontspec)             Libertine
+(fontspec)             O/BI:mode=harf;script=latn;language=dflt;+tlig;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"name:Linux Libertine
+(fontspec)             O/BI:mode=harf;script=latn;language=dflt;+tlig;+smcp;"
+
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics/gr
+aphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics/gr
+aphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics/tr
+ig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics-cf
+g/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: luatex.def on input line 106.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics-de
+f/luatex.def
+File: luatex.def 2024/04/13 v1.2e Graphics/color driver for luatex
+))
+\Gin@req@height=\dimen198
+\Gin@req@width=\dimen199
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/microtype/m
+icrotype.sty
+Package: microtype 2025/02/11 v3.2a Micro-typographical refinements (RS)
+\MT@toks=\toks26
+\MT@tempbox=\box109
+\MT@count=\count347
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1087.
+LaTeX Info: Redefining \leftprotrusion on input line 1088.
+\MT@prot@toks=\toks27
+LaTeX Info: Redefining \rightprotrusion on input line 1107.
+LaTeX Info: Redefining \textls on input line 1449.
+\MT@outer@kern=\dimen256
+LaTeX Info: Redefining \microtypecontext on input line 2053.
+LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
+\MT@listname@count=\count348
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/microtype/m
+icrotype-luatex.def
+File: microtype-luatex.def 2025/02/11 v3.2a Definitions specific to luatex (RS)
+
+Lua module: microtype 2025/02/11 v3.2a microtype module.
+Module microtype Info: overwriting function `keepligature' on input line 63
+LaTeX Info: Redefining \lsstyle on input line 779.
+LaTeX Info: Redefining \lslig on input line 779.
+\MT@outer@space=\skip197
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/microtype/m
+icrotype.cfg
+File: microtype.cfg 2025/02/11 v3.2a microtype main configuration file (RS)
+)
+LaTeX Info: Redefining \microtypesetup on input line 3065.
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/lettrine/le
+ttrine.sty
+File: lettrine.sty 2025-01-30 v2.80 (Daniel Flipo)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/l3packages/
+xfp/xfp.sty
+Package: xfp 2024-08-16 L3 Floating point unit
+)
+\c@DefaultLines=\count349
+\c@DefaultDepth=\count350
+\DefaultFindent=\dimen257
+\DefaultNindent=\dimen258
+\DefaultSlope=\dimen259
+\DiscardVskip=\dimen260
+\L@lettrine=\box110
+\L@lbox=\box111
+\L@tbox=\box112
+\c@L@lines=\count351
+\c@L@depth=\count352
+\L@Pindent=\dimen261
+\L@Findent=\dimen262
+\L@Nindent=\dimen263
+\L@lraise=\dimen264
+\L@first=\dimen265
+\L@next=\dimen266
+\L@slope=\dimen267
+\L@height=\dimen268
+\L@novskip=\dimen269
+\L@target@ht=\dimen270
+\L@target@dp=\dimen271
+\L@target@tht=\dimen272
+\LettrineWidth=\dimen273
+\LettrineHeight=\dimen274
+\LettrineDepth=\dimen275
+\L@finalht=\dimen276
+\L@finaldp=\dimen277
+
+Loading lettrine.cfg
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/lettrine/le
+ttrine.cfg)
+\Lettrine@tweaks=\toks28
+\Llist@everypar=\toks29
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/geometry/ge
+ometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/iftex/ifv
+tex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count353
+\Gm@cntv=\count354
+\c@Gm@tempcnt=\count355
+\Gm@bindingoffset=\dimen278
+\Gm@wd@mp=\dimen279
+\Gm@odd@mp=\dimen280
+\Gm@even@mp=\dimen281
+\Gm@layoutwidth=\dimen282
+\Gm@layoutheight=\dimen283
+\Gm@layouthoffset=\dimen284
+\Gm@layoutvoffset=\dimen285
+\Gm@dimlist=\toks30
+
+
+Package geometry Warning: Over-specification in `h'-direction.
+    `width' (270.30118pt) is ignored.
+
+
+Package geometry Warning: Over-specification in `v'-direction.
+    `height' (435.32716pt) is ignored.
+
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/reledmac/re
+ledmac.sty
+Package: reledmac 2025/01/07 v2.40.2 typesetting critical editions
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/xargs/xargs
+.sty
+Package: xargs 2008/03/22 v1.1  extended macro definitions  (mpg)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/xkeyval/xke
+yval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/xkeyval/x
+keyval.tex
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/xkeyval/x
+kvutils.tex
+\XKV@toks=\toks31
+\XKV@tempa@toks=\toks32
+)
+\XKV@depth=\count356
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+\xargs@max=\count357
+\xargs@toksa=\toks33
+\xargs@toksb=\toks34
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/bigfoot/suf
+fix.sty
+Package: suffix 2006/07/15 1.5a Variant command support
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/xstring/x
+string.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/xstring/x
+string.tex
+\xs_counta=\count358
+\xs_countb=\count359
+)
+Package: xstring 2023/08/22 v1.86 String manipulations (CT)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/iftex/ifl
+uatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/ragged2e/ra
+gged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip198
+\RaggedLeftLeftskip=\skip199
+\RaggedRightLeftskip=\skip256
+\CenteringRightskip=\skip257
+\RaggedLeftRightskip=\skip258
+\RaggedRightRightskip=\skip259
+\CenteringParfillskip=\skip260
+\RaggedLeftParfillskip=\skip261
+\RaggedRightParfillskip=\skip262
+\JustifyingParfillskip=\skip263
+\CenteringParindent=\skip264
+\RaggedLeftParindent=\skip265
+\RaggedRightParindent=\skip266
+\JustifyingParindent=\skip267
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/iftex/ifx
+etex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+)
+\@l@dtempcnta=\count360
+\@l@dtempcntb=\count361
+\l@dnumpstartsL=\count362
+\section@num=\count363
+\pausenumbering@page@num=\count364
+\led@toksa=\toks35
+\led@toksb=\toks36
+\line@margin=\count365
+\line@margin@columns=\count366
+\c@firstlinenum=\count367
+\c@linenumincrement=\count368
+\c@firstsublinenum=\count369
+\c@sublinenumincrement=\count370
+\lock@disp=\count371
+\sublock@disp=\count372
+\linenumsep=\skip268
+\line@num=\count373
+\subline@num=\count374
+\absline@num=\count375
+\@lock=\count376
+\sub@lock=\count377
+\page@num=\count378
+\endpage@num=\count379
+\endline@num=\count380
+\endsubline@num=\count381
+\this@section@page@num=\count382
+\@inputcheck=\read3
+\last@page@num=\count383
+\this@section@last@page@num=\count384
+\insert@count=\count385
+\linenum@out=\write4
+\@this@c@page=\count386
+\@edtext@level=\count387
+\c@edtext=\count388
+\edtext@notes=\count389
+\edtext@notes@start=\count390
+\raw@text=\box113
+\num@lines=\count391
+\one@line=\box114
+\par@line=\count392
+\pstarts@typeset@L=\count393
+\pstarts@read@L=\count394
+\c@pstart=\count395
+\ballast@count=\count396
+\c@ballast=\count397
+\@k=\count398
+\@h=\dimen286
+\printlines@count=\count399
+\old@hsize=\dimen287
+\Afootins=\insert247
+\mpAfootins=\insert246
+\Aprevpage@num=\count400
+\Aprevpage@numR=\count401
+\footinsA=\insert245
+\mpfootinsA=\insert244
+\c@footnoteA=\count402
+\footnoteA@reading=\count403
+\footnoteA@series=\count404
+\prevpageA@num=\count405
+\prevpageA@numR=\count406
+\footnoteA@parafootsepX=\count407
+\l@d@Aend=\write5
+\Aend@bysection=\count408
+\Bfootins=\insert243
+\mpBfootins=\insert242
+\Bprevpage@num=\count409
+\Bprevpage@numR=\count410
+\footinsB=\insert241
+\mpfootinsB=\insert240
+\c@footnoteB=\count411
+\footnoteB@reading=\count412
+\footnoteB@series=\count413
+\prevpageB@num=\count414
+\prevpageB@numR=\count415
+\footnoteB@parafootsepX=\count416
+\l@d@Bend=\write6
+\Bend@bysection=\count417
+\Cfootins=\insert239
+\mpCfootins=\insert238
+\Cprevpage@num=\count418
+\Cprevpage@numR=\count419
+\footinsC=\insert237
+\mpfootinsC=\insert236
+\c@footnoteC=\count420
+\footnoteC@reading=\count421
+\footnoteC@series=\count422
+\prevpageC@num=\count423
+\prevpageC@numR=\count424
+\footnoteC@parafootsepX=\count425
+\l@d@Cend=\write7
+\Cend@bysection=\count426
+\Dfootins=\insert235
+\mpDfootins=\insert234
+\Dprevpage@num=\count427
+\Dprevpage@numR=\count428
+\footinsD=\insert233
+\mpfootinsD=\insert232
+\c@footnoteD=\count429
+\footnoteD@reading=\count430
+\footnoteD@series=\count431
+\prevpageD@num=\count432
+\prevpageD@numR=\count433
+\footnoteD@parafootsepX=\count434
+\l@d@Dend=\write8
+\Dend@bysection=\count435
+\Efootins=\insert231
+\mpEfootins=\insert230
+\Eprevpage@num=\count436
+\Eprevpage@numR=\count437
+\footinsE=\insert229
+\mpfootinsE=\insert228
+\c@footnoteE=\count438
+\footnoteE@reading=\count439
+\footnoteE@series=\count440
+\prevpageE@num=\count441
+\prevpageE@numR=\count442
+\footnoteE@parafootsepX=\count443
+\l@d@Eend=\write9
+\Eend@bysection=\count444
+\c@par@page=\count445
+\c@line=\count446
+\c@subline=\count447
+\c@absline=\count448
+\sidenote@margin=\count449
+\l@dlp@rbox=\box115
+\l@drp@rbox=\box116
+\ledlsnotewidth=\dimen288
+\ledrsnotewidth=\dimen289
+\ledlsnotesep=\dimen290
+\ledrsnotesep=\dimen291
+\c@labidx=\count450
+\c@pageline=\count451
+\@edindex@fornote@=\count452
+\stanza@count=\count453
+\stanzaindentbase=\skip269
+\c@stanzaindentsrepetition=\count454
+\c@startstanzaindentsrepetition=\count455
+\stanza@modulo=\count456
+\c@stanza=\count457
+\@emptytoks=\toks37
+\l@denvbody=\toks38
+\l@dampcount=\count458
+\l@dcolcount=\count459
+\hilfsbox=\box117
+\hilfsskip=\skip270
+\Hilfsbox=\box118
+\hilfscount=\count460
+\dcoli=\dimen292
+\dcolii=\dimen293
+\dcoliii=\dimen294
+\dcoliv=\dimen295
+\dcolv=\dimen296
+\dcolvi=\dimen297
+\dcolvii=\dimen298
+\dcolviii=\dimen299
+\dcolix=\dimen300
+\dcolx=\dimen301
+\dcolxi=\dimen302
+\dcolxii=\dimen303
+\dcolxiii=\dimen304
+\dcolxiv=\dimen305
+\dcolxv=\dimen306
+\dcolxvi=\dimen307
+\dcolxvii=\dimen308
+\dcolxviii=\dimen309
+\dcolxix=\dimen310
+\dcolxx=\dimen311
+\dcolxxi=\dimen312
+\dcolxxii=\dimen313
+\dcolxxiii=\dimen314
+\dcolxxiv=\dimen315
+\dcolxxv=\dimen316
+\dcolxxvi=\dimen317
+\dcolxxvii=\dimen318
+\dcolxxviii=\dimen319
+\dcolxxix=\dimen320
+\dcolxxx=\dimen321
+\dcolerr=\dimen322
+\edtabcolsep=\skip271
+\edfilldimen=\dimen323
+\c@addcolcount=\count461
+\HILFSskip=\skip272
+\Hilfsskip=\skip273
+\tabhilfbox=\box119
+\tabHilfbox=\box120
+\eled@sectioning@out=\write10
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+colorbox.sty
+Package: tcolorbox 2024/10/22 version 6.4.1 text color boxes
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/fronten
+dlayer/tikz.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/basicla
+yer/pgf.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/utiliti
+es/pgfrcs.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgfutil-common.tex
+\pgfutil@everybye=\toks39
+\pgfutil@tempdima=\dimen324
+\pgfutil@tempdimb=\dimen325
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgfutil-latex.def
+\pgfutil@abb=\box121
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgfrcs.code.tex
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/pgf.r
+evision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/basicla
+yer/pgfcore.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/systeml
+ayer/pgfsys.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/syste
+mlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks40
+\pgfkeys@temptoks=\toks41
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks42
+))
+\pgf@x=\dimen326
+\pgf@y=\dimen327
+\pgf@xa=\dimen328
+\pgf@ya=\dimen329
+\pgf@xb=\dimen330
+\pgf@yb=\dimen331
+\pgf@xc=\dimen332
+\pgf@yc=\dimen333
+\pgf@xd=\dimen334
+\pgf@yd=\dimen335
+\w@pgf@writea=\write11
+\r@pgf@reada=\read4
+\c@pgf@counta=\count462
+\c@pgf@countb=\count463
+\c@pgf@countc=\count464
+\c@pgf@countd=\count465
+\t@pgf@toka=\toks43
+\t@pgf@tokb=\toks44
+\t@pgf@tokc=\toks45
+\pgf@sys@id@count=\count466
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/syste
+mlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-luatex.def
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/syste
+mlayer/pgfsys-luatex.def
+File: pgfsys-luatex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/syste
+mlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/syste
+mlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count467
+\pgfsyssoftpath@bigbuffer@items=\count468
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/syste
+mlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/xcolor/xcol
+or.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics-cf
+g/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: luatex.def on input line 274.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/graphics/ma
+thcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmath.code.tex
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathutil.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathparser.code.tex
+\pgfmath@dimen=\dimen336
+\pgfmath@count=\count469
+\pgfmath@box=\box122
+\pgfmath@toks=\toks46
+\pgfmath@stack@operand=\toks47
+\pgfmath@stack@operation=\toks48
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.basic.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.trigonometric.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.random.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.comparison.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.base.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.round.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.misc.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfunctions.integerarithmetics.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathcalc.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count470
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfint.code.tex)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen337
+\pgf@picmaxx=\dimen338
+\pgf@picminy=\dimen339
+\pgf@picmaxy=\dimen340
+\pgf@pathminx=\dimen341
+\pgf@pathmaxx=\dimen342
+\pgf@pathminy=\dimen343
+\pgf@pathmaxy=\dimen344
+\pgf@xx=\dimen345
+\pgf@xy=\dimen346
+\pgf@yx=\dimen347
+\pgf@yy=\dimen348
+\pgf@zx=\dimen349
+\pgf@zy=\dimen350
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen351
+\pgf@path@lasty=\dimen352
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen353
+\pgf@shorten@start@additional=\dimen354
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box123
+\pgf@hbox=\box124
+\pgf@layerbox@main=\box125
+\pgf@picture@serial@count=\count471
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen355
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen356
+\pgf@pt@y=\dimen357
+\pgf@pt@temp=\dimen358
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen359
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen360
+\pgf@sys@shading@range@num=\count472
+\pgf@shadingcount=\count473
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box126
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/basic
+layer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/modul
+es/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box127
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/modul
+es/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/compati
+bility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen361
+\pgf@nodesepend=\dimen362
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/compati
+bility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/utiliti
+es/pgffor.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/utiliti
+es/pgfkeys.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgfkeys.code.tex))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pgf/math/pg
+fmath.sty
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/math/
+pgfmath.code.tex))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/utili
+ties/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen363
+\pgffor@skip=\dimen364
+\pgffor@stack=\toks49
+\pgffor@toks=\toks50
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/front
+endlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/libra
+ries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count474
+\pgfplotmarksize=\dimen365
+)
+\tikz@lastx=\dimen366
+\tikz@lasty=\dimen367
+\tikz@lastxsaved=\dimen368
+\tikz@lastysaved=\dimen369
+\tikz@lastmovetox=\dimen370
+\tikz@lastmovetoy=\dimen371
+\tikzleveldistance=\dimen372
+\tikzsiblingdistance=\dimen373
+\tikz@figbox=\box128
+\tikz@figbox@bg=\box129
+\tikz@tempbox=\box130
+\tikz@tempbox@bg=\box131
+\tikztreelevel=\count475
+\tikznumberofchildren=\count476
+\tikznumberofcurrentchild=\count477
+\tikz@fig@count=\count478
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/modul
+es/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count479
+\pgfmatrixcurrentcolumn=\count480
+\pgf@matrix@numberofcolumns=\count481
+)
+\tikz@expandcount=\count482
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/front
+endlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/environ/env
+iron.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/trimspaces/
+trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)
+\@envbody=\toks51
+)
+\tcb@titlebox=\box132
+\tcb@upperbox=\box133
+\tcb@lowerbox=\box134
+\tcb@phantombox=\box135
+\c@tcbbreakpart=\count483
+\c@tcblayer=\count484
+\c@tcolorbox@number=\count485
+\l__tcobox_tmpa_box=\box136
+\l__tcobox_tmpa_dim=\dimen374
+\tcb@temp=\box137
+\tcb@temp=\box138
+\tcb@temp=\box139
+\tcb@temp=\box140
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbraster.code.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '6.4.1'
+\c@tcbrastercolumn=\count486
+\c@tcbrasterrow=\count487
+\c@tcbrasternum=\count488
+\c@tcbraster=\count489
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tikzfill/ti
+kzfill.image.sty
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tikzfill/ti
+kzfill-common.sty
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tikzfill/ti
+kzlibraryfill.image.code.tex
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box141
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.4.1'
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/pdfcol/pdfc
+ol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+)
+Package pdfcol Info: New color stack `tcb@breakable' = 1 on input line 23.
+\tcb@testbox=\box142
+\tcb@totalupperbox=\box143
+\tcb@totallowerbox=\box144
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbhooks.code.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '6.4.1'
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/amsmath/ams
+math.sty
+Package: amsmath 2024/11/05 v2.17t AMS math features
+\@mathmargin=\skip274
+
+For additional information on amsmath, use the `?' option.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/amsmath/ams
+text.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/amsmath/ams
+gen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks52
+\ex@=\dimen375
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/amsmath/ams
+bsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen376
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/amsmath/ams
+opn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count490
+LaTeX Info: Redefining \frac on input line 235.
+\uproot@=\count491
+\leftroot@=\count492
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count493
+\DOTSCASE@=\count494
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box145
+\strutbox@=\box146
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen377
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count495
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count496
+\dotsspace@=\muskip17
+\c@parentequation=\count497
+\dspbrk@lvl=\count498
+\tag@help=\toks53
+\row@=\count499
+\column@=\count500
+\maxfields@=\count501
+\andhelp@=\toks54
+\eqnshift@=\dimen378
+\alignsep@=\dimen379
+\tagshift@=\dimen380
+\tagwidth@=\dimen381
+\totwidth@=\dimen382
+\lineht@=\dimen383
+\@envbody=\toks55
+\multlinegap=\skip275
+\multlinetaggap=\skip276
+\mathdisplay@stack=\toks56
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '6.4.1'
+\tcbfitdim=\dimen384
+\tcb@lowerfitdim=\dimen385
+\tcb@upperfitdim=\dimen386
+\tcb@cur@hbadness=\count502
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cblistingsutf8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/listings/li
+stings.sty
+\lst@mode=\count503
+\lst@gtempboxa=\box147
+\lst@token=\toks57
+\lst@length=\count504
+\lst@currlwidth=\dimen387
+\lst@column=\count505
+\lst@pos=\count506
+\lst@lostspace=\dimen388
+\lst@width=\dimen389
+\lst@newlines=\count507
+\lst@lineno=\count508
+\lst@maxwidth=\dimen390
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/listings/ls
+tpatch.sty
+File: lstpatch.sty 2024/09/23 1.10c (Carsten Heinz)
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/listings/ls
+tmisc.sty
+File: lstmisc.sty 2024/09/23 1.10c (Carsten Heinz)
+\c@lstnumber=\count509
+\lst@skipnumbers=\count510
+\lst@framebox=\box148
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/listings/li
+stings.cfg
+File: listings.cfg 2024/09/23 1.10c listings configuration
+))
+Package: listings 2024/09/23 1.10c (Carsten Heinz)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cblistingscore.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '6.4.1'
+)
+\c@tcblisting=\count511
+))
+Package tcolorbox Info: Library `listingsutf8' is compatible with pdftex only. 
+Library `listings` is loaded instead. on input line 29.
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '6.4.1'
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbmagazine.code.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '6.4.1'
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbvignette.code.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '6.4.1'
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/front
+endlayer/tikz/libraries/tikzlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/generic/pgf/libra
+ries/pgflibraryfadings.code.tex
+File: pgflibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/tcolorbox/t
+cbposter.code.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '6.4.1'
+))
+
+LaTeX Warning: Unused global option(s):
+    [book].
+
+(./squelette.aux)
+\openout1 = squelette.aux
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 187.
+LaTeX Font Info:    ... okay on input line 187.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup4
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 187.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 187.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 187.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 187.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 187.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 187.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 187.
+LaTeX Font Info:    Redeclaring math accent \check on input line 187.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 187.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 187.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 187.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 187.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 187.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 187.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/LinuxLibertineO(0)/m/n on input line
+ 187.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 187.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/LinuxLibertineO(0)/m/n on input lin
+e 187.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/LinuxLibertineO(0)/m/n --> TU/LinuxLibertineO(0)/m/n
+ on input line 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/LinuxLibertineO(0)/m/it on input li
+ne 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/LinuxLibertineO(0)/b/n on input lin
+e 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 187.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/LinuxLibertineO(0)/m/n --> TU/LinuxLibertineO(0)/b/n
+ on input line 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/LinuxLibertineO(0)/b/it on input l
+ine 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 187.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 187.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/context/base/mkii
+/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count512
+\scratchdimen=\dimen391
+\scratchbox=\box149
+\nofMPsegments=\count513
+\nofMParguments=\count514
+\everyMPshowfont=\toks58
+\MPscratchCnt=\count515
+\MPscratchDim=\dimen392
+\MPnumerator=\count516
+\makeMPintoPDFobject=\count517
+\everyMPtoPDFconversion=\toks59
+)
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/epstopdf-pk
+g/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/latexconfig
+/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+Package microtype Info: Patching ((r)e)ledmac to enable character protrusion.
+LaTeX Info: Redefining \microtypecontext on input line 187.
+Package microtype Info: Applying patch `item' on input line 187.
+Package microtype Info: Applying patch `toc' on input line 187.
+Package microtype Info: Applying patch `eqnum' on input line 187.
+Package microtype Info: Applying patch `footnote' on input line 187.
+Package microtype Info: Applying patch `verbatim' on input line 187.
+LaTeX Info: Redefining \microtypesetup on input line 187.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+LaTeX Info: Redefining \showhyphens on input line 187.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of spacing.
+Package microtype Info: No adjustment of kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `LinuxLibertineO' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+
+Package geometry Warning: Wrong driver setting: `xetex'; trying `pdftex' driver
+.
+
+*geometry* detected driver: pdftex
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/base/atbegs
+hi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <custom>
+* layout(width,height): (398.33858pt,634.49644pt)
+* layoutoffset:(h,v)=(99.58464pt,105.27519pt)
+* modes: twoside showcrop 
+* h-part:(L,W,R)=(59.75078pt, 253.22954pt, 85.35826pt)
+* v-part:(T,H,B)=(95.60127pt, 425.08415pt, 113.81102pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=253.22954pt
+* \textheight=425.08415pt
+* \oddsidemargin=87.06543pt
+* \evensidemargin=112.67291pt
+* \topmargin=106.47066pt
+* \headheight=13.6pt
+* \headsep=8.53581pt
+* \topskip=11.0pt
+* \footskip=27.46295pt
+* \marginparwidth=111.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=12.0pt plus 4.0pt minus 4.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\c@lstlisting=\count518
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <custom>
+* layout(width,height): (441.01772pt,668.63976pt)
+* layoutoffset:(h,v)=(78.24507pt,88.20354pt)
+* modes: twoside showcrop 
+* h-part:(L,W,R)=(61.17342pt, 318.67088pt, 61.17342pt)
+* v-part:(T,H,B)=(80.23758pt, 524.38348pt, 64.01869pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=318.67088pt
+* \textheight=524.38348pt
+* \oddsidemargin=67.1485pt
+* \evensidemargin=67.1485pt
+* \topmargin=74.03531pt
+* \headheight=13.6pt
+* \headsep=8.53581pt
+* \topskip=11.0pt
+* \footskip=27.46295pt
+* \marginparwidth=111.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=12.0pt plus 4.0pt minus 4.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ (./livreCourant.tex Section 1 (./squelette.1)
+\openout4 = squelette.1
+
+\openout5 = squelette.Aend
+
+\openout6 = squelette.Bend
+
+\openout7 = squelette.Cend
+
+\openout8 = squelette.Dend
+
+\openout9 = squelette.Eend
+ (./squelette.eledsec1)
+\openout10 = squelette.eledsec1
+
+(/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/tex/latex/microtype/m
+t-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+
+[1{/opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/fonts/map/pdftex/upd
+map/pdftex.map}
+
+
+
+]
+
+[2]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 3 on input line 10.
+
+
+
+[3]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 4 on input line 11.
+
+
+
+[4]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 5 on input line 12.
+
+
+
+[5]
+
+[6]
+
+[7]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 8 on input line 15.
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 8 on input line 16.
+
+
+
+[8]
+
+[9]
+Underfull \vbox (badness 5359) has occurred while \output is active []
+
+
+
+[10]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 11 on input line 19.
+
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 11 on input line 20.
+
+
+
+[11]
+
+[12]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 13 on input line 24.
+
+
+
+[13]
+
+[14]
+
+[15]
+
+[16]
+
+[17
+
+] Section 2 (./squelette.2) (./squelette.eledsec2)
+\openout10 = squelette.eledsec2
+
+
+[18
+
+
+\openout4 = squelette.2
+]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 19 on input line 38.
+
+
+
+[19]
+
+[20]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 21 on input line 39.
+
+
+
+[21]
+
+[22]
+
+[23]
+
+[24]
+
+[25]
+
+[26]
+
+[27]
+
+[28]
+
+[29]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 31 on input line 45.
+
+
+
+[30]
+
+[31]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 32 on input line 48.
+
+
+
+[32]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 34 on input line 49.
+
+
+
+[33]
+
+[34] Section 3 (./squelette.3) (./squelette.eledsec3)
+\openout10 = squelette.eledsec3
+
+
+[35
+
+
+\openout4 = squelette.3
+]
+
+[36]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 37 on input line 63.
+
+
+
+[37]
+
+[38]
+
+[39]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 40 on input line 67.
+
+
+
+[40]
+
+[41]
+
+[42]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 43 on input line 71.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 44 on input line 72.
+
+
+
+[43]
+
+[44]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 46 on input line 74.
+
+
+
+[45]
+
+[46]
+
+[47]
+
+[48]
+
+[49]
+
+[50]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 51 on input line 79.
+
+
+
+[51]
+
+[52]
+
+[53]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 54 on input line 83.
+
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 54 on input line 84.
+
+
+
+[54]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 55 on input line 85.
+
+
+
+[55]
+
+[56]
+
+[57]
+Underfull \vbox (badness 1062) has occurred while \output is active []
+
+
+
+[58]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 59 on input line 89.
+
+
+
+[59]
+
+[60]
+
+[61]
+
+[62]
+
+[63] Section 4 (./squelette.4) (./squelette.eledsec4)
+\openout10 = squelette.eledsec4
+
+
+[64
+
+
+\openout4 = squelette.4
+]
+
+[65]
+
+[66]
+
+[67]
+
+[68]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 69 on input line 107.
+
+
+
+[69]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 70 on input line 109.
+
+
+
+[70]
+
+[71]
+
+[72]
+Underfull \vbox (badness 1314) has occurred while \output is active []
+
+
+
+[73]
+
+[74]
+
+[75]
+
+[76]
+
+[77]
+
+[78]
+
+[79]
+
+[80]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 81 on input line 117.
+
+
+
+[81]
+
+[82]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 84 on input line 118.
+
+
+
+[83]
+
+Package reledmac Warning: 2 sidenotes on line 26 p. 84 on input line 120.
+
+
+
+[84]
+
+[85]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 86 on input line 122.
+
+
+
+[86]
+
+[87]
+
+[88] Section 5 (./squelette.5) (./squelette.eledsec5)
+\openout10 = squelette.eledsec5
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 89 on input line 136.
+
+
+
+[89
+
+
+\openout4 = squelette.5
+]
+
+[90]
+
+[91]
+
+[92]
+
+[93]
+
+[94]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 95 on input line 139.
+
+
+
+[95]
+
+[96]
+
+[97]
+
+[98]
+
+[99]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 100 on input line 142.
+
+
+
+[100]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 102 on input line 144.
+
+
+
+[101]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 102 on input line 145.
+
+
+
+[102]
+
+[103]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 104 on input line 147.
+
+
+
+[104]
+
+[105]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 106 on input line 150.
+
+
+
+[106]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 107 on input line 151.
+
+
+
+[107]
+
+[108
+
+] Section 6 (./squelette.6) (./squelette.eledsec6)
+\openout10 = squelette.eledsec6
+
+
+[109
+
+
+\openout4 = squelette.6
+]
+
+[110]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 111 on input line 165.
+
+
+
+[111]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 112 on input line 166.
+
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 112 on input line 167.
+
+
+
+[112]
+
+[113]
+
+[114]
+
+[115]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 116 on input line 171.
+
+
+
+[116]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 117 on input line 173.
+
+
+
+[117]
+
+[118]
+
+[119]
+
+[120] Section 7 (./squelette.7) (./squelette.eledsec7)
+\openout10 = squelette.eledsec7
+
+
+[121
+
+
+\openout4 = squelette.7
+]
+
+[122]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 123 on input line 188.
+
+
+
+[123]
+
+[124]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 125 on input line 190.
+
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 125 on input line 192.
+
+
+
+[125]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 127 on input line 194.
+
+
+
+[126]
+
+[127]
+
+[128]
+
+[129]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 130 on input line 197.
+
+
+
+[130]
+
+[131]
+
+[132]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 133 on input line 200.
+
+
+
+[133]
+
+[134]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 135 on input line 202.
+
+
+
+[135]
+
+[136]
+
+[137]
+
+[138] Section 8 (./squelette.8) (./squelette.eledsec8)
+\openout10 = squelette.eledsec8
+
+
+[139
+
+
+\openout4 = squelette.8
+]
+
+[140]
+
+[141]
+
+[142]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 143 on input line 217.
+
+
+
+[143]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 144 on input line 219.
+
+
+Underfull \vbox (badness 4518) has occurred while \output is active []
+
+
+
+[144]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 145 on input line 220.
+
+
+
+[145]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 146 on input line 222.
+
+
+
+[146]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 147 on input line 223.
+
+
+Underfull \vbox (badness 1337) has occurred while \output is active []
+
+
+
+[147]
+Underfull \vbox (badness 2762) has occurred while \output is active []
+
+
+
+[148]
+
+[149]
+
+[150]
+
+[151]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 153 on input line 227.
+
+
+
+[152]
+
+[153]
+
+[154]
+
+[155]
+
+[156]
+
+[157] Section 9 (./squelette.9) (./squelette.eledsec9)
+\openout10 = squelette.eledsec9
+
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 158 on input line 241.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 158 on input line 242.
+
+
+Underfull \vbox (badness 3679) has occurred while \output is active []
+
+
+
+[158
+
+
+\openout4 = squelette.9
+]
+
+[159]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 160 on input line 245.
+
+
+
+[160]
+
+[161]
+
+[162]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 163 on input line 248.
+
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 163 on input line 249.
+
+
+
+[163]
+
+[164]
+
+[165]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 166 on input line 251.
+
+
+
+[166]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 168 on input line 253.
+
+
+
+[167]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 168 on input line 254.
+
+
+
+[168]
+
+[169]
+
+[170]
+
+[171]
+
+[172]
+
+[173]
+
+[174]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 175 on input line 261.
+
+
+
+[175]
+
+[176]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 177 on input line 263.
+
+
+
+[177]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 179 on input line 264.
+
+
+
+[178]
+
+[179]
+
+[180]
+
+[181]
+
+[182]
+
+[183] Section 10 (./squelette.10) (./squelette.eledsec10)
+\openout10 = squelette.eledsec10
+
+
+[184
+
+
+\openout4 = squelette.10
+]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 185 on input line 280.
+
+
+
+[185]
+
+[186]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 187 on input line 282.
+
+
+
+[187]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 188 on input line 284.
+
+
+
+[188]
+
+[189]
+
+[190]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 191 on input line 288.
+
+
+
+[191]
+
+[192]
+
+[193]
+
+[194] Section 11 (./squelette.11) (./squelette.eledsec11)
+\openout10 = squelette.eledsec11
+
+
+[195
+
+
+\openout4 = squelette.11
+]
+Underfull \vbox (badness 1215) has occurred while \output is active []
+
+
+
+[196]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[197]
+
+[198]
+
+[199]
+
+[200]
+
+[201]
+
+[202]
+
+[203]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 204 on input line 306.
+
+
+
+[204]
+
+[205]
+
+[206]
+
+[207]
+
+[208]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 209 on input line 313.
+
+
+
+[209]
+Underfull \vbox (badness 2875) has occurred while \output is active []
+
+
+
+[210]
+
+[211]
+
+[212]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 213 on input line 316.
+
+
+
+[213]
+Underfull \vbox (badness 3942) has occurred while \output is active []
+
+
+
+[214]
+
+[215]
+
+[216] Section 12 (./squelette.12) (./squelette.eledsec12)
+\openout10 = squelette.eledsec12
+
+
+[217
+
+
+\openout4 = squelette.12
+]
+
+[218]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 219 on input line 331.
+
+
+
+[219]
+
+[220]
+Underfull \vbox (badness 2343) has occurred while \output is active []
+
+
+
+[221]
+
+[222]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 223 on input line 335.
+
+
+
+[223]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 224 on input line 337.
+
+
+
+[224]
+
+[225]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 226 on input line 339.
+
+
+
+[226]
+
+[227]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 228 on input line 341.
+
+
+
+[228]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 229 on input line 344.
+
+
+
+[229]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 230 on input line 346.
+
+
+
+[230]
+
+[231]
+Underfull \vbox (badness 5345) has occurred while \output is active []
+
+
+
+[232]
+
+[233]
+Underfull \vbox (badness 3179) has occurred while \output is active []
+
+
+
+[234]
+
+[235] Section 13 (./squelette.13) (./squelette.eledsec13)
+\openout10 = squelette.eledsec13
+
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 236 on input line 360.
+
+
+
+[236
+
+
+\openout4 = squelette.13
+]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 237 on input line 361.
+
+
+Package reledmac Warning: 2 sidenotes on line 2 p. 238 on input line 362.
+
+
+
+[237]
+
+[238]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 239 on input line 365.
+
+
+
+[239]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 240 on input line 366.
+
+
+Underfull \vbox (badness 1675) has occurred while \output is active []
+
+
+
+[240]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 241 on input line 368.
+
+
+
+[241]
+Underfull \vbox (badness 4416) has occurred while \output is active []
+
+
+
+[242]
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 243 on input line 372.
+
+
+
+[243]
+
+[244]
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 245 on input line 375.
+
+
+
+[245]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 246 on input line 376.
+
+
+
+[246]
+
+[247]
+
+[248]
+
+[249]
+
+[250]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 251 on input line 380.
+
+
+
+[251]
+
+[252]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 253 on input line 382.
+
+
+
+[253]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 254 on input line 384.
+
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 254 on input line 385.
+
+
+
+[254]
+
+[255]
+
+[256]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 257 on input line 389.
+
+
+
+[257]
+
+[258]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 259 on input line 391.
+
+
+
+[259]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 260 on input line 393.
+
+
+
+[260]
+
+[261]
+
+[262]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 263 on input line 397.
+
+
+
+[263]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 264 on input line 399.
+
+
+
+[264]
+
+[265]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 266 on input line 401.
+
+
+
+[266]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 267 on input line 403.
+
+
+
+[267]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 268 on input line 405.
+
+
+
+[268]
+
+[269]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 271 on input line 408.
+
+
+
+[270]
+
+[271] Section 14 (./squelette.14) (./squelette.eledsec14)
+\openout10 = squelette.eledsec14
+
+
+[272
+
+
+\openout4 = squelette.14
+]
+
+[273]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 274 on input line 421.
+
+
+
+[274]
+
+[275] Section 15 (./squelette.15) (./squelette.eledsec15)
+\openout10 = squelette.eledsec15
+
+
+[276
+
+
+\openout4 = squelette.15
+]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 277 on input line 435.
+
+
+
+[277]
+
+[278]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 279 on input line 436.
+
+
+Underfull \vbox (badness 1776) has occurred while \output is active []
+
+
+
+[279]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 280 on input line 438.
+
+
+
+[280]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 281 on input line 439.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 282 on input line 440.
+
+
+
+[281]
+
+[282]
+
+[283]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 284 on input line 442.
+
+
+
+[284]
+
+[285]
+
+[286]
+
+[287]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 289 on input line 446.
+
+
+
+[288]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 289 on input line 448.
+
+
+
+[289]
+
+Package reledmac Warning: 2 sidenotes on line 28 p. 290 on input line 450.
+
+
+
+[290]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 291 on input line 452.
+
+
+
+[291]
+
+[292]
+
+[293]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 294 on input line 455.
+
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 294 on input line 457.
+
+
+
+[294]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 295 on input line 458.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 296 on input line 459.
+
+
+
+[295]
+
+[296]
+
+[297]
+
+[298]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 300 on input line 463.
+
+
+Underfull \vbox (badness 1655) has occurred while \output is active []
+
+
+
+[299]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 300 on input line 464.
+
+
+
+[300]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 301 on input line 465.
+
+
+Underfull \vbox (badness 1215) has occurred while \output is active []
+
+
+
+[301]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 302 on input line 466.
+
+
+
+[302]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 303 on input line 467.
+
+
+
+[303]
+
+[304]
+
+[305] Section 16 (./squelette.16) (./squelette.eledsec16)
+\openout10 = squelette.eledsec16
+
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 306 on input line 481.
+
+
+
+[306
+
+
+\openout4 = squelette.16
+]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 307 on input line 482.
+
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 307 on input line 483.
+
+
+
+[307]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 308 on input line 484.
+
+
+
+[308]
+
+[309]
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 310 on input line 486.
+
+
+
+[310]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 311 on input line 488.
+
+
+
+[311]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 312 on input line 489.
+
+
+
+[312]
+
+[313]
+
+[314]
+
+[315]
+
+[316] Section 17 (./squelette.17) (./squelette.eledsec17)
+\openout10 = squelette.eledsec17
+
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 317 on input line 504.
+
+
+
+[317
+
+
+\openout4 = squelette.17
+]
+Underfull \vbox (badness 2521) has occurred while \output is active []
+
+
+
+[318]
+
+[319]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 320 on input line 506.
+
+
+
+[320]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 321 on input line 507.
+
+
+
+[321]
+
+[322]
+
+[323] Section 18 (./squelette.18) (./squelette.eledsec18)
+\openout10 = squelette.eledsec18
+
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 324 on input line 522.
+
+
+
+[324
+
+
+\openout4 = squelette.18
+]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 325 on input line 524.
+
+
+
+[325]
+
+[326]
+
+[327]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 328 on input line 527.
+
+
+
+[328]
+
+[329]
+
+[330]
+
+[331] Section 19 (./squelette.19) (./squelette.eledsec19)
+\openout10 = squelette.eledsec19
+
+
+[332
+
+
+\openout4 = squelette.19
+]
+
+[333]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 334 on input line 541.
+
+
+Package reledmac Warning: 2 sidenotes on line 29 p. 334 on input line 542.
+
+
+
+[334]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 336 on input line 544.
+
+
+
+[335]
+
+[336]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 337 on input line 546.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 338 on input line 547.
+
+
+
+[337]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 338 on input line 548.
+
+
+
+[338]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[339]
+
+[340]
+
+[341]
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 342 on input line 553.
+
+
+
+[342]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 343 on input line 554.
+
+
+
+[343]
+
+[344] Section 20 (./squelette.20) (./squelette.eledsec20)
+\openout10 = squelette.eledsec20
+
+
+[345
+
+
+\openout4 = squelette.20
+]
+
+[346]
+
+[347]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 348 on input line 569.
+
+
+
+[348]
+
+[349]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 350 on input line 571.
+
+
+
+[350]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 351 on input line 573.
+
+
+
+[351]
+
+[352]
+
+[353]
+
+[354]
+
+[355]
+
+[356]
+
+[357]
+
+[358]
+
+[359]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 360 on input line 581.
+
+
+
+[360]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 361 on input line 583.
+
+
+
+[361]
+
+[362]
+
+[363] Section 21 (./squelette.21) (./squelette.eledsec21)
+\openout10 = squelette.eledsec21
+
+
+[364
+
+
+\openout4 = squelette.21
+]
+
+[365]
+
+[366]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 367 on input line 599.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 368 on input line 600.
+
+
+
+[367]
+
+[368]
+
+[369]
+
+Package reledmac Warning: 2 sidenotes on line 26 p. 370 on input line 602.
+
+
+
+[370]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 371 on input line 603.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 371 on input line 604.
+
+
+
+[371]
+
+[372]
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 373 on input line 606.
+
+
+
+[373]
+
+[374] Section 22 (./squelette.22) (./squelette.eledsec22)
+\openout10 = squelette.eledsec22
+
+
+[375
+
+
+\openout4 = squelette.22
+]
+
+[376]
+
+[377]
+
+[378]
+
+[379]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 380 on input line 622.
+
+
+
+[380]
+
+[381]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 382 on input line 624.
+
+
+
+[382]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 383 on input line 626.
+
+
+
+[383]
+
+Package reledmac Warning: 3 sidenotes on line 20 p. 384 on input line 627.
+
+
+
+[384]
+
+[385] Section 23 (./squelette.23) (./squelette.eledsec23)
+\openout10 = squelette.eledsec23
+
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 386 on input line 639.
+
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 387 on input line 640.
+
+
+
+[386
+
+
+\openout4 = squelette.23
+]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 387 on input line 641.
+
+
+
+[387]
+
+[388]
+
+[389]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 390 on input line 645.
+
+
+
+[390]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 391 on input line 646.
+
+
+
+[391]
+
+[392]
+
+[393]
+
+[394]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 395 on input line 650.
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 395 on input line 651.
+
+
+
+[395]
+
+[396]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 397 on input line 653.
+
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 397 on input line 654.
+
+
+
+[397]
+
+[398]
+
+[399]
+
+[400]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 401 on input line 658.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 401 on input line 659.
+
+
+Package reledmac Warning: 2 sidenotes on line 28 p. 401 on input line 660.
+
+
+
+[401]
+
+[402] Section 24 (./squelette.24) (./squelette.eledsec24)
+\openout10 = squelette.eledsec24
+
+
+[403
+
+
+\openout4 = squelette.24
+]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 404 on input line 673.
+
+
+
+[404]
+
+[405]
+
+[406]
+
+[407]
+Underfull \vbox (badness 1259) has occurred while \output is active []
+
+
+
+[408]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 409 on input line 678.
+
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 409 on input line 679.
+
+
+
+[409]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 410 on input line 680.
+
+
+
+[410] Section 25 (./squelette.25) (./squelette.eledsec25)
+\openout10 = squelette.eledsec25
+
+
+[411
+
+
+\openout4 = squelette.25
+]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 412 on input line 692.
+
+
+
+[412]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 413 on input line 693.
+
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 413 on input line 694.
+
+
+
+[413]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 414 on input line 695.
+
+
+
+[414]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 415 on input line 696.
+
+
+
+[415]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 416 on input line 698.
+
+
+
+[416]
+
+[417]
+
+[418] Section 26 (./squelette.26) (./squelette.eledsec26)
+\openout10 = squelette.eledsec26
+
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 419 on input line 710.
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 419 on input line 711.
+
+
+
+[419
+
+
+\openout4 = squelette.26
+]
+
+[420]
+
+[421]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 422 on input line 715.
+
+
+
+[422]
+
+[423] Section 27 (./squelette.27) (./squelette.eledsec27)
+\openout10 = squelette.eledsec27
+
+
+[424
+
+
+\openout4 = squelette.27
+]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 425 on input line 728.
+
+
+
+[425]
+
+[426]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 427 on input line 731.
+
+
+
+[427]
+
+[428]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 430 on input line 734.
+
+
+
+[429]
+
+[430]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 431 on input line 736.
+
+
+
+[431]
+
+[432]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 434 on input line 741.
+
+
+
+[433]
+
+[434]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 435 on input line 743.
+
+
+
+[435]
+
+[436]
+
+Package reledmac Warning: 2 sidenotes on line 29 p. 437 on input line 745.
+
+
+Underfull \vbox (badness 1248) has occurred while \output is active []
+
+
+
+[437]
+
+[438] Section 28 (./squelette.28) (./squelette.eledsec28)
+\openout10 = squelette.eledsec28
+
+
+[439
+
+
+\openout4 = squelette.28
+]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 440 on input line 758.
+
+
+
+[440]
+Underfull \vbox (badness 1043) has occurred while \output is active []
+
+
+
+[441]
+
+[442]
+
+[443]
+
+[444
+
+] Section 29 (./squelette.29) (./squelette.eledsec29)
+\openout10 = squelette.eledsec29
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 445 on input line 774.
+
+
+
+[445
+
+
+\openout4 = squelette.29
+]
+
+[446]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 447 on input line 777.
+
+
+
+[447]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 448 on input line 779.
+
+
+
+[448]
+
+[449]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 450 on input line 782.
+
+
+
+[450]
+
+[451]
+
+[452]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 453 on input line 785.
+
+
+
+[453]
+
+Package reledmac Warning: 2 sidenotes on line 29 p. 454 on input line 787.
+
+
+Underfull \vbox (badness 1552) has occurred while \output is active []
+
+
+
+[454]
+
+[455]
+
+[456]
+
+[457]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 458 on input line 791.
+
+
+
+[458]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 459 on input line 793.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 460 on input line 794.
+
+
+
+[459]
+
+[460]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 462 on input line 797.
+
+
+
+[461]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 463 on input line 798.
+
+
+
+[462]
+
+[463]
+
+[464] Section 30 (./squelette.30) (./squelette.eledsec30)
+\openout10 = squelette.eledsec30
+
+
+[465
+
+
+\openout4 = squelette.30
+]
+
+[466]
+
+[467]
+
+[468]
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 469 on input line 813.
+
+
+Underfull \vbox (badness 2980) has occurred while \output is active []
+
+
+
+[469]
+
+[470]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 471 on input line 815.
+
+
+
+[471] Section 31 (./squelette.31) (./squelette.eledsec31)
+\openout10 = squelette.eledsec31
+
+
+[472
+
+
+\openout4 = squelette.31
+]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 473 on input line 828.
+
+
+
+[473]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 474 on input line 830.
+
+
+
+[474]
+
+[475]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 476 on input line 831.
+
+
+
+[476]
+
+[477]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 479 on input line 834.
+
+
+
+[478]
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 479 on input line 835.
+
+
+
+[479]
+
+[480]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 481 on input line 838.
+
+
+
+[481]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 482 on input line 840.
+
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 482 on input line 841.
+
+
+
+[482]
+
+[483]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 484 on input line 842.
+
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 484 on input line 843.
+
+
+
+[484] Section 32 (./squelette.32) (./squelette.eledsec32)
+\openout10 = squelette.eledsec32
+
+Underfull \vbox (badness 1205) has occurred while \output is active []
+
+
+
+[485
+
+
+\openout4 = squelette.32
+]
+
+[486]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 487 on input line 856.
+
+
+
+[487]
+
+Package reledmac Warning: 2 sidenotes on line 26 p. 488 on input line 857.
+
+
+
+[488]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[489]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 491 on input line 859.
+
+
+
+[490]
+
+[491]
+
+[492]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 493 on input line 863.
+
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 493 on input line 865.
+
+
+
+[493]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 494 on input line 866.
+
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 494 on input line 868.
+
+
+
+[494]
+
+[495]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 496 on input line 870.
+
+
+
+[496]
+
+[497]
+
+[498] Section 33 (./squelette.33) (./squelette.eledsec33)
+\openout10 = squelette.eledsec33
+
+
+[499
+
+
+\openout4 = squelette.33
+]
+
+[500]
+Underfull \vbox (badness 2189) has occurred while \output is active []
+
+
+
+[501]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 502 on input line 886.
+
+
+
+[502] Section 34 (./squelette.34) (./squelette.eledsec34)
+\openout10 = squelette.eledsec34
+
+
+[503
+
+
+\openout4 = squelette.34
+]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 504 on input line 899.
+
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 504 on input line 900.
+
+
+
+[504]
+
+[505]
+
+[506]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 507 on input line 905.
+
+
+
+[507]
+
+[508]
+
+[509]
+
+[510]
+
+[511]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 512 on input line 912.
+
+
+
+[512]
+
+[513]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 514 on input line 914.
+
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 514 on input line 915.
+
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 514 on input line 916.
+
+
+Underfull \vbox (badness 2970) has occurred while \output is active []
+
+
+
+[514]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 515 on input line 917.
+
+
+
+[515]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 516 on input line 919.
+
+
+
+[516]
+
+[517]
+Underfull \vbox (badness 1931) has occurred while \output is active []
+
+
+
+[518]
+
+[519] Section 35 (./squelette.35) (./squelette.eledsec35)
+\openout10 = squelette.eledsec35
+
+
+[520
+
+
+\openout4 = squelette.35
+]
+
+[521]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 522 on input line 935.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 522 on input line 936.
+
+
+
+[522]
+
+[523]
+
+[524]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 525 on input line 939.
+
+
+
+[525]
+
+[526]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 527 on input line 941.
+
+
+
+[527]
+
+[528]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 529 on input line 955.
+
+
+
+[529]
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 530 on input line 958.
+
+
+
+[530]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 531 on input line 960.
+
+
+
+[531]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 532 on input line 962.
+
+
+
+[532]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 534 on input line 963.
+
+
+
+[533]
+
+[534]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 535 on input line 966.
+
+
+
+[535]
+
+[536]
+Underfull \vbox (badness 1014) has occurred while \output is active []
+
+
+
+[537]
+
+[538] Section 36 (./squelette.36) (./squelette.eledsec36)
+\openout10 = squelette.eledsec36
+
+
+[539
+
+
+\openout4 = squelette.36
+]
+
+[540]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 541 on input line 982.
+
+
+
+[541]
+
+[542] Section 37 (./squelette.37) (./squelette.eledsec37)
+\openout10 = squelette.eledsec37
+
+
+[543
+
+
+\openout4 = squelette.37
+]
+
+[544]
+
+[545]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 547 on input line 1000.
+
+
+
+[546]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 547 on input line 1002.
+
+
+
+[547]
+
+[548]
+
+[549] Section 38 (./squelette.38) (./squelette.eledsec38)
+\openout10 = squelette.eledsec38
+
+
+[550
+
+
+\openout4 = squelette.38
+]
+
+[551]
+
+[552]
+
+[553]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 554 on input line 1022.
+
+
+
+[554]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 556 on input line 1024.
+
+
+
+[555]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 556 on input line 1025.
+
+
+Underfull \vbox (badness 1424) has occurred while \output is active []
+
+
+
+[556]
+
+Package reledmac Warning: 2 sidenotes on line 2 p. 558 on input line 1027.
+
+
+
+[557]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 558 on input line 1028.
+
+
+
+[558]
+
+[559]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 560 on input line 1031.
+
+
+
+[560]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 561 on input line 1032.
+
+
+
+[561]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 562 on input line 1034.
+
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 562 on input line 1035.
+
+
+
+[562]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 563 on input line 1036.
+
+
+
+[563]
+
+[564]
+
+[565]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 567 on input line 1040.
+
+
+
+[566]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 567 on input line 1041.
+
+
+
+[567]
+
+[568]
+
+[569]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 570 on input line 1045.
+
+
+
+[570]
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 571 on input line 1047.
+
+
+
+[571]
+Overfull \vbox (1.07497pt too high) has occurred while \output is active []
+
+
+
+[572]
+
+[573]
+
+[574]
+
+[575]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 576 on input line 1053.
+
+
+
+[576]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 577 on input line 1054.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 578 on input line 1056.
+
+
+
+[577]
+
+[578] Section 39 (./squelette.39) (./squelette.eledsec39)
+\openout10 = squelette.eledsec39
+
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 579 on input line 1069.
+
+
+
+[579
+
+
+\openout4 = squelette.39
+]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 580 on input line 1071.
+
+
+
+[580]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 581 on input line 1073.
+
+
+
+[581]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 582 on input line 1074.
+
+
+
+[582]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 583 on input line 1075.
+
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 583 on input line 1077.
+
+
+
+[583]
+
+[584]
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 585 on input line 1080.
+
+
+Package reledmac Warning: 2 sidenotes on line 28 p. 585 on input line 1081.
+
+
+
+[585]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 586 on input line 1082.
+
+
+
+[586]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 587 on input line 1085.
+
+
+
+[587]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[588]
+
+[589]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 590 on input line 1088.
+
+
+
+[590]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 591 on input line 1090.
+
+
+
+[591] Section 40 (./squelette.40) (./squelette.eledsec40)
+\openout10 = squelette.eledsec40
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 593 on input line 1102.
+
+
+
+[592
+
+
+\openout4 = squelette.40
+]
+
+[593]
+
+[594]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 595 on input line 1106.
+
+
+
+[595]
+
+[596]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 598 on input line 1110.
+
+
+
+[597]
+
+[598]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 599 on input line 1112.
+
+
+
+[599]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 600 on input line 1114.
+
+
+
+[600]
+
+[601]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 602 on input line 1117.
+
+
+
+[602]
+
+[603]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 604 on input line 1120.
+
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 604 on input line 1121.
+
+
+
+[604]
+
+[605] Section 41 (./squelette.41) (./squelette.eledsec41)
+\openout10 = squelette.eledsec41
+
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 606 on input line 1133.
+
+
+
+[606
+
+
+\openout4 = squelette.41
+]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 607 on input line 1134.
+
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 607 on input line 1135.
+
+
+
+[607]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 608 on input line 1136.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 608 on input line 1137.
+
+
+
+[608]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 610 on input line 1139.
+
+
+
+[609]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 610 on input line 1140.
+
+
+
+[610]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 611 on input line 1142.
+
+
+
+[611]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 612 on input line 1144.
+
+
+
+[612]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 613 on input line 1146.
+
+
+
+[613]
+
+[614]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 615 on input line 1150.
+
+
+
+[615]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 616 on input line 1151.
+
+
+
+[616]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 617 on input line 1152.
+
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 617 on input line 1153.
+
+
+
+[617]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 618 on input line 1155.
+
+
+
+[618]
+
+[619]
+Underfull \vbox (badness 5374) has occurred while \output is active []
+
+
+
+[620]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 621 on input line 1159.
+
+
+
+[621] Section 42 (./squelette.42) (./squelette.eledsec42)
+\openout10 = squelette.eledsec42
+
+
+[622
+
+
+\openout4 = squelette.42
+]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 623 on input line 1171.
+
+
+
+[623]
+
+[624]
+
+[625]
+
+[626]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 627 on input line 1175.
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 628 on input line 1177.
+
+
+
+[627]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 628 on input line 1178.
+
+
+
+[628]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 630 on input line 1181.
+
+
+
+[629]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 630 on input line 1182.
+
+
+
+[630]
+
+[631] Section 43 (./squelette.43) (./squelette.eledsec43)
+\openout10 = squelette.eledsec43
+
+
+[632
+
+
+\openout4 = squelette.43
+]
+
+[633]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 634 on input line 1196.
+
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 634 on input line 1197.
+
+
+
+[634]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 636 on input line 1198.
+
+
+
+[635]
+
+[636]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 637 on input line 1200.
+
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 637 on input line 1201.
+
+
+
+[637]
+
+[638]
+
+[639]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 640 on input line 1207.
+
+
+
+[640]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 641 on input line 1208.
+
+
+
+[641]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 642 on input line 1210.
+
+
+
+[642]
+
+[643]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 644 on input line 1213.
+
+
+
+[644]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 645 on input line 1214.
+
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 645 on input line 1215.
+
+
+
+[645]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 646 on input line 1217.
+
+
+
+[646]
+
+[647] Section 44 (./squelette.44) (./squelette.eledsec44)
+\openout10 = squelette.eledsec44
+
+
+[648
+
+
+\openout4 = squelette.44
+]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 649 on input line 1231.
+
+
+
+[649]
+
+[650]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 651 on input line 1234.
+
+
+
+[651]
+
+[652]
+
+[653]
+Underfull \vbox (badness 1210) has occurred while \output is active []
+
+
+
+[654]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 656 on input line 1239.
+
+
+
+[655]
+
+[656]
+
+[657]
+
+[658]
+
+[659]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 660 on input line 1243.
+
+
+
+[660]
+
+[661]
+
+[662]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 663 on input line 1247.
+
+
+
+[663]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 665 on input line 1250.
+
+
+
+[664]
+
+[665]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 666 on input line 1252.
+
+
+
+[666]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 667 on input line 1253.
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 667 on input line 1254.
+
+
+
+[667]
+
+[668]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 669 on input line 1256.
+
+
+
+[669]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 670 on input line 1258.
+
+
+
+[670]
+
+[671] Section 45 (./squelette.45) (./squelette.eledsec45)
+\openout10 = squelette.eledsec45
+
+
+Package reledmac Warning: 2 sidenotes on line 13 p. 672 on input line 1271.
+
+
+
+[672
+
+
+\openout4 = squelette.45
+]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 673 on input line 1273.
+
+
+
+[673]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 674 on input line 1274.
+
+
+
+[674]
+
+[675]
+
+[676]
+
+[677]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 678 on input line 1281.
+
+
+
+[678]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 679 on input line 1283.
+
+
+
+[679]
+
+[680]
+
+Package reledmac Warning: 2 sidenotes on line 28 p. 681 on input line 1285.
+
+
+
+[681]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 682 on input line 1287.
+
+
+
+[682]
+
+[683] Section 46 (./squelette.46) (./squelette.eledsec46)
+\openout10 = squelette.eledsec46
+
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 685 on input line 1299.
+
+
+
+[684
+
+
+\openout4 = squelette.46
+]
+
+[685]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 686 on input line 1302.
+
+
+
+[686] Section 47 (./squelette.47) (./squelette.eledsec47)
+\openout10 = squelette.eledsec47
+
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 687 on input line 1314.
+
+
+
+[687
+
+
+\openout4 = squelette.47
+]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 688 on input line 1315.
+
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 688 on input line 1316.
+
+
+
+[688]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 689 on input line 1318.
+
+
+
+[689]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 690 on input line 1319.
+
+
+
+[690]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 691 on input line 1321.
+
+
+
+[691] Section 48 (./squelette.48) (./squelette.eledsec48)
+\openout10 = squelette.eledsec48
+
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 692 on input line 1333.
+
+
+
+[692
+
+
+\openout4 = squelette.48
+]
+
+[693]
+
+Package reledmac Warning: 2 sidenotes on line 26 p. 694 on input line 1336.
+
+
+
+[694]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 695 on input line 1338.
+
+
+
+[695]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 696 on input line 1339.
+
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 696 on input line 1340.
+
+
+
+[696]
+
+[697]
+
+[698]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[699]
+
+[700]
+
+[701]
+
+[702]
+
+[703]
+
+[704]
+
+[705]
+
+[706]
+
+[707]
+
+[708]
+
+[709])
+
+[710] (./squelette.toc)
+
+[711
+
+]
+\tf@toc=\write12
+
+\openout12 = squelette.toc
+ (./squelette.aux)
+ ***********
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2020/03/25>
+ ***********
+)
+
+Here is how much of LuaTeX's memory you used:
+ 117803 strings out of 475506
+ 745692,4101490 words of node,token memory allocated
+ 343252 words of node memory still in use:
+   31 hlist, 2 vlist, 14 rule, 1 local_par, 22668 glue, 8881 kern, 1349 penalty,
+ 1479 glyph, 41296 attribute, 227 glue_spec, 20686 attribute_list, 3 write, 24 p
+df_literal, 24 pdf_colorstack nodes
+   avail lists: 1:20,2:1751,3:686,4:77,5:870,6:119,7:6742,8:4,9:747,10:30,11:164
+57
+ 139393 multiletter control sequences out of 65536+600000
+ 71 fonts using 28081983 bytes
+ 102i,13n,102p,20511b,63619s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/fonts/opentype/public/
+libertine/LinLibertine_RBI.otf></opt/homebrew/Cellar/texlive/20250308_1/share/te
+xmf-dist/fonts/opentype/public/libertine/LinLibertine_RI.otf></opt/homebrew/Cell
+ar/texlive/20250308_1/share/texmf-dist/fonts/opentype/public/libertine/LinLibert
+ine_RB.otf></opt/homebrew/Cellar/texlive/20250308_1/share/texmf-dist/fonts/opent
+ype/public/libertine/LinLibertine_R.otf>
+Output written on squelette.pdf (711 pages, 2905662 bytes).
+
+PDF statistics: 2300 PDF objects out of 2487 (max. 8388607)
+ 1535 compressed objects within 16 object streams
+ 0 named destinations out of 1000 (max. 131072)
+ 256 words of extra memory for PDF output out of 10000 (max. 100000000)
+
