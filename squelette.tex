@@ -13,7 +13,15 @@
 \renewcommand{\@tocrmarg}{3em}
 \makeatother
 
-\setmainfont[Mapping=tex-text]{Linux Libertine O} 
+% TeX Live ships these files, but XeTeX on macOS does not see them by family name.
+\setmainfont[
+  Mapping=tex-text,
+  Extension=.otf,
+  UprightFont=LinLibertine_R,
+  BoldFont=LinLibertine_RB,
+  ItalicFont=LinLibertine_RI,
+  BoldItalicFont=LinLibertine_RBI
+]{LinLibertine} 
 
 \newcommand{\bsc}{\bfseries  \scshape{}}
 \usepackage{graphicx}    

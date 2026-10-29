@@ -1,32 +1,123 @@
-#!/bin/bash
-echo "" >  livreCourant.tex
+#!/usr/bin/env bash
+# Pipeline (see README.md):
+#   Roman-de-Pelyarmenus.xml
+#     -> changerGuillAnglais.xsl -> simple0.xml
+#     -> toSimple.xsl            -> simple.xml
+#     -> simpleToLatex.xsl       -> livreCourant.tex
+#     -> xelatex squelette.tex   -> squelette.pdf
+#
+# The stylesheets are XSLT 2.0, so this uses Saxon-HE (Java).
+# oXygen's Saxon-HE is picked up automatically. Override with SAXON_JAR=/path/to/Saxon-HE.jar
 
-bn=$( basename $1 .xml )
+set -euo pipefail
 
-echo "" > $bn.pdf
-echo "" > squelette.pdf
+cd "$(cd "$(dirname "$0")" && pwd)"
 
-xmllint --noent $1 > $1.noent
+SOURCE="${1:-Roman-de-Pelyarmenus.xml}"
+LATEX_PASSES=4
 
-saxonb-xslt $1.noent changerGuillAnglais.xsl > $1.et1
-saxonb-xslt $1.et1 toSimple.xsl > $bn.simple.xml
-
-if [ $? -ne 0 ]
-then
-    exit 42
+if [[ ! -f "$SOURCE" ]]; then
+  echo "Source XML not found: $SOURCE" >&2
+  exit 1
 fi
 
-xmllint --format  $bn.simple.xml > $bn.simpleF.xml
+for xsl in changerGuillAnglais.xsl toSimple.xsl simpleToLatex.xsl; do
+  if [[ ! -f "$xsl" ]]; then
+    echo "Stylesheet not found: $xsl" >&2
+    exit 1
+  fi
+done
 
-saxonb-xslt $bn.simple.xml simpleToLatex.xsl > livreCourant.tex
-if [ $? -ne 0 ]
-then
-    exit 42
+if ! command -v java >/dev/null 2>&1; then
+  echo "java is required to run Saxon." >&2
+  exit 1
 fi
 
-xelatex squelette.tex
-xelatex squelette.tex
-xelatex squelette.tex
-xelatex squelette.tex
+if ! command -v xelatex >/dev/null 2>&1; then
+  echo "xelatex is required to build squelette.tex." >&2
+  exit 1
+fi
 
-cp squelette.pdf $bn.pdf
+find_saxon() {
+  if [[ -n "${SAXON_JAR:-}" ]]; then
+    if [[ -f "$SAXON_JAR" ]]; then
+      printf '%s\n' "$SAXON_JAR"
+      return 0
+    fi
+    echo "SAXON_JAR does not exist: $SAXON_JAR" >&2
+    return 1
+  fi
+
+  local dir candidate
+  local dirs=(
+    "/Applications/Oxygen XML Editor/frameworks/dita/DITA-OT/lib/saxon"
+    "$HOME/Library/jEdit/jars"
+  )
+
+  for dir in "${dirs[@]}"; do
+    [[ -d "$dir" ]] || continue
+    for candidate in "$dir"/Saxon-HE-*.jar "$dir"/saxon*he.jar; do
+      if [[ -f "$candidate" ]]; then
+        printf '%s\n' "$candidate"
+        return 0
+      fi
+    done
+  done
+
+  if command -v saxon >/dev/null 2>&1; then
+    printf 'CMD:saxon\n'
+    return 0
+  fi
+
+  return 1
+}
+
+SAXON=$(find_saxon) || {
+  echo "Saxon-HE was not found." >&2
+  echo "Set SAXON_JAR to a Saxon-HE jar. XSLT 1.0 (xsltproc) cannot run these stylesheets." >&2
+  exit 1
+}
+
+# Saxon 12 does not run with -jar alone: it needs xmlresolver beside the jar
+# (oXygen keeps that jar in the parent lib directory).
+saxon_classpath() {
+  local jar=$1 dir parent candidate cp
+  dir=$(dirname "$jar")
+  parent=$(dirname "$dir")
+  cp=$jar
+  for candidate in "$dir"/xmlresolver-*.jar "$parent"/xmlresolver-*.jar; do
+    if [[ -f "$candidate" ]]; then
+      cp="$cp:$candidate"
+    fi
+  done
+  printf '%s\n' "$cp"
+}
+
+run_xslt() {
+  local input=$1 stylesheet=$2 output=$3
+  echo "==> $stylesheet"
+  echo "    $input -> $output"
+  if [[ "$SAXON" == CMD:* ]]; then
+    "${SAXON#CMD:}" -s:"$input" -xsl:"$stylesheet" -o:"$output"
+  else
+    java -Xmx2g -cp "$(saxon_classpath "$SAXON")" net.sf.saxon.Transform \
+      -s:"$input" -xsl:"$stylesheet" -o:"$output"
+  fi
+}
+
+echo "Saxon: $SAXON"
+echo "Source: $SOURCE"
+
+run_xslt "$SOURCE" changerGuillAnglais.xsl simple0.xml
+run_xslt simple0.xml toSimple.xsl simple.xml
+run_xslt simple.xml simpleToLatex.xsl livreCourant.tex
+
+echo "==> xelatex squelette.tex"
+pass=1
+while [[ "$pass" -le "$LATEX_PASSES" ]]; do
+  echo "    pass $pass/$LATEX_PASSES"
+  xelatex -interaction=nonstopmode -halt-on-error squelette.tex
+  pass=$((pass + 1))
+done
+
+echo "Wrote $(pwd)/squelette.pdf"
