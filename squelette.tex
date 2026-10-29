@@ -1,0 +1,229 @@
+\documentclass[11pt,book]{memoir}
+
+\usepackage{fontspec} 
+\usepackage{polyglossia}
+\setdefaultlanguage{french}
+\usepackage{multicol}
+\usepackage{longtable}
+
+\usepackage[tight]{shorttoc}
+\usepackage{etoolbox}
+
+\makeatletter
+\renewcommand{\@tocrmarg}{3em}
+\makeatother
+
+\setmainfont[Mapping=tex-text]{Linux Libertine O} 
+
+\newcommand{\bsc}{\bfseries  \scshape{}}
+\usepackage{graphicx}    
+\usepackage{microtype}
+
+
+                  
+
+\usepackage{lettrine}
+        
+\usepackage[xetex,a4paper,layoutwidth=140mm,layoutheight=223mm,layouthoffset=35mm,layoutvoffset=37mm,showcrop,inner=21mm,outer=30mm,top=33.6mm,bottom=40mm,textheight=153mm,textwidth=95mm,headsep=3mm]{geometry}
+
+
+%\usepackage[xetex,a4paper,layoutwidth=155 mm,layoutheight=235mm,layouthoffset=26mm, layoutvoffset=29mm,showcrop, inner=14.5mm,outer=35mm,top=15mm,bottom=22.5mm, marginparwidth=30mm]{geometry} 
+
+\usepackage{reledmac}
+
+%pour débugguer les index....
+%\usepackage{hyperref}
+
+
+\usepackage[most]{tcolorbox}
+\definecolor{block-gray}{gray}{0.85}
+\newtcolorbox{blockquote}{colback=block-gray,grow to right by=-1mm,grow to left by=-1mm,boxrule=0pt,boxsep=0pt,breakable}
+
+\newcommand{\tehcorc}{{\fontfamily{Times New Roman}\selectfont{\footnotesize{]\,}}}}
+
+
+\Xlemmaseparator[A]{}
+\Xlemmaseparator[B]{}
+\Xlemmaseparator[C]{}
+
+\Xafterlemmaseparator[A]{0em}
+\Xafterlemmaseparator[B]{0em}
+\Xafterlemmaseparator[C]{0em}
+
+\Xafternumber[A]{0em}
+\Xafternumber[B]{0em}
+\Xafternumber[C]{0em}
+
+\Xnonbreakableafternumber[A]
+\Xnonbreakableafternumber[B]
+\Xnonbreakableafternumber[C]
+
+
+\renewcommand{\bf}{\textbf}
+        
+
+%\footparagraph{A}
+%\footparagraph{B}
+%\footparagraph{C}
+
+\Xarrangement[A]{paragraph}
+\Xarrangement[B]{paragraph}
+
+%numéros de ligne en gras dans les notes
+%\renewcommand{\notenumfont}{\bfseries\footnotesize}
+\Xnotenumfont[A]{\bfseries}
+\Xnotenumfont[B]{\bfseries}
+
+\renewcommand{\footfudgefiddle}{80}
+%\count\Afootins=1250
+%\count\Bfootins=1250
+%\count\Cfootins=1250
+
+%1500 -> trop de pages mais plus de overfull \vbox ! 1300 = presque assez.
+\count\Afootins=1360
+\count\Bfootins=1360
+\count\Cfootins=1360
+
+%\Xtxtbeforenotes[A]{\textbf{Leç. rej.} }
+%\Xtxtbeforenotes[B]{\textbf{Var.} }
+
+
+\addtolength{\skip\Afootins}{1.5mm}
+\addtolength{\skip\Bfootins}{1.5mm}
+\addtolength{\skip\Cfootins}{1.5mm}
+
+\newcommand{\og}{«}
+\newcommand{\fg}{»}
+\newcommand{\degres}{°}
+
+\newcommand{\frakfamily}{}
+
+%pour l'affichage des ref pages dans les index
+\makeatletter
+\def\affichRef#1{%
+  \my@affichRef 0,-1,-1,#1,\relax\noexpand\@eolst%
+}
+% #1 : tiret (0 ou 1)
+% #2 : precedent traité
+% #3 : précédent écrit
+% #4 : liste
+\def\my@affichRef#1,#2,#3,#4\@eolst{%
+  % si la liste est vide :
+  \ifx\relax#4\relax
+     % si tiret
+     \ifnum#1=1%
+        \count255 #3\relax
+        \advance\count255 by 1
+        \ifnum\count255=#2
+           \def\next{, \ignorespaces #2}%
+        \else
+           \def\next{--\ignorespaces #2}%
+        \fi
+     \else%
+        \def\next{\relax}%
+     \fi
+  \else
+     \def\next{\my@affichRefNonVide#1,#2,#3,#4\@eolst}%
+  \fi%
+\next%
+}
+
+% #1 : tiret (0 ou 1)
+% #2 : precedent traité
+% #3 : précédent écrit
+% #4 : tete
+% #5 : queue
+\def\my@affichRefNonVide#1,#2,#3,#4,#5\@eolst{%
+  \ifnum#2=-1
+     \ignorespaces #4%
+     \def\next{\my@affichRef0,#4,#4,#5\@eolst}%
+  \else
+       \ifnum#2=#4%
+          \def\next{\my@affichRef#1,#4,#3,#5\@eolst}%
+       \else
+            \count255 #2\relax
+            \advance\count255 by 1
+            \ifnum\count255=#4
+               \def\next{\my@affichRef1,#4,#3,#5\@eolst}%
+            \else
+                \ifnum#1=1
+                   \count255 #3\relax
+                   \advance\count255 by 1
+                   \ifnum\count255=#2
+                      , \ignorespaces #2, %
+                   \else
+                      --\ignorespaces #2, %
+                   \fi
+                   \def\next{\relax}%
+                \else , % 
+                      \def\next{relax}%
+                \fi%
+                \ignorespaces #4%
+                \def\next{\my@affichRef0,#4,#4,#5\@eolst}%
+           \fi%
+       \fi%
+   \fi%
+\next%
+}
+
+
+\makeatother
+\renewcommand{\textit}[1]{\emph{#1}}
+
+\renewcommand{\contentsname}{Table des matières}
+
+%essai pour les veuves et orphelins...
+%\setlength{\parskip}{0ex plus 1ex minus 0ex}
+%En fait, une meilleure idée serait de donner de l'elasticité au blanc qu'on met derrière un titre du niveau des expositions....
+
+
+\newcommand{\per}{\setbox0\hbox{p}%
+  \rlap{\hbox to \wd0{\raisebox{-3 mm}{\~}\hss}}\box0}
+
+\def\Fpar{\hfil\vadjust{\vskip\parskip}\break\indent}
+
+%\numberpstarttrue
+
+\begin{document}
+\hyphenation{des-hon-neur res-pont res-pon-ce a-prin-drent vien-nent onc-ques o-rent cho-ses fem-mes fem-me bes-te gran-des e-thi-mo-lo-gies tien-nent toute-voies Joa-chim Pau-lus Ora-cius Salus-tius des-soubz jus-ques Rom-me amon-nes-te-ment Mittel-hoch-deutsche Bayer-ische pe-rilz res-pon-di-rent Pe-re-gri-nus gas-tees trans-mu-ta-cions res-jouïs-sons res-pon-di dient biau biaux biaus res-pon-de res-pon-du GAHOM res-train-dre res-pon-doit}
+
+
+\sloppy
+
+\lineation{page}
+        \linenummargin{inner} 
+\sidenotemargin{outer} 
+ 
+\makepagestyle{ERCPol}
+\makeoddhead{ERCPol}{\textsc{\footnotesize \leftmark}\hfill}{}{\thepage}
+\makeevenhead{ERCPol}{\thepage}{}{\hfill\textsc{\footnotesize \rightmark}}
+\pagestyle{ERCPol}
+
+\addtocontents{toc}{\protect\thispagestyle{ERCPol}}
+
+%\setcounter{page}{7}
+
+\newgeometry{layoutwidth=155 mm,layoutheight=235mm,layouthoffset=27.5mm,layoutvoffset=31mm,inner=21.5mm,outer=21.5mm,bottom=22.5mm}
+
+
+\begingroup
+\makeatletter
+\patchcmd{\l@section}{%
+  \addvspace{1.0em \@plus\p@}% original code line
+}{%
+  \addvspace{0.1em \@plus 0.1\p@}% substitute code line
+}{}{}
+\setlength{\parsep}{0 pt}
+\makeatother
+%\shorttoc{\thispagestyle{empty}\hfill \textsc{Sommaire}\hfill}{-1}
+\endgroup
+
+\movetooddpage[\thispagestyle{empty}]
+
+\input{livreCourant.tex}
+
+\clearpage
+\tableofcontents*
+\pagestyle{ERCPol}
+
+\end{document}
