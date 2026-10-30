@@ -195,7 +195,10 @@
 % A lemma whose labels sit one absolute line apart on two pages is pushed
 % onto the next page. Each pass adds only the earliest such lemma that is not
 % already remembered, then the book is typeset again. squelette.lempush keeps
-% every accepted break for the rest of the build.
+% every accepted break for the rest of the build. makeVolume.sh sets
+% \lempushon to 0 to typeset without these breaks.
+\ifdefined\lempushon\else\def\lempushon{1}\fi
+\ifnum\lempushon=1
 \makeatletter
 \newcommand*{\lempush@lines}{}
 \newwrite\lempush@out
@@ -331,6 +334,7 @@
   \immediate\closeout\lempush@mapout
 }
 \makeatother
+\fi
 
 \begin{document}
 \hyphenation{des-hon-neur res-pont res-pon-ce a-prin-drent vien-nent onc-ques o-rent cho-ses fem-mes fem-me bes-te gran-des e-thi-mo-lo-gies tien-nent toute-voies Joa-chim Pau-lus Ora-cius Salus-tius des-soubz jus-ques Rom-me amon-nes-te-ment Mittel-hoch-deutsche Bayer-ische pe-rilz res-pon-di-rent Pe-re-gri-nus gas-tees trans-mu-ta-cions res-jouïs-sons res-pon-di dient biau biaux biaus res-pon-de res-pon-du GAHOM res-train-dre res-pon-doit}

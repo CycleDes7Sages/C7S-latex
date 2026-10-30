@@ -6,6 +6,10 @@
 #     -> simpleToLatex.xsl  -> volume.tex
 #     -> xelatex squelette.tex -> Roman-de-Pelyarmenus.YYYY-MM-DD.pdf
 #
+# One-line lemmas that cross a page are pushed onto the next page.
+#   ./makeVolume.sh [--lempush|--no-lempush] [source.xml]
+# --lempush is the default. --no-lempush runs the ordinary four XeLaTeX passes.
+#
 # The stylesheets are XSLT 2.0, so this uses Saxon-HE (Java).
 # oXygen's Saxon-HE is picked up automatically. Override with SAXON_JAR=/path/to/Saxon-HE.jar
 
@@ -13,7 +17,29 @@ set -euo pipefail
 
 cd "$(cd "$(dirname "$0")" && pwd)"
 
-SOURCE="${1:-Roman-de-Pelyarmenus.xml}"
+LEMPUSH=1
+SOURCE=""
+for arg in "$@"; do
+  case "$arg" in
+    --lempush) LEMPUSH=1 ;;
+    --no-lempush) LEMPUSH=0 ;;
+    --)
+      ;;
+    -*)
+      echo "Unknown option: $arg" >&2
+      echo "Usage: ./makeVolume.sh [--lempush|--no-lempush] [source.xml]" >&2
+      exit 1
+      ;;
+    *)
+      if [[ -n "$SOURCE" ]]; then
+        echo "Unexpected extra argument: $arg" >&2
+        exit 1
+      fi
+      SOURCE=$arg
+      ;;
+  esac
+done
+SOURCE="${SOURCE:-Roman-de-Pelyarmenus.xml}"
 LATEX_PASSES=4
 # Source name without .xml: Roman-de-Pelyarmenus.xml -> Roman-de-Pelyarmenus
 STEM=$(basename "$SOURCE" .xml)
@@ -118,42 +144,63 @@ run_xslt "$SOURCE" convertQuotes.xsl "$QUOTED"
 run_xslt "$QUOTED" toSimple.xsl simple.xml
 run_xslt simple.xml simpleToLatex.xsl "$BODY"
 
+run_xelatex() {
+  xelatex -interaction=nonstopmode -halt-on-error -jobname=squelette \
+    "\\def\\lempushon{${LEMPUSH}}\\input{squelette.tex}"
+}
+
 echo "==> xelatex squelette.tex -> $PDF"
-# Drop the remembered page breaks so this build rediscovers them one by one.
-rm -f squelette.lempush squelette.lempushmap
-shopt -s nullglob
-for sectionfile in squelette.[0-9] squelette.[0-9][0-9]; do
-  sed -i '' '/\\led@pbnum/d' "$sectionfile"
-done
-pass=1
-prev=-1
-seen_add=0
-stable=0
-max_passes=80
-while [[ "$pass" -le "$max_passes" ]]; do
-  echo "    pass $pass"
-  xelatex -interaction=nonstopmode -halt-on-error squelette.tex
-  count=0
-  if [[ -f squelette.lempush ]]; then
-    count=$(wc -l < squelette.lempush | tr -d ' ')
-  fi
-  echo "    breaks: $count"
-  if [[ "$count" -gt "$prev" ]]; then
-    seen_add=1
-    stable=0
-  elif [[ "$seen_add" -eq 1 && "$count" -eq "$prev" ]]; then
-    stable=$((stable + 1))
-    if [[ "$stable" -ge 2 ]]; then
-      break
+if [[ "$LEMPUSH" -eq 1 ]]; then
+  echo "    page-break pushes: on"
+  # Drop the remembered page breaks so this build rediscovers them one by one.
+  rm -f squelette.lempush squelette.lempushmap
+  shopt -s nullglob
+  for sectionfile in squelette.[0-9] squelette.[0-9][0-9]; do
+    sed -i '' '/\\led@pbnum/d' "$sectionfile"
+  done
+  pass=1
+  prev=-1
+  seen_add=0
+  stable=0
+  max_passes=80
+  while [[ "$pass" -le "$max_passes" ]]; do
+    echo "    pass $pass"
+    run_xelatex
+    count=0
+    if [[ -f squelette.lempush ]]; then
+      count=$(wc -l < squelette.lempush | tr -d ' ')
     fi
-  elif [[ "$pass" -ge 4 && "$count" -eq 0 ]]; then
-    break
-  else
-    stable=0
-  fi
-  prev=$count
-  pass=$((pass + 1))
-done
+    echo "    breaks: $count"
+    if [[ "$count" -gt "$prev" ]]; then
+      seen_add=1
+      stable=0
+    elif [[ "$seen_add" -eq 1 && "$count" -eq "$prev" ]]; then
+      stable=$((stable + 1))
+      if [[ "$stable" -ge 2 ]]; then
+        break
+      fi
+    elif [[ "$pass" -ge 4 && "$count" -eq 0 ]]; then
+      break
+    else
+      stable=0
+    fi
+    prev=$count
+    pass=$((pass + 1))
+  done
+else
+  echo "    page-break pushes: off"
+  # Earlier builds may have written forced breaks into the section files.
+  shopt -s nullglob
+  for sectionfile in squelette.[0-9] squelette.[0-9][0-9]; do
+    sed -i '' '/\\led@pbnum/d' "$sectionfile"
+  done
+  pass=1
+  while [[ "$pass" -le "$LATEX_PASSES" ]]; do
+    echo "    pass $pass"
+    run_xelatex
+    pass=$((pass + 1))
+  done
+fi
 
 cp squelette.pdf "$PDF"
 echo "Wrote $(pwd)/$PDF"
