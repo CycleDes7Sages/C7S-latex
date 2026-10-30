@@ -10,12 +10,14 @@ Run the whole pipeline with `./makeVolume.sh`. It uses Saxon-HE (oXygen's copy, 
 
 The source file is Roman-de-Pelyarmenus.xml
 
-* transform the source XML with `changerGuillAnglais.xsl`
-* the output is in simple0.xml
-* run previous output (simple0.xml) through `toSimple.xsl`
-* output is simple.xml
-* run the output through `simpleToLatex.xsl` which outputs to `livreCourant.tex`
-* finally, run squelette.tex (which includes `livreCourant.tex`) to get the pdf
+* XSL processing
+  * convert quotes `changerGuillAnglais.xsl`
+  * the output is in simple0.xml
+  * run previous output (simple0.xml) through `toSimple.xsl`
+  * output is simple.xml
+  * run the output through `simpleToLatex.xsl` which outputs to `livreCourant.tex`
+* LaTeX processing
+  * run squelette.tex (which uses `livreCourant.tex` as input) to create the PDF
 
 The three initial XSLT transformations each run once producing ultimately the `livreCourant.tex` LaTeX source file.
 
@@ -26,6 +28,31 @@ XeLaTeX then runs four times on `squelette.tex`, which contains the LaTeX preamb
 ```
 
 `squelette` uses the `reledmac` package to tie notes to line numbers, therefore it needs all those repeats: the line numbers are only known after a previous typesetting and the process is repeated as long as changes to the text flow are necessary.
+
+### Purpose of each XSL transformation step
+
+* quote conversion in `changerGuillAnglais.xsl` 
+
+Inside notes, each straight double quote (`"`) becomes an English TeX quote: opening ``, then closing ''. The stylesheet does this in two internal passes. The first marks every quote as an element; the second counts those marks inside the same note, so even positions open and odd positions close. The rest of the document is copied unchanged. Later transformations can then treat the quotes as ordinary text.
+
+* flatten TEI structure in `toSimple.xsl`
+
+This step rewrites the edition into a flatter TEI that the LaTeX step can follow. 
+
+* The lemma of each `app` stays in the text, marked as a span (`seg` of type `segApp`), and the readings are gathered into a note: lemma, then `]`, then each reading with its siglum. 
+* Lemmas witnessed by the base manuscripts V2 or V3 go to the variant apparatus (`place="footB"`). 
+* Other lemmas go to the correction apparatus **A** (`place="footA"`), and when a reading differs from the lemma the text is wrapped in square brackets. 
+* An empty reading is printed as italic *mq.* 
+* Sigla lose their `#`, and digits in them are set as superscripts. 
+* Page and column breaks become folio markers in the text (`[131]`, `[131b]`). 
+* Numbered paragraphs become margin section marks. 
+* Dialogue is set with French *guillemets*, and a later speech in the same exchange starts with a dash (`\Fpar --`). 
+
+The same step sets rubrics, Latin, and numbers, marks superscript additions and expansions, sends critical notes to the **B** apparatus, drops figures, and appends an index of persons grouped by their key.
+
+* convert simplified XML to the LaTeX source in `simpleToLatex.xsl` 
+
+Result of this step converts the XML to the LaTeX source. Each top-level division starts a numbered section (`\clearpage`, `\beginnumbering` / `\endnumbering`), and paragraphs become `\pstart` / `\pend`. A marked span becomes a pair of `\edlabel`s. A note that points at that span becomes `\edtext` with `\xxref` and either `\Afootnote` or `\Bfootnote`. Editorial notes without a target become `\footnoteB` or `\footnoteC`. Highlighting becomes italics, bold, small caps, superscript, or underline, and margin notes become `\ledsidenote`.
 
 ### Explanation of subsequent typesetting passes on `squelette`
 
