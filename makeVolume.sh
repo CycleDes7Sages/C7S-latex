@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Pipeline (see README.md):
+# Pipeline (see README.md). For source Roman-de-Pelyarmenus.xml:
 #   Roman-de-Pelyarmenus.xml
-#     -> changerGuillAnglais.xsl -> simple0.xml
-#     -> toSimple.xsl            -> simple.xml
-#     -> simpleToLatex.xsl       -> livreCourant.tex
-#     -> xelatex squelette.tex   -> squelette.pdf
+#     -> convertQuotes.xsl  -> quoted.xml
+#     -> toSimple.xsl       -> simple.xml
+#     -> simpleToLatex.xsl  -> volume.tex
+#     -> xelatex squelette.tex -> Roman-de-Pelyarmenus.YYYY-MM-DD.pdf
 #
 # The stylesheets are XSLT 2.0, so this uses Saxon-HE (Java).
 # oXygen's Saxon-HE is picked up automatically. Override with SAXON_JAR=/path/to/Saxon-HE.jar
@@ -15,13 +15,15 @@ cd "$(cd "$(dirname "$0")" && pwd)"
 
 SOURCE="${1:-Roman-de-Pelyarmenus.xml}"
 LATEX_PASSES=4
+# Source name without .xml: Roman-de-Pelyarmenus.xml -> Roman-de-Pelyarmenus
+STEM=$(basename "$SOURCE" .xml)
 
 if [[ ! -f "$SOURCE" ]]; then
   echo "Source XML not found: $SOURCE" >&2
   exit 1
 fi
 
-for xsl in changerGuillAnglais.xsl toSimple.xsl simpleToLatex.xsl; do
+for xsl in convertQuotes.xsl toSimple.xsl simpleToLatex.xsl; do
   if [[ ! -f "$xsl" ]]; then
     echo "Stylesheet not found: $xsl" >&2
     exit 1
@@ -105,14 +107,18 @@ run_xslt() {
   fi
 }
 
+QUOTED="quoted.xml"
+BODY="volume.tex"
+PDF="${STEM}.$(date +%Y-%m-%d).pdf"
+
 echo "Saxon: $SAXON"
 echo "Source: $SOURCE"
 
-run_xslt "$SOURCE" changerGuillAnglais.xsl simple0.xml
-run_xslt simple0.xml toSimple.xsl simple.xml
-run_xslt simple.xml simpleToLatex.xsl livreCourant.tex
+run_xslt "$SOURCE" convertQuotes.xsl "$QUOTED"
+run_xslt "$QUOTED" toSimple.xsl simple.xml
+run_xslt simple.xml simpleToLatex.xsl "$BODY"
 
-echo "==> xelatex squelette.tex"
+echo "==> xelatex squelette.tex -> $PDF"
 pass=1
 while [[ "$pass" -le "$LATEX_PASSES" ]]; do
   echo "    pass $pass/$LATEX_PASSES"
@@ -120,4 +126,5 @@ while [[ "$pass" -le "$LATEX_PASSES" ]]; do
   pass=$((pass + 1))
 done
 
-echo "Wrote $(pwd)/squelette.pdf"
+cp squelette.pdf "$PDF"
+echo "Wrote $(pwd)/$PDF"
