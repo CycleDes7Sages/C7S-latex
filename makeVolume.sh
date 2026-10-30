@@ -119,12 +119,39 @@ run_xslt "$QUOTED" toSimple.xsl simple.xml
 run_xslt simple.xml simpleToLatex.xsl "$BODY"
 
 echo "==> xelatex squelette.tex -> $PDF"
-# Drop the remembered page breaks so this build rediscovers them.
+# Drop the remembered page breaks so this build rediscovers them one by one.
 rm -f squelette.lempush squelette.lempushmap
+shopt -s nullglob
+for sectionfile in squelette.[0-9] squelette.[0-9][0-9]; do
+  sed -i '' '/\\led@pbnum/d' "$sectionfile"
+done
 pass=1
-while [[ "$pass" -le "$LATEX_PASSES" ]]; do
-  echo "    pass $pass/$LATEX_PASSES"
+prev=-1
+seen_add=0
+stable=0
+max_passes=80
+while [[ "$pass" -le "$max_passes" ]]; do
+  echo "    pass $pass"
   xelatex -interaction=nonstopmode -halt-on-error squelette.tex
+  count=0
+  if [[ -f squelette.lempush ]]; then
+    count=$(wc -l < squelette.lempush | tr -d ' ')
+  fi
+  echo "    breaks: $count"
+  if [[ "$count" -gt "$prev" ]]; then
+    seen_add=1
+    stable=0
+  elif [[ "$seen_add" -eq 1 && "$count" -eq "$prev" ]]; then
+    stable=$((stable + 1))
+    if [[ "$stable" -ge 2 ]]; then
+      break
+    fi
+  elif [[ "$pass" -ge 4 && "$count" -eq 0 ]]; then
+    break
+  else
+    stable=0
+  fi
+  prev=$count
   pass=$((pass + 1))
 done
 

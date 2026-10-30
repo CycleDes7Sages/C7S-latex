@@ -193,9 +193,9 @@
 %\numberpstarttrue
 
 % A lemma whose labels sit one absolute line apart on two pages is pushed
-% onto the next page: the previous page stays one line short. The absolute
-% lines are remembered for the rest of this build (squelette.lempush), because
-% a break that works no longer looks like a cross-page lemma on the next pass.
+% onto the next page. Each pass adds only the earliest such lemma that is not
+% already remembered, then the book is typeset again. squelette.lempush keeps
+% every accepted break for the rest of the build.
 \makeatletter
 \newcommand*{\lempush@lines}{}
 \newwrite\lempush@out
@@ -246,12 +246,42 @@
         \unless\ifnum\csname lempush@ep@#1\endcsname=\csname lempush@bp@#1\endcsname
           \ifnum\csname lempush@ba@#1\endcsname>\z@
             \ifcsname lempush@section@bd#1\endcsname
-              \lempush@add{\csname lempush@section@bd#1\endcsname:\csname lempush@ba@#1\endcsname}%
+              \edef\lempush@thiskey{\csname lempush@section@bd#1\endcsname:\csname lempush@ba@#1\endcsname}%
+              \expandafter\ifinlist\expandafter{\lempush@thiskey}{\lempush@lines}{}{%
+                \lempush@offer{\csname lempush@section@bd#1\endcsname}{\csname lempush@ba@#1\endcsname}%
+              }%
             \fi
           \fi
         \fi
       \fi
     \fi
+  \fi
+}
+% Keep the earliest unpushed crossing (section, then absolute line).
+\newcommand{\lempush@offer}[2]{%
+  \ifcsname lempush@havebest\endcsname
+    \ifnum#1<\lempush@bestsec
+      \lempush@setbest{#1}{#2}%
+    \else
+      \ifnum#1=\lempush@bestsec
+        \ifnum#2<\lempush@bestabs
+          \lempush@setbest{#1}{#2}%
+        \fi
+      \fi
+    \fi
+  \else
+    \lempush@setbest{#1}{#2}%
+  \fi
+}
+\newcommand{\lempush@setbest}[2]{%
+  \xdef\lempush@bestsec{#1}%
+  \xdef\lempush@bestabs{#2}%
+  \global\expandafter\let\csname lempush@havebest\endcsname\@empty
+}
+\newcommand{\lempush@commit}{%
+  \ifcsname lempush@havebest\endcsname
+    \edef\lempush@key{\lempush@bestsec:\lempush@bestabs}%
+    \expandafter\lempush@add\expandafter{\lempush@key}%
   \fi
 }
 \newcommand{\lempush@line}[1]{\lempush@add{#1}}
@@ -289,6 +319,7 @@
 }
 \AtBeginDocument{%
   \makeatletter
+  \lempush@commit
   \immediate\openout\lempush@mapout\jobname.lempushmap\relax
   \makeatother
 }
