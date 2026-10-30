@@ -192,28 +192,114 @@
 
 %\numberpstarttrue
 
-% A lemma that fits on one line is set as a single box, so a page break
-% cannot fall inside the apparatus target. A long box also gets a costly
-% breakpoint: the skips cancel when the box stays on the line, and they let
-% TeX move the box to the next line instead of overflowing. Short boxes keep
-% an ordinary breakpoint, so normal lines are not opened up.
-\newbox\simplelemmabox
-\newcommand{\simplelemma}[1]{%
-  \setbox\simplelemmabox=\hbox{#1}%
-  \ifdim\wd\simplelemmabox<\hsize
-    \leavevmode
-    \ifdim\wd\simplelemmabox>.6\hsize
-      \hskip 0pt plus \hsize
-      \penalty 9999
-      \hskip 0pt plus -\hsize
-    \else
-      \penalty 0
-    \fi
-    \box\simplelemmabox
+% A lemma whose labels sit one absolute line apart on two pages is pushed
+% onto the next page: the previous page stays one line short. The absolute
+% lines are remembered for the rest of this build (squelette.lempush), because
+% a break that works no longer looks like a cross-page lemma on the next pass.
+\makeatletter
+\newcommand*{\lempush@lines}{}
+\newwrite\lempush@out
+\@namedef{lempush@isdigit0}{}
+\@namedef{lempush@isdigit1}{}
+\@namedef{lempush@isdigit2}{}
+\@namedef{lempush@isdigit3}{}
+\@namedef{lempush@isdigit4}{}
+\@namedef{lempush@isdigit5}{}
+\@namedef{lempush@isdigit6}{}
+\@namedef{lempush@isdigit7}{}
+\@namedef{lempush@isdigit8}{}
+\@namedef{lempush@isdigit9}{}
+\newcommand{\lempush@ifdigit}[1]{%
+  \ifcsname lempush@isdigit#1\endcsname
+    \expandafter\@firstoftwo
   \else
-    \unhbox\simplelemmabox
+    \expandafter\@secondoftwo
   \fi
 }
+\newcommand{\lempush@add}[1]{%
+  \ifinlist{#1}{\lempush@lines}{}{\listxadd{\lempush@lines}{#1}}%
+}
+% #1 page, #2 absolute line, #3 label id (bd1e… / ed1e…)
+\newcommand{\lempush@note}[3]{%
+  \lempush@head#3\relax{#1}{#2}%
+}
+\def\lempush@head#1#2#3#4\relax#5#6{%
+  \lempush@ifdigit{#3}{%
+    \if d#2%
+      \if b#1%
+        \csgdef{lempush@bp@#3#4}{#5}%
+        \csgdef{lempush@ba@#3#4}{#6}%
+        \lempush@consider{#3#4}%
+      \fi
+      \if e#1%
+        \csgdef{lempush@ep@#3#4}{#5}%
+        \csgdef{lempush@ea@#3#4}{#6}%
+        \lempush@consider{#3#4}%
+      \fi
+    \fi
+  }{}%
+}
+\newcommand{\lempush@consider}[1]{%
+  \ifcsname lempush@ba@#1\endcsname
+    \ifcsname lempush@ea@#1\endcsname
+      \ifnum\csname lempush@ea@#1\endcsname=\numexpr\csname lempush@ba@#1\endcsname+1\relax
+        \unless\ifnum\csname lempush@ep@#1\endcsname=\csname lempush@bp@#1\endcsname
+          \ifnum\csname lempush@ba@#1\endcsname>\z@
+            \ifcsname lempush@section@bd#1\endcsname
+              \lempush@add{\csname lempush@section@bd#1\endcsname:\csname lempush@ba@#1\endcsname}%
+            \fi
+          \fi
+        \fi
+      \fi
+    \fi
+  \fi
+}
+\newcommand{\lempush@line}[1]{\lempush@add{#1}}
+\newcommand{\lempush@sec}[2]{\csgdef{lempush@section@#1}{#2}}
+\newcommand{\lempush@writeone}[1]{%
+  \immediate\write\lempush@out{\string\lempush@line{#1}}%
+}
+% Absolute lines restart at each \beginnumbering, so a break is
+% stored as section:line and emitted only in that section.
+\newcommand{\lempush@emit}{%
+  \def\do##1{\lempush@emitone##1\relax}%
+  \dolistloop{\lempush@lines}%
+}
+\def\lempush@emitone#1:#2\relax{%
+  \ifnum#1=\section@num
+    \listxadd{\l@prev@pb}{#2}%
+    \ledpbnum{#2}%
+  \fi
+}
+\let\l@dmake@labels@saved\l@dmake@labels
+\def\l@dmake@labels#1|#2|#3|#4|#5|#6|#7{%
+  \l@dmake@labels@saved#1|#2|#3|#4|#5|#6|{#7}%
+  \lempush@note{#1}{#4}{#7}%
+}
+\apptocmd{\line@list@stuff}{\lempush@emit}{}{}
+\newwrite\lempush@mapout
+\apptocmd{\edlabel}{%
+  \immediate\write\lempush@mapout{\string\lempush@sec{#1}{\the\section@num}}%
+}{}{}
+\AddToHook{begindocument/before}{%
+  \makeatletter
+  \InputIfFileExists{\jobname.lempush}{}{}%
+  \InputIfFileExists{\jobname.lempushmap}{}{}%
+  \makeatother
+}
+\AtBeginDocument{%
+  \makeatletter
+  \immediate\openout\lempush@mapout\jobname.lempushmap\relax
+  \makeatother
+}
+\AtEndDocument{%
+  \immediate\openout\lempush@out\jobname.lempush\relax
+  \let\do\lempush@writeone
+  \dolistloop{\lempush@lines}%
+  \immediate\closeout\lempush@out
+  \immediate\closeout\lempush@mapout
+}
+\makeatother
 
 \begin{document}
 \hyphenation{des-hon-neur res-pont res-pon-ce a-prin-drent vien-nent onc-ques o-rent cho-ses fem-mes fem-me bes-te gran-des e-thi-mo-lo-gies tien-nent toute-voies Joa-chim Pau-lus Ora-cius Salus-tius des-soubz jus-ques Rom-me amon-nes-te-ment Mittel-hoch-deutsche Bayer-ische pe-rilz res-pon-di-rent Pe-re-gri-nus gas-tees trans-mu-ta-cions res-jouïs-sons res-pon-di dient biau biaux biaus res-pon-de res-pon-du GAHOM res-train-dre res-pon-doit}

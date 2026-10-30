@@ -119,6 +119,8 @@ run_xslt "$QUOTED" toSimple.xsl simple.xml
 run_xslt simple.xml simpleToLatex.xsl "$BODY"
 
 echo "==> xelatex squelette.tex -> $PDF"
+# Drop the remembered page breaks so this build rediscovers them.
+rm -f squelette.lempush squelette.lempushmap
 pass=1
 while [[ "$pass" -le "$LATEX_PASSES" ]]; do
   echo "    pass $pass/$LATEX_PASSES"
