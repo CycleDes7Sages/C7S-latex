@@ -192,6 +192,29 @@
 
 %\numberpstarttrue
 
+% A lemma that fits on one line is set as a single box, so a page break
+% cannot fall inside the apparatus target. A long box also gets a costly
+% breakpoint: the skips cancel when the box stays on the line, and they let
+% TeX move the box to the next line instead of overflowing. Short boxes keep
+% an ordinary breakpoint, so normal lines are not opened up.
+\newbox\simplelemmabox
+\newcommand{\simplelemma}[1]{%
+  \setbox\simplelemmabox=\hbox{#1}%
+  \ifdim\wd\simplelemmabox<\hsize
+    \leavevmode
+    \ifdim\wd\simplelemmabox>.6\hsize
+      \hskip 0pt plus \hsize
+      \penalty 9999
+      \hskip 0pt plus -\hsize
+    \else
+      \penalty 0
+    \fi
+    \box\simplelemmabox
+  \else
+    \unhbox\simplelemmabox
+  \fi
+}
+
 \begin{document}
 \hyphenation{des-hon-neur res-pont res-pon-ce a-prin-drent vien-nent onc-ques o-rent cho-ses fem-mes fem-me bes-te gran-des e-thi-mo-lo-gies tien-nent toute-voies Joa-chim Pau-lus Ora-cius Salus-tius des-soubz jus-ques Rom-me amon-nes-te-ment Mittel-hoch-deutsche Bayer-ische pe-rilz res-pon-di-rent Pe-re-gri-nus gas-tees trans-mu-ta-cions res-jouïs-sons res-pon-di dient biau biaux biaus res-pon-de res-pon-du GAHOM res-train-dre res-pon-doit}
 

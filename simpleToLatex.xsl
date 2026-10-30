@@ -55,7 +55,19 @@
     </xsl:template>
 
     <xsl:template match="tei:seg[@type='segApp']">
-      <xsl:text>\edlabel{b</xsl:text><xsl:value-of select="@xml:id"/><xsl:text>}</xsl:text><xsl:apply-templates/><xsl:text>\edlabel{e</xsl:text><xsl:value-of select="@xml:id"/><xsl:text>}</xsl:text>
+      <xsl:variable name="body"><xsl:apply-templates/></xsl:variable>
+      <xsl:choose>
+        <xsl:when test="contains($body, '\edtext') or contains($body, '\footnote') or contains($body, '\Fpar') or contains($body, '\vadjust')">
+          <xsl:text>\edlabel{b</xsl:text><xsl:value-of select="@xml:id"/><xsl:text>}</xsl:text>
+          <xsl:value-of select="$body"/>
+          <xsl:text>\edlabel{e</xsl:text><xsl:value-of select="@xml:id"/><xsl:text>}</xsl:text>
+        </xsl:when>
+        <xsl:otherwise>
+          <xsl:text>\simplelemma{\edlabel{b</xsl:text><xsl:value-of select="@xml:id"/><xsl:text>}</xsl:text>
+          <xsl:value-of select="$body"/>
+          <xsl:text>\edlabel{e</xsl:text><xsl:value-of select="@xml:id"/><xsl:text>}}</xsl:text>
+        </xsl:otherwise>
+      </xsl:choose>
     </xsl:template>
 
     <xsl:template match="tei:note[@target and (@place='footA' or @place='footB')]">
