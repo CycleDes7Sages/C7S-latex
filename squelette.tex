@@ -39,8 +39,9 @@
 
 \usepackage{reledmac}
 
-%pour débugguer les index....
-%\usepackage{hyperref}
+% Index page numbers are links. hidelinks keeps the printed page unmarked.
+% Loaded after reledmac and before the lempush block, which patches \edlabel.
+\usepackage[hidelinks]{hyperref}
 
 
 \usepackage[most]{tcolorbox}
@@ -111,6 +112,34 @@
 \def\affichRef#1{%
   \my@affichRef 0,-1,-1,#1,\relax\noexpand\@eolst%
 }
+% Each printed page number links to the first label that fell on that page.
+\newcommand{\idxShow}[1]{%
+  \ifcsname idx@lab@#1\endcsname
+    \expandafter\hyperref\expandafter[\csname idx@lab@#1\endcsname]{#1}%
+  \else
+    #1%
+  \fi
+}
+% #1 : comma-separated label ids, in document order.
+\newcommand{\listePages}[1]{%
+  \begingroup
+  \def\idx@pages{}%
+  \def\idx@prev{-1}%
+  \@for\idx@id:=#1\do{%
+    \edef\idx@page{\getpagerefnumber{\idx@id}}%
+    \ifnum\idx@page=\idx@prev\else
+      \ifx\idx@pages\@empty
+        \edef\idx@pages{\idx@page}%
+      \else
+        \edef\idx@pages{\idx@pages,\idx@page}%
+      \fi
+      \expandafter\edef\csname idx@lab@\idx@page\endcsname{\idx@id}%
+      \edef\idx@prev{\idx@page}%
+    \fi
+  }%
+  \expandafter\affichRef\expandafter{\idx@pages}%
+  \endgroup
+}
 % #1 : tiret (0 ou 1)
 % #2 : precedent traité
 % #3 : précédent écrit
@@ -123,9 +152,9 @@
         \count255 #3\relax
         \advance\count255 by 1
         \ifnum\count255=#2
-           \def\next{, \ignorespaces #2}%
+           \def\next{, \idxShow{#2}}%
         \else
-           \def\next{--\ignorespaces #2}%
+           \def\next{--\idxShow{#2}}%
         \fi
      \else%
         \def\next{\relax}%
@@ -143,7 +172,7 @@
 % #5 : queue
 \def\my@affichRefNonVide#1,#2,#3,#4,#5\@eolst{%
   \ifnum#2=-1
-     \ignorespaces #4%
+     \idxShow{#4}%
      \def\next{\my@affichRef0,#4,#4,#5\@eolst}%
   \else
        \ifnum#2=#4%
@@ -158,15 +187,15 @@
                    \count255 #3\relax
                    \advance\count255 by 1
                    \ifnum\count255=#2
-                      , \ignorespaces #2, %
+                      , \idxShow{#2}, %
                    \else
-                      --\ignorespaces #2, %
+                      --\idxShow{#2}, %
                    \fi
                    \def\next{\relax}%
                 \else , % 
                       \def\next{relax}%
                 \fi%
-                \ignorespaces #4%
+                \idxShow{#4}%
                 \def\next{\my@affichRef0,#4,#4,#5\@eolst}%
            \fi%
        \fi%

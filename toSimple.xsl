@@ -8,14 +8,62 @@
   
   <xsl:param name="manuscritDeBase1">V2</xsl:param>
   <xsl:param name="manuscritDeBase2">V3</xsl:param>
+  <!-- A key at or above its threshold is indexed once per chapter.
+       A key below it is indexed at every occurrence. -->
+  <xsl:param name="seuilPersonnesFrequentes" select="40" as="xs:integer"/>
+  <xsl:param name="seuilLieuxFrequents" select="40" as="xs:integer"/>
+
+  <xsl:variable name="nomsEdition" select="//tei:text//(tei:persName | tei:rs[@type='person'])[not(ancestor::tei:note) and not(ancestor::tei:rdg)]"/>
+  <xsl:variable name="lieuxEdition" select="//tei:text//tei:placeName[not(ancestor::tei:note) and not(ancestor::tei:rdg)]"/>
+
+  <xsl:variable name="idsIndex">
+    <xsl:call-template name="ids-pour">
+      <xsl:with-param name="noeuds" select="$nomsEdition"/>
+      <xsl:with-param name="seuil" select="$seuilPersonnesFrequentes"/>
+    </xsl:call-template>
+    <xsl:call-template name="ids-pour">
+      <xsl:with-param name="noeuds" select="$lieuxEdition"/>
+      <xsl:with-param name="seuil" select="$seuilLieuxFrequents"/>
+    </xsl:call-template>
+  </xsl:variable>
+
+  <xsl:key name="idx-selected" match="tei:id" use="string(.)"/>
+
+  <xsl:template name="ids-pour">
+    <xsl:param name="noeuds"/>
+    <xsl:param name="seuil"/>
+    <xsl:for-each-group select="$noeuds" group-by="@key">
+      <xsl:choose>
+	<xsl:when test="count(current-group()) &lt; $seuil">
+	  <xsl:for-each select="current-group()">
+	    <id><xsl:value-of select="generate-id()"/></id>
+	  </xsl:for-each>
+	</xsl:when>
+	<xsl:otherwise>
+	  <xsl:for-each-group select="current-group()" group-by="generate-id(ancestor::tei:div[parent::tei:body][1])">
+	    <id><xsl:value-of select="generate-id(current-group()[1])"/></id>
+	  </xsl:for-each-group>
+	</xsl:otherwise>
+      </xsl:choose>
+    </xsl:for-each-group>
+  </xsl:template>
+
+  <xsl:function name="atilf:idxId" as="xs:string?">
+    <xsl:param name="n" as="element()"/>
+    <xsl:if test="exists(key('idx-selected', generate-id($n), $idsIndex))">
+      <xsl:sequence select="concat('idx', generate-id($n))"/>
+    </xsl:if>
+  </xsl:function>
 
   <xsl:variable name="personnes">
     <PERS>
-      <xsl:for-each select="//tei:text//tei:persName | //tei:text//tei:rs[@type='person']">
+      <xsl:for-each select="$nomsEdition">
 	<xsl:copy>
-	  <xsl:for-each select="@*">
-	    <xsl:copy/>
-	  </xsl:for-each>
+	  <xsl:copy-of select="@*"/>
+	  <xsl:variable name="idx" select="atilf:idxId(.)"/>
+	  <xsl:if test="$idx">
+	    <xsl:attribute name="idx" select="$idx"/>
+	  </xsl:if>
 	  <xsl:variable name="txt">
 	    <xsl:apply-templates mode="texte"/>
 	  </xsl:variable>
@@ -23,6 +71,24 @@
 	</xsl:copy>
       </xsl:for-each>
     </PERS>
+  </xsl:variable>
+
+  <xsl:variable name="lieux">
+    <LIEUX>
+      <xsl:for-each select="$lieuxEdition">
+	<xsl:copy>
+	  <xsl:copy-of select="@*"/>
+	  <xsl:variable name="idx" select="atilf:idxId(.)"/>
+	  <xsl:if test="$idx">
+	    <xsl:attribute name="idx" select="$idx"/>
+	  </xsl:if>
+	  <xsl:variable name="txt">
+	    <xsl:apply-templates mode="texte"/>
+	  </xsl:variable>
+	  <xsl:value-of select="normalize-space(replace($txt, '&#x0a;', ' '))"/>
+	</xsl:copy>
+      </xsl:for-each>
+    </LIEUX>
   </xsl:variable>
   
 
@@ -177,35 +243,58 @@
       <text>
 	<body>
 	 <xsl:apply-templates select="//tei:body/node()"/>
-	 <div type="index">
-	   <head>Index des personnes</head>
-
-	   <list type="indexKeys">
-	   <xsl:for-each-group select="$personnes//tei:persName | $personnes//tei:rs" group-by="@key">
-	     <xsl:sort select="upper-case(current-grouping-key())" lang="fr"/>
-	     <item>
-	       <label><xsl:value-of select="replace(current-grouping-key(), '#', '')"/></label>
-	       <list type="indexOccs">
-		 <xsl:for-each-group select="current-group()" group-by="text()">
-		   <xsl:sort select="upper-case(current-grouping-key())" lang="fr"/>
-		   <item>
-	       <label><xsl:value-of select="replace(current-grouping-key(), '#', '')"/></label>
-	       <xsl:text> ; </xsl:text>
-	       <!--<xsl:for-each select="current-group()">
-		 
-		 </xsl:for-each>-->
-		   </item>
-	     </xsl:for-each-group>
-	       </list>
-	     </item>
-	   </xsl:for-each-group>
-
-	   </list>
-	 </div>
-	 <!--<head>Index des lieux</head>-->
+	 <xsl:call-template name="ecrire-index">
+	   <xsl:with-param name="titre">Index des personnes</xsl:with-param>
+	   <xsl:with-param name="noeuds" select="$personnes//tei:persName | $personnes//tei:rs"/>
+	 </xsl:call-template>
+	 <xsl:call-template name="ecrire-index">
+	   <xsl:with-param name="titre">Index des lieux</xsl:with-param>
+	   <xsl:with-param name="noeuds" select="$lieux//tei:placeName"/>
+	 </xsl:call-template>
 	</body>
 	 </text>
        </TEI>
+  </xsl:template>
+
+  <xsl:template name="ecrire-index">
+    <xsl:param name="titre"/>
+    <xsl:param name="noeuds"/>
+    <div type="index">
+      <head><xsl:value-of select="$titre"/></head>
+      <list type="indexKeys">
+	<xsl:for-each-group select="$noeuds" group-by="@key">
+	  <xsl:sort select="upper-case(current-grouping-key())" lang="fr"/>
+	  <item>
+	    <label><xsl:value-of select="replace(current-grouping-key(), '#', '')"/></label>
+	    <list type="indexOccs">
+	      <xsl:for-each-group select="current-group()" group-by="string(.)">
+		<xsl:sort select="upper-case(current-grouping-key())" lang="fr"/>
+		<item>
+		  <label><xsl:value-of select="replace(current-grouping-key(), '#', '')"/></label>
+		  <xsl:text> ; </xsl:text>
+		</item>
+	      </xsl:for-each-group>
+	    </list>
+	    <list type="indexRefs">
+	      <xsl:for-each select="current-group()[@idx]">
+		<ref target="{@idx}"/>
+	      </xsl:for-each>
+	    </list>
+	  </item>
+	</xsl:for-each-group>
+      </list>
+    </div>
+  </xsl:template>
+
+  <xsl:template match="tei:persName | tei:placeName | tei:rs[@type='person']">
+    <xsl:copy>
+      <xsl:apply-templates select="@*"/>
+      <xsl:variable name="idx" select="atilf:idxId(.)"/>
+      <xsl:if test="$idx">
+	<xsl:attribute name="xml:id" select="$idx"/>
+      </xsl:if>
+      <xsl:apply-templates select="node()"/>
+    </xsl:copy>
   </xsl:template>
 
   <xsl:template match="*">

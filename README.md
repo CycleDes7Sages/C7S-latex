@@ -48,31 +48,21 @@ This step rewrites the edition into a flatter TEI that the LaTeX step can follow
 * Numbered paragraphs become margin section marks. 
 * Dialogue is set with French *guillemets*, and a later speech in the same exchange starts with a dash (`\Fpar --`). 
 
-The same step sets rubrics, Latin, and numbers, marks superscript additions and expansions, sends critical notes to the **B** apparatus, drops figures, and appends an index of persons grouped by their key.
+The same step sets rubrics, Latin, and numbers, marks superscript additions and expansions, sends critical notes to the **B** apparatus, drops figures, and appends two indexes grouped by their key: an index of persons and an index of places. A person that occurs at least `seuilPersonnesFrequentes` times (default 40), or a place that occurs at least `seuilLieuxFrequents` times (default 40), is linked only at its first occurrence in each chapter. Every other name is linked at each occurrence. The links are page numbers and point at the base text.
 
 * convert simplified XML to the LaTeX source in `simpleToLatex.xsl` 
 
-Result of this step converts the XML to the LaTeX source. Each top-level division starts a numbered section (`\clearpage`, `\beginnumbering` / `\endnumbering`), and paragraphs become `\pstart` / `\pend`. A marked span becomes a pair of `\edlabel`s. A note that points at that span becomes `\edtext` with `\xxref` and either `\Afootnote` or `\Bfootnote`. Editorial notes without a target become `\footnoteB` or `\footnoteC`. Highlighting becomes italics, bold, small caps, superscript, or underline, and margin notes become `\ledsidenote`.
+Result of this step converts the XML to the LaTeX source. Each top-level division starts a numbered section (`\clearpage`, `\beginnumbering` / `\endnumbering`), and paragraphs become `\pstart` / `\pend`. A marked span becomes a pair of `\edlabel`s. A note that points at that span becomes `\edtext` with `\xxref` and either `\Afootnote` or `\Bfootnote`. Editorial notes without a target become `\footnoteB` or `\footnoteC`. Highlighting becomes italics, bold, small caps, superscript, or underline, and margin notes become `\ledsidenote`. A name selected for the index is preceded by a `\label`. Each index entry prints those labels as linked, de-duplicated page numbers (`\listePages` in `squelette.tex`).
 
 ### Explanation of subsequent typesetting passes on `squelette`
+
+with `--no-lempush` flag:
 
 * `volume.tex` numbers the text (`\beginnumbering`, `\pstart` / `\pend`) and marks each variant with `\edlabel`, `\edtext`, and `\xxref`. On a single run, `reledmac` can record where those labels fell, but it cannot yet print the apparatus against the final line numbers.
 * **Pass 1** typesets the text and writes the line numbers, labels, and note text into auxiliary files  (`squelette.aux`, `squelette.1`, `squelette.2`, …, `squelette.Aend`, and the `squelette.eledsec*` files). The notes are not yet in their final place. On the last build this PDF had 738 pages.
 * **Pass 2** reads those files and inserts the critical notes. The notes take space, so the text reflows and the line numbers change. The PDF settled at 712 pages.
 * **Passes 3 and 4** do this again. Each run feeds the previous run's line numbers back into the notes. After pass 2 the page count stayed at 712; the later runs keep the line references inside the apparatus in step with the text.
 
-## Changes to the LaTeX / XSL pipeline
+Without the flag, additional step checks for apparatus entries crossing the page boundary. Each typesetting pass now adds only the earliest one-line lemma that still crosses a page, then the book is set again. The build stops after two passes in a row add nothing, so a crossing created by the last push is still picked up. The cap is 80 passes, but so far 50+ passes were sufficient (in line with 50+ entries found in the default typesetting).
 
-### Apparatus entries split over two pages
-
-> A lemma that begins on one page and ends on the next is printed as a page-and-line range. There were 54 such cases. Most crossed by a single line.
-
-Solution: 
-
-A lemma that fits on one line, and that does not contain a nested note, is set as one box, with both reference points inside the box. A page break cannot fall inside it. Lemmas wider than the line, and lemmas that contain a nested note, stay ordinary text, because boxing those drops the note or leaves a hole in the page. About 15,370 of the 15,890 lemmas are boxed.
-
-Side effects: 
-
-* page increase to 715 (from 712)
-* number of cross-page lemmas down from 54 to 18; all remaining ones are longer that a line or contain a nested note; keeping them on one page would leave large empty regions
-* boxing stops a line breaking inside the lemma, and in some cases two separate entries were forced on one line causing line overflow (e.g. `[Sire, dist il, bien dites.]` followed by `Adont n’i ot nul d’elz qui ne feist escrire sa volenté`); countermeasured causes cases of orphaned `[` and a wide gap 
+Multi-line lemmas are unchanged and still print as ranges. Five one-line lemmas still crosses a page.

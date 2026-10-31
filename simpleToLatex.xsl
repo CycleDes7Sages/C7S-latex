@@ -17,8 +17,7 @@
   <xsl:template match="tei:head">
     <xsl:choose>
       <xsl:when test="ancestor::tei:div[@type='index']">
-	<xsl:text>div index</xsl:text>
-	<xsl:text>\begin{center}\textsc{</xsl:text><xsl:apply-templates/><xsl:text>x}\end{center}</xsl:text>
+	<xsl:text>\begin{center}\textsc{</xsl:text><xsl:apply-templates/><xsl:text>}\end{center}</xsl:text>
 	<xsl:text>&#x0a;&#x0a;&#x0a;</xsl:text>
 	<xsl:text>\vspace*{0.5cm}&#x0a;</xsl:text>
       </xsl:when>
@@ -43,7 +42,14 @@
     </xsl:template>
 
     <xsl:template match="tei:div[@type='index']">
-      <xsl:text>div index</xsl:text>
+      <xsl:text>\clearpage&#x0a;</xsl:text>
+      <xsl:apply-templates/>
+    </xsl:template>
+
+    <xsl:template match="tei:persName[@xml:id] | tei:placeName[@xml:id] | tei:rs[@xml:id]">
+      <xsl:text>\label{</xsl:text>
+      <xsl:value-of select="@xml:id"/>
+      <xsl:text>}</xsl:text>
       <xsl:apply-templates/>
     </xsl:template>
     
@@ -166,6 +172,14 @@
        <xsl:text>\textsc{</xsl:text>
        <xsl:apply-templates/>
        <xsl:text>} : </xsl:text>
+     </xsl:template>
+
+     <xsl:template match="tei:list[@type='indexRefs']">
+       <xsl:if test="tei:ref">
+	 <xsl:text>\listePages{</xsl:text>
+	 <xsl:value-of select="string-join(tei:ref/@target, ',')"/>
+	 <xsl:text>}</xsl:text>
+       </xsl:if>
      </xsl:template>
      
 </xsl:stylesheet>
