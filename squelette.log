@@ -1,12 +1,9 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026/Homebrew) (preloaded format=xelatex 2026.3.4)  30 OCT 2026 09:51
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026/Homebrew) (preloaded format=xelatex 2026.3.4)  31 OCT 2026 08:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**squelette.tex
+**\def\lempushon{0}\input{squelette.tex}
 (./squelette.tex
-LaTeX2e <2025-11-01>
-L3 programming layer <2026-01-19>
-
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/memoir/memoir
 .cls
 Document Class: memoir 2025/11/04 v3.8.4b configurable book, report, article do
@@ -973,6 +970,122 @@ Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
 \tabHilfbox=\box118
 \eled@sectioning@out=\write10
 )
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/hyperref/hype
+rref.sty
+Package: hyperref 2026-01-29 v7.01p Hypertext links for LaTeX
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/kvdefinekey
+s/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pdfescape/p
+dfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pdftexcmds/
+pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/hycolor/hycol
+or.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/stringenc/s
+tringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen333
+\Hy@linkcounter=\count478
+\Hy@pagecounter=\count479
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/hyperref/pd1e
+nc.def
+File: pd1enc.def 2026-01-29 v7.01p Hyperref: PDFDocEncoding definition (HO)
+)
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/intcalc/int
+calc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count480
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/hyperref/puen
+c.def
+File: puenc.def 2026-01-29 v7.01p Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4201.
+Package hyperref Info: Link nesting OFF on input line 4206.
+Package hyperref Info: Hyper index ON on input line 4209.
+Package hyperref Info: Plain pages OFF on input line 4216.
+Package hyperref Info: Backreferencing OFF on input line 4221.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4468.
+\c@Hy@tempcnt=\count481
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4807.
+\XeTeXLinkMargin=\dimen334
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/bitset/bits
+et.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/bigintcalc/
+bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count482
+\Field@Width=\dimen335
+\Fld@charsize=\dimen336
+Package hyperref Info: Hyper figures OFF on input line 6084.
+Package hyperref Info: Link nesting OFF on input line 6089.
+Package hyperref Info: Hyper index ON on input line 6092.
+Package hyperref Info: backreferencing OFF on input line 6099.
+Package hyperref Info: Link coloring OFF on input line 6104.
+Package hyperref Info: Link coloring with OCG OFF on input line 6109.
+Package hyperref Info: PDF/A mode OFF on input line 6114.
+\Hy@abspage=\count483
+\c@Item=\count484
+\c@Hfootnote=\count485
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/hyperref/hxet
+ex.def
+File: hxetex.def 2026-01-29 v7.01p Hyperref driver for XeTeX
+\pdfm@box=\box119
+\c@Hy@AnnotLevel=\count486
+\HyField@AnnotCount=\count487
+\Fld@listcount=\count488
+\c@bookmark@seq@number=\count489
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/rerunfilechec
+k/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/uniquecount
+er/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip274
+)
+(/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/memoir/memhfi
+xc.sty
+Package: memhfixc 2025/09/16 v1.24 hyperref package fixes for memoir class
+\c@memhycontfloat=\count490
+\c@mem@Hpagenote=\count491
+)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tco
 lorbox.sty
 Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
@@ -986,12 +1099,12 @@ r/pgf.sty
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/utiliti
 es/pgfutil-common.tex
 \pgfutil@everybye=\toks40
-\pgfutil@tempdima=\dimen333
-\pgfutil@tempdimb=\dimen334
+\pgfutil@tempdima=\dimen337
+\pgfutil@tempdimb=\dimen338
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/utiliti
 es/pgfutil-latex.def
-\pgfutil@abb=\box119
+\pgfutil@abb=\box120
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/utiliti
 es/pgfrcs.code.tex
@@ -1018,26 +1131,26 @@ es/pgfkeys.code.tex
 es/pgfkeyslibraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks43
 ))
-\pgf@x=\dimen335
-\pgf@y=\dimen336
-\pgf@xa=\dimen337
-\pgf@ya=\dimen338
-\pgf@xb=\dimen339
-\pgf@yb=\dimen340
-\pgf@xc=\dimen341
-\pgf@yc=\dimen342
-\pgf@xd=\dimen343
-\pgf@yd=\dimen344
+\pgf@x=\dimen339
+\pgf@y=\dimen340
+\pgf@xa=\dimen341
+\pgf@ya=\dimen342
+\pgf@xb=\dimen343
+\pgf@yb=\dimen344
+\pgf@xc=\dimen345
+\pgf@yc=\dimen346
+\pgf@xd=\dimen347
+\pgf@yd=\dimen348
 \w@pgf@writea=\write11
 \r@pgf@reada=\read4
-\c@pgf@counta=\count478
-\c@pgf@countb=\count479
-\c@pgf@countc=\count480
-\c@pgf@countd=\count481
+\c@pgf@counta=\count492
+\c@pgf@countb=\count493
+\c@pgf@countc=\count494
+\c@pgf@countd=\count495
 \t@pgf@toka=\toks44
 \t@pgf@tokb=\toks45
 \t@pgf@tokc=\toks46
-\pgf@sys@id@count=\count482
+\pgf@sys@id@count=\count496
 
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/systeml
 ayer/pgf.cfg
@@ -1057,13 +1170,13 @@ File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
 ayer/pgfsys-common-pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 )
-\pgfsys@objnum=\count483
+\pgfsys@objnum=\count497
 )))
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/systeml
 ayer/pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count484
-\pgfsyssoftpath@bigbuffer@items=\count485
+\pgfsyssoftpath@smallbuffer@items=\count498
+\pgfsyssoftpath@bigbuffer@items=\count499
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/systeml
 ayer/pgfsysprotocol.code.tex
@@ -1100,9 +1213,9 @@ fmath.code.tex
 fmathutil.code.tex)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/math/pg
 fmathparser.code.tex
-\pgfmath@dimen=\dimen345
-\pgfmath@count=\count486
-\pgfmath@box=\box120
+\pgfmath@dimen=\dimen349
+\pgfmath@count=\count500
+\pgfmath@box=\box121
 \pgfmath@toks=\toks47
 \pgfmath@stack@operand=\toks48
 \pgfmath@stack@operation=\toks49
@@ -1129,59 +1242,59 @@ fmathfunctions.integerarithmetics.code.tex)
 fmathcalc.code.tex)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/math/pg
 fmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count487
+\c@pgfmathroundto@lastzeros=\count501
 ))
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/math/pg
 fint.code.tex)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@picminx=\dimen346
-\pgf@picmaxx=\dimen347
-\pgf@picminy=\dimen348
-\pgf@picmaxy=\dimen349
-\pgf@pathminx=\dimen350
-\pgf@pathmaxx=\dimen351
-\pgf@pathminy=\dimen352
-\pgf@pathmaxy=\dimen353
-\pgf@xx=\dimen354
-\pgf@xy=\dimen355
-\pgf@yx=\dimen356
-\pgf@yy=\dimen357
-\pgf@zx=\dimen358
-\pgf@zy=\dimen359
+\pgf@picminx=\dimen350
+\pgf@picmaxx=\dimen351
+\pgf@picminy=\dimen352
+\pgf@picmaxy=\dimen353
+\pgf@pathminx=\dimen354
+\pgf@pathmaxx=\dimen355
+\pgf@pathminy=\dimen356
+\pgf@pathmaxy=\dimen357
+\pgf@xx=\dimen358
+\pgf@xy=\dimen359
+\pgf@yx=\dimen360
+\pgf@yy=\dimen361
+\pgf@zx=\dimen362
+\pgf@zy=\dimen363
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@path@lastx=\dimen360
-\pgf@path@lasty=\dimen361
+\pgf@path@lastx=\dimen364
+\pgf@path@lasty=\dimen365
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@shorten@end@additional=\dimen362
-\pgf@shorten@start@additional=\dimen363
+\pgf@shorten@end@additional=\dimen366
+\pgf@shorten@start@additional=\dimen367
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfpic=\box121
-\pgf@hbox=\box122
-\pgf@layerbox@main=\box123
-\pgf@picture@serial@count=\count488
+\pgfpic=\box122
+\pgf@hbox=\box123
+\pgf@layerbox@main=\box124
+\pgf@picture@serial@count=\count502
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgflinewidth=\dimen364
+\pgflinewidth=\dimen368
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@pt@x=\dimen365
-\pgf@pt@y=\dimen366
-\pgf@pt@temp=\dimen367
+\pgf@pt@x=\dimen369
+\pgf@pt@y=\dimen370
+\pgf@pt@temp=\dimen371
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorequick.code.tex
@@ -1198,14 +1311,14 @@ File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowsep=\dimen368
+\pgfarrowsep=\dimen372
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@max=\dimen369
-\pgf@sys@shading@range@num=\count489
-\pgf@shadingcount=\count490
+\pgf@max=\dimen373
+\pgf@sys@shading@range@num=\count503
+\pgf@shadingcount=\count504
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcoreimage.code.tex
@@ -1214,7 +1327,7 @@ File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfexternal@startupbox=\box124
+\pgfexternal@startupbox=\box125
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/basicla
 yer/pgfcorelayers.code.tex
@@ -1235,7 +1348,7 @@ File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/modules
 /pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfnodeparttextbox=\box125
+\pgfnodeparttextbox=\box126
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/modules
 /pgfmoduleplot.code.tex
@@ -1244,8 +1357,8 @@ File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/pgf/compatibi
 lity/pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@nodesepstart=\dimen370
-\pgf@nodesepend=\dimen371
+\pgf@nodesepstart=\dimen374
+\pgf@nodesepend=\dimen375
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/pgf/compatibi
 lity/pgfcomp-version-1-18.sty
@@ -1264,8 +1377,8 @@ fmath.code.tex))
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/utiliti
 es/pgffor.code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
-\pgffor@iter=\dimen372
-\pgffor@skip=\dimen373
+\pgffor@iter=\dimen376
+\pgffor@skip=\dimen377
 \pgffor@stack=\toks50
 \pgffor@toks=\toks51
 ))
@@ -1276,34 +1389,34 @@ Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/librari
 es/pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count491
-\pgfplotmarksize=\dimen374
+\pgf@plot@mark@count=\count505
+\pgfplotmarksize=\dimen378
 )
-\tikz@lastx=\dimen375
-\tikz@lasty=\dimen376
-\tikz@lastxsaved=\dimen377
-\tikz@lastysaved=\dimen378
-\tikz@lastmovetox=\dimen379
-\tikz@lastmovetoy=\dimen380
-\tikzleveldistance=\dimen381
-\tikzsiblingdistance=\dimen382
-\tikz@figbox=\box126
-\tikz@figbox@bg=\box127
-\tikz@tempbox=\box128
-\tikz@tempbox@bg=\box129
-\tikztreelevel=\count492
-\tikznumberofchildren=\count493
-\tikznumberofcurrentchild=\count494
-\tikz@fig@count=\count495
+\tikz@lastx=\dimen379
+\tikz@lasty=\dimen380
+\tikz@lastxsaved=\dimen381
+\tikz@lastysaved=\dimen382
+\tikz@lastmovetox=\dimen383
+\tikz@lastmovetoy=\dimen384
+\tikzleveldistance=\dimen385
+\tikzsiblingdistance=\dimen386
+\tikz@figbox=\box127
+\tikz@figbox@bg=\box128
+\tikz@tempbox=\box129
+\tikz@tempbox@bg=\box130
+\tikztreelevel=\count506
+\tikznumberofchildren=\count507
+\tikznumberofcurrentchild=\count508
+\tikz@fig@count=\count509
 
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/modules
 /pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count496
-\pgfmatrixcurrentcolumn=\count497
-\pgf@matrix@numberofcolumns=\count498
+\pgfmatrixcurrentrow=\count510
+\pgfmatrixcurrentcolumn=\count511
+\pgf@matrix@numberofcolumns=\count512
 )
-\tikz@expandcount=\count499
+\tikz@expandcount=\count513
 
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/generic/pgf/fronten
 dlayer/tikz/libraries/tikzlibrarytopaths.code.tex
@@ -1319,27 +1432,27 @@ Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
 )
 \@envbody=\toks52
 )
-\tcb@titlebox=\box130
-\tcb@upperbox=\box131
-\tcb@lowerbox=\box132
-\tcb@phantombox=\box133
-\c@tcbbreakpart=\count500
-\c@tcblayer=\count501
-\c@tcolorbox@number=\count502
-\l__tcobox_tmpa_box=\box134
-\l__tcobox_tmpa_dim=\dimen383
-\tcb@temp=\box135
+\tcb@titlebox=\box131
+\tcb@upperbox=\box132
+\tcb@lowerbox=\box133
+\tcb@phantombox=\box134
+\c@tcbbreakpart=\count514
+\c@tcblayer=\count515
+\c@tcolorbox@number=\count516
+\l__tcobox_tmpa_box=\box135
+\l__tcobox_tmpa_dim=\dimen387
 \tcb@temp=\box136
 \tcb@temp=\box137
 \tcb@temp=\box138
+\tcb@temp=\box139
 
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tcb
 raster.code.tex
 Library (tcolorbox): 'tcbraster.code.tex' version '6.9.0'
-\c@tcbrastercolumn=\count503
-\c@tcbrasterrow=\count504
-\c@tcbrasternum=\count505
-\c@tcbraster=\count506
+\c@tcbrastercolumn=\count517
+\c@tcbrasterrow=\count518
+\c@tcbrasternum=\count519
+\c@tcbraster=\count520
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tcb
 skins.code.tex
@@ -1356,7 +1469,7 @@ Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tikzfill/tikz
 libraryfill.image.code.tex
 File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
-\l__tikzfill_img_box=\box139
+\l__tikzfill_img_box=\box140
 ))
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tcb
 skinsjigsaw.code.tex
@@ -1372,9 +1485,9 @@ Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
 Package pdfcol Info: Interface disabled because of missing PDF mode of pdfTeX.
 )
 Package pdfcol Info: pdfTeX's color stacks are not available.
-\tcb@testbox=\box140
-\tcb@totalupperbox=\box141
-\tcb@totallowerbox=\box142
+\tcb@testbox=\box141
+\tcb@totalupperbox=\box142
+\tcb@totallowerbox=\box143
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tcb
 hooks.code.tex
@@ -1387,7 +1500,7 @@ Library (tcolorbox): 'tcbtheorems.code.tex' version '6.9.0'
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/amsmath/amsma
 th.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
-\@mathmargin=\skip274
+\@mathmargin=\skip275
 
 For additional information on amsmath, use the `?' option.
 
@@ -1399,61 +1512,61 @@ Package: amstext 2024/11/17 v2.01 AMS text
 n.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks53
-\ex@=\dimen384
+\ex@=\dimen388
 ))
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/amsmath/amsbs
 y.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
-\pmbraise@=\dimen385
+\pmbraise@=\dimen389
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/amsmath/amsop
 n.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
-\inf@bad=\count507
+\inf@bad=\count521
 LaTeX Info: Redefining \frac on input line 233.
-\uproot@=\count508
-\leftroot@=\count509
+\uproot@=\count522
+\leftroot@=\count523
 LaTeX Info: Redefining \overline on input line 398.
 LaTeX Info: Redefining \colon on input line 409.
-\classnum@=\count510
-\DOTSCASE@=\count511
+\classnum@=\count524
+\DOTSCASE@=\count525
 LaTeX Info: Redefining \ldots on input line 495.
 LaTeX Info: Redefining \dots on input line 498.
 LaTeX Info: Redefining \cdots on input line 619.
-\Mathstrutbox@=\box143
-\strutbox@=\box144
+\Mathstrutbox@=\box144
+\strutbox@=\box145
 LaTeX Info: Redefining \big on input line 721.
 LaTeX Info: Redefining \Big on input line 722.
 LaTeX Info: Redefining \bigg on input line 723.
 LaTeX Info: Redefining \Bigg on input line 724.
-\big@size=\dimen386
+\big@size=\dimen390
 LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
 LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
-\macc@depth=\count512
+\macc@depth=\count526
 LaTeX Info: Redefining \bmod on input line 904.
 LaTeX Info: Redefining \pmod on input line 909.
 LaTeX Info: Redefining \smash on input line 939.
 LaTeX Info: Redefining \relbar on input line 969.
 LaTeX Info: Redefining \Relbar on input line 970.
-\c@MaxMatrixCols=\count513
-\dotsspace@=\muskip17
-\c@parentequation=\count514
-\dspbrk@lvl=\count515
+\c@MaxMatrixCols=\count527
+\dotsspace@=\muskip18
+\c@parentequation=\count528
+\dspbrk@lvl=\count529
 \tag@help=\toks54
-\row@=\count516
-\column@=\count517
-\maxfields@=\count518
+\row@=\count530
+\column@=\count531
+\maxfields@=\count532
 \andhelp@=\toks55
-\eqnshift@=\dimen387
-\alignsep@=\dimen388
-\tagshift@=\dimen389
-\tagwidth@=\dimen390
-\totwidth@=\dimen391
-\lineht@=\dimen392
+\eqnshift@=\dimen391
+\alignsep@=\dimen392
+\tagshift@=\dimen393
+\tagwidth@=\dimen394
+\totwidth@=\dimen395
+\lineht@=\dimen396
 \@envbody=\toks56
-\multlinegap=\skip275
-\multlinetaggap=\skip276
+\multlinegap=\skip276
+\multlinetaggap=\skip277
 \mathdisplay@stack=\toks57
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
@@ -1461,10 +1574,10 @@ LaTeX Info: Redefining \] on input line 2951.
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tcb
 fitting.code.tex
 Library (tcolorbox): 'tcbfitting.code.tex' version '6.9.0'
-\tcbfitdim=\dimen393
-\tcb@lowerfitdim=\dimen394
-\tcb@upperfitdim=\dimen395
-\tcb@cur@hbadness=\count519
+\tcbfitdim=\dimen397
+\tcb@lowerfitdim=\dimen398
+\tcb@upperfitdim=\dimen399
+\tcb@cur@hbadness=\count533
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/tcolorbox/tcb
 listingsutf8.code.tex
@@ -1476,18 +1589,18 @@ Library (tcolorbox): 'tcblistings.code.tex' version '6.9.0'
 
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/listings/list
 ings.sty
-\lst@mode=\count520
-\lst@gtempboxa=\box145
+\lst@mode=\count534
+\lst@gtempboxa=\box146
 \lst@token=\toks58
-\lst@length=\count521
-\lst@currlwidth=\dimen396
-\lst@column=\count522
-\lst@pos=\count523
-\lst@lostspace=\dimen397
-\lst@width=\dimen398
-\lst@newlines=\count524
-\lst@lineno=\count525
-\lst@maxwidth=\dimen399
+\lst@length=\count535
+\lst@currlwidth=\dimen400
+\lst@column=\count536
+\lst@pos=\count537
+\lst@lostspace=\dimen401
+\lst@width=\dimen402
+\lst@newlines=\count538
+\lst@lineno=\count539
+\lst@maxwidth=\dimen403
 
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/listings/lstp
 atch.sty
@@ -1496,9 +1609,9 @@ File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/listings/lstm
 isc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count526
-\lst@skipnumbers=\count527
-\lst@framebox=\box146
+\c@lstnumber=\count540
+\lst@skipnumbers=\count541
+\lst@framebox=\box147
 )
 (/opt/homebrew/Cellar/texlive/20260301/share/texmf-dist/tex/latex/listings/list
 ings.cfg
@@ -1521,7 +1634,7 @@ Library (tcolorbox): 'tcblistingscore.code.tex' version '6.9.0'
 processing.code.tex
 Library (tcolorbox): 'tcbprocessing.code.tex' version '6.9.0'
 )
-\c@tcblisting=\count528
+\c@tcblisting=\count542
 ))
 Package tcolorbox Info: Library `listingsutf8' is compatible with pdftex only. 
 Library `listings` is loaded instead. on input line 29.
@@ -1557,22 +1670,26 @@ LaTeX Warning: Unused global option(s):
 (./squelette.aux)
 \openout1 = `squelette.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 195.
-LaTeX Font Info:    ... okay on input line 195.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 368.
+LaTeX Font Info:    ... okay on input line 368.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -1580,72 +1697,72 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup4
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 195.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 195.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 195.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 195.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 195.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 195.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 195.
-LaTeX Font Info:    Redeclaring math accent \check on input line 195.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 195.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 195.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 195.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 195.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 195.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 368.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 368.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 368.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 368.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 368.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 368.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 368.
+LaTeX Font Info:    Redeclaring math accent \check on input line 368.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 368.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 368.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 368.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 368.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 368.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 195.
+(Font)              `operators' in the math version `normal' on input line 368.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/LinLibertine(0)/m/n on input line 19
-5.
+(Font)                  OT1/cmr/m/n --> TU/LinLibertine(0)/m/n on input line 36
+8.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 195.
+(Font)              `operators' in the math version `bold' on input line 368.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/LinLibertine(0)/m/n on input line 1
-95.
+(Font)                  OT1/cmr/bx/n --> TU/LinLibertine(0)/m/n on input line 3
+68.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/LinLibertine(0)/m/n --> TU/LinLibertine(0)/m/n on in
-put line 195.
+put line 368.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/LinLibertine(0)/m/it on input line 
-195.
+368.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/LinLibertine(0)/b/n on input line 1
-95.
+(Font)                  OT1/cmr/bx/n --> TU/LinLibertine(0)/b/n on input line 3
+68.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 195.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 368.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 195.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 368.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/LinLibertine(0)/m/n --> TU/LinLibertine(0)/b/n on in
-put line 195.
+put line 368.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/LinLibertine(0)/b/it on input line
- 195.
+ 368.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 195.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 368.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 195.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 368.
 Package microtype Info: Patching ((r)e)ledmac to enable character protrusion.
-LaTeX Info: Redefining \microtypecontext on input line 195.
-Package microtype Info: Applying patch `item' on input line 195.
-Package microtype Info: Applying patch `toc' on input line 195.
-Package microtype Info: Applying patch `eqnum' on input line 195.
-Package microtype Info: Applying patch `footnote' on input line 195.
-Package microtype Info: Applying patch `verbatim' on input line 195.
-LaTeX Info: Redefining \microtypesetup on input line 195.
+LaTeX Info: Redefining \microtypecontext on input line 368.
+Package microtype Info: Applying patch `item' on input line 368.
+Package microtype Info: Applying patch `toc' on input line 368.
+Package microtype Info: Applying patch `eqnum' on input line 368.
+Package microtype Info: Applying patch `footnote' on input line 368.
+Package microtype Info: Applying patch `verbatim' on input line 368.
+LaTeX Info: Redefining \microtypesetup on input line 368.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -1696,7 +1813,12 @@ package with kernel methods
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-\c@lstlisting=\count529
+Package hyperref Info: Link coloring OFF on input line 368.
+ (./squelette.out) (./squelette.out)
+\@outlinefile=\write12
+\openout12 = `squelette.out'.
+
+\c@lstlisting=\count543
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: xetex
 * paper: a4paper
@@ -1730,7 +1852,8 @@ package with kernel methods
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- (./volume.tex Section 1 (./squelette.1)
+ (./volume.tex Section 1
+(./squelette.1)
 \openout4 = `squelette.1'.
 
 \openout5 = `squelette.Aend'.
@@ -1889,1783 +2012,1836 @@ Package reledmac Warning: 2 sidenotes on line 21 p. 70 on input line 109.
 
 [70] [71] [72] [73] [74] [75] [76] [77] [78] [79] [80]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 81 on input line 117.
+Package reledmac Warning: 2 sidenotes on line 12 p. 81 on input line 117.
 
-[81] [82]
+[81] [82] [83]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 84 on input line 118.
+Package reledmac Warning: 2 sidenotes on line 3 p. 84 on input line 118.
 
-[83]
 
-Package reledmac Warning: 2 sidenotes on line 26 p. 84 on input line 120.
+Package reledmac Warning: 2 sidenotes on line 1 p. 85 on input line 120.
 
 [84] [85]
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 86 on input line 122.
+Package reledmac Warning: 2 sidenotes on line 27 p. 86 on input line 122.
 
-
+[86]
 Underfull \hbox (badness 1117) in paragraph at lines 122--122
-[]$[]$\TU/LinLibertine(0)/m/it/9 il ne \TU/LinLibertine(0)/m/n/9 : La tradition
- donne deux leçons adiaphores, qui illustrent deux options
+[][]$[]$[][]\TU/LinLibertine(0)/m/it/9 il ne \TU/LinLibertine(0)/m/n/9 : La tra
+dition donne deux leçons adiaphores, qui illustrent deux options
  []
 
-[86] [87] [88] Section 5 (./squelette.5) (./squelette.eledsec5)
+[87] [88] [89] Section 5 (./squelette.5) (./squelette.eledsec5)
 \openout10 = `squelette.eledsec5'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 89 on input line 136.
+Package reledmac Warning: 2 sidenotes on line 22 p. 90 on input line 136.
 
-[89
+[90
 
 \openout4 = `squelette.5'.
 
-] [90] [91] [92] [93] [94]
+] [91] [92] [93] [94] [95]
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 95 on input line 139.
+Package reledmac Warning: 2 sidenotes on line 13 p. 96 on input line 139.
 
-[95] [96] [97] [98] [99]
+[96] [97] [98] [99] [100]
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 100 on input line 142.
-
-[100]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 102 on input line 144.
+Package reledmac Warning: 2 sidenotes on line 19 p. 101 on input line 142.
 
 [101]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 102 on input line 145.
+Package reledmac Warning: 2 sidenotes on line 1 p. 103 on input line 144.
 
-[102] [103]
+[102]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 104 on input line 147.
+Package reledmac Warning: 2 sidenotes on line 17 p. 103 on input line 145.
 
-[104] [105]
+[103] [104]
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 106 on input line 150.
+Package reledmac Warning: 2 sidenotes on line 20 p. 105 on input line 147.
 
-[106]
+[105] [106]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 107 on input line 151.
+Package reledmac Warning: 2 sidenotes on line 19 p. 107 on input line 150.
 
-[107] [108
+[107]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 108 on input line 151.
+
+[108] [109
 
 ] Section 6 (./squelette.6) (./squelette.eledsec6)
 \openout10 = `squelette.eledsec6'.
 
- [109
+ [110
 
 \openout4 = `squelette.6'.
 
-] [110]
+] [111]
 
-Package reledmac Warning: 2 sidenotes on line 8 p. 111 on input line 165.
+Package reledmac Warning: 2 sidenotes on line 8 p. 112 on input line 165.
 
-[111]
+[112]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 112 on input line 166.
+Package reledmac Warning: 2 sidenotes on line 7 p. 113 on input line 166.
 
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 112 on input line 167.
+Package reledmac Warning: 2 sidenotes on line 21 p. 113 on input line 167.
 
-[112] [113] [114] [115]
+[113] [114] [115] [116]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 116 on input line 171.
+Package reledmac Warning: 2 sidenotes on line 4 p. 117 on input line 171.
 
-[116]
+[117]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 117 on input line 173.
+Package reledmac Warning: 2 sidenotes on line 21 p. 118 on input line 173.
 
-[117] [118] [119] [120] Section 7 (./squelette.7) (./squelette.eledsec7)
+[118] [119] [120] [121] Section 7 (./squelette.7) (./squelette.eledsec7)
 \openout10 = `squelette.eledsec7'.
 
 
-[121
+[122
 
 \openout4 = `squelette.7'.
 
-] [122]
+] [123]
 
-Package reledmac Warning: 2 sidenotes on line 5 p. 123 on input line 188.
+Package reledmac Warning: 2 sidenotes on line 5 p. 124 on input line 188.
 
-[123] [124]
+[124] [125]
 Underfull \hbox (badness 1005) in paragraph at lines 189--190
-[][][]\TU/LinLibertine(0)/m/n/10.95 *[][]\TU/LinLibertine(0)/b/n/10.95 Q\TU/Lin
-Libertine(0)/m/n/10.95 ue vous diroie je? Moult furent conjoÿ de trop grant sig
-ne
+[][][] [][]\TU/LinLibertine(0)/m/n/10.95 *[][] [][]\TU/LinLibertine(0)/b/n/10.9
+5 Q\TU/LinLibertine(0)/m/n/10.95 ue vous diroie je? Moult furent conjoÿ de trop
+ grant signe
  []
 
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 125 on input line 190.
+Package reledmac Warning: 2 sidenotes on line 4 p. 126 on input line 190.
 
 
 Underfull \hbox (badness 1005) detected at line 190
-[][][][]\TU/LinLibertine(0)/m/n/10.95 *[][]\TU/LinLibertine(0)/b/n/10.95 Q\TU/L
-inLibertine(0)/m/n/10.95 ue vous diroie je? Moult furent conjoÿ de trop grant s
-igne
+[][][][] [][]\TU/LinLibertine(0)/m/n/10.95 *[][] [][]\TU/LinLibertine(0)/b/n/10
+.95 Q\TU/LinLibertine(0)/m/n/10.95 ue vous diroie je? Moult furent conjoÿ de tr
+op grant signe
  []
 
 
-Package reledmac Warning: 2 sidenotes on line 27 p. 125 on input line 192.
+Package reledmac Warning: 2 sidenotes on line 27 p. 126 on input line 192.
 
-[125]
+[126]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 127 on input line 194.
+Package reledmac Warning: 2 sidenotes on line 1 p. 128 on input line 194.
 
-[126] [127] [128] [129]
+[127] [128] [129] [130]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 130 on input line 197.
+Package reledmac Warning: 2 sidenotes on line 17 p. 131 on input line 197.
 
-[130] [131] [132]
+[131] [132] [133]
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 133 on input line 200.
+Package reledmac Warning: 2 sidenotes on line 13 p. 134 on input line 200.
 
-[133] [134]
+[134] [135]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 135 on input line 202.
+Package reledmac Warning: 2 sidenotes on line 10 p. 136 on input line 202.
 
-[135] [136] [137] [138] Section 8 (./squelette.8) (./squelette.eledsec8)
+[136] [137] [138] [139] Section 8 (./squelette.8) (./squelette.eledsec8)
 \openout10 = `squelette.eledsec8'.
 
 
-[139
+[140
 
 \openout4 = `squelette.8'.
 
-] [140] [141] [142]
+] [141] [142] [143]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 143 on input line 217.
-
-[143]
-
-Package reledmac Warning: 2 sidenotes on line 12 p. 144 on input line 219.
+Package reledmac Warning: 2 sidenotes on line 6 p. 144 on input line 217.
 
 [144]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 145 on input line 220.
+Package reledmac Warning: 2 sidenotes on line 12 p. 145 on input line 219.
 
 [145]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 146 on input line 222.
+Package reledmac Warning: 2 sidenotes on line 12 p. 146 on input line 220.
 
 [146]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 147 on input line 223.
+Package reledmac Warning: 2 sidenotes on line 12 p. 147 on input line 222.
 
-[147] [148] [149] [150] [151]
+[147]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 152 on input line 227.
+Package reledmac Warning: 2 sidenotes on line 14 p. 148 on input line 223.
 
-[152] [153] [154] [155] [156] Section 9 (./squelette.9) (./squelette.eledsec9)
+[148] [149] [150] [151] [152]
+
+Package reledmac Warning: 2 sidenotes on line 15 p. 153 on input line 227.
+
+[153] [154] [155] [156] [157] Section 9 (./squelette.9) (./squelette.eledsec9)
 \openout10 = `squelette.eledsec9'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 157 on input line 241.
+Package reledmac Warning: 2 sidenotes on line 3 p. 158 on input line 241.
 
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 157 on input line 242.
+Package reledmac Warning: 2 sidenotes on line 19 p. 158 on input line 242.
 
 
 Underfull \vbox (badness 3679) has occurred while \output is active []
 
- [157
+ [158
 
 \openout4 = `squelette.9'.
 
 ]
-[158]
+[159]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 159 on input line 245.
+Package reledmac Warning: 2 sidenotes on line 12 p. 160 on input line 245.
 
-[159] [160] [161]
+[160] [161] [162]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 162 on input line 248.
+Package reledmac Warning: 2 sidenotes on line 4 p. 163 on input line 248.
 
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 162 on input line 249.
+Package reledmac Warning: 2 sidenotes on line 15 p. 163 on input line 249.
 
-[162] [163] [164]
+[163] [164] [165]
 
-Package reledmac Warning: 2 sidenotes on line 5 p. 165 on input line 251.
-
-[165]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 167 on input line 253.
+Package reledmac Warning: 2 sidenotes on line 5 p. 166 on input line 251.
 
 [166]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 167 on input line 254.
+Package reledmac Warning: 2 sidenotes on line 1 p. 168 on input line 253.
 
-[167] [168] [169] [170] [171] [172] [173]
+[167]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 174 on input line 261.
+Package reledmac Warning: 2 sidenotes on line 11 p. 168 on input line 254.
 
-[174] [175]
+[168] [169] [170] [171] [172] [173] [174]
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 176 on input line 263.
+Package reledmac Warning: 2 sidenotes on line 20 p. 175 on input line 261.
 
-[176]
+[175] [176]
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 177 on input line 264.
+Package reledmac Warning: 2 sidenotes on line 13 p. 177 on input line 263.
 
-[177] [178] [179] [180] [181] [182] Section 10 (./squelette.10)
+[177]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 178 on input line 264.
+
+[178] [179] [180] [181] [182] [183] Section 10 (./squelette.10)
 (./squelette.eledsec10)
 \openout10 = `squelette.eledsec10'.
 
- [183
+ [184
 
 \openout4 = `squelette.10'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 184 on input line 280.
+Package reledmac Warning: 2 sidenotes on line 18 p. 185 on input line 280.
 
-[184] [185]
+[185] [186]
 Underfull \hbox (badness 2846) in paragraph at lines 281--282
 []\TU/LinLibertine(0)/m/n/10.95 –Par mon chief, dist Helcanus, encore nous vend
-ront [[][]genz[][]][][]
+ront [[][][]genz[][][]][][] [][]
  []
 
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 186 on input line 282.
+Package reledmac Warning: 2 sidenotes on line 6 p. 187 on input line 282.
 
 
 Underfull \hbox (badness 2846) detected at line 282
 [][]\TU/LinLibertine(0)/m/n/10.95 –Par mon chief, dist Helcanus, encore nous ve
-ndront [[][]genz[][]][][]
+ndront [[][][]genz[][][]][][] [][]
  []
 
-[186]
+[187]
 
-Package reledmac Warning: 2 sidenotes on line 8 p. 187 on input line 284.
+Package reledmac Warning: 2 sidenotes on line 8 p. 188 on input line 284.
 
-[187] [188] [189]
+[188]
+Underfull \hbox (badness 5519) in paragraph at lines 285--286
+[][][] [][]\TU/LinLibertine(0)/b/n/10.95 H\TU/LinLibertine(0)/m/n/10.95 elcanus
+ et son cousin [][][]ne finerent[][][][][] [][], [][][]ainz vindrent la terre
+ []
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 190 on input line 288.
 
-[190] [191] [192] [193] Section 11 (./squelette.11) (./squelette.eledsec11)
+Underfull \hbox (badness 5519) detected at line 286
+[][][][] [][]\TU/LinLibertine(0)/b/n/10.95 H\TU/LinLibertine(0)/m/n/10.95 elcan
+us et son cousin [][][]ne finerent[][][][][] [][], [][][]ainz vindrent la terre
+
+ []
+
+[189] [190]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 191 on input line 288.
+
+[191] [192] [193] [194] Section 11 (./squelette.11) (./squelette.eledsec11)
 \openout10 = `squelette.eledsec11'.
 
 
-[194
+[195
 
 \openout4 = `squelette.11'.
 
 ]
 Underfull \vbox (badness 1215) has occurred while \output is active []
 
- [195]
+ [196]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [196]
-[197] [198] [199] [200] [201]
+ [197]
+[198] [199] [200] [201] [202]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 203 on input line 306.
+Package reledmac Warning: 2 sidenotes on line 3 p. 204 on input line 306.
 
-[202] [203] [204] [205] [206] [207]
+[203] [204] [205] [206] [207] [208]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 208 on input line 313.
+Package reledmac Warning: 2 sidenotes on line 22 p. 209 on input line 313.
 
-[208]
+[209]
 Underfull \vbox (badness 2875) has occurred while \output is active []
 
- [209]
-[210] [211]
+ [210]
+[211] [212]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 212 on input line 316.
+Package reledmac Warning: 2 sidenotes on line 9 p. 213 on input line 316.
 
-[212] [213] [214] [215] Section 12 (./squelette.12) (./squelette.eledsec12)
+[213] [214] [215] [216] Section 12 (./squelette.12) (./squelette.eledsec12)
 \openout10 = `squelette.eledsec12'.
 
 
-[216
+[217
 
 \openout4 = `squelette.12'.
 
-] [217]
+] [218]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 218 on input line 331.
+Package reledmac Warning: 2 sidenotes on line 12 p. 219 on input line 331.
 
-[218] [219]
+[219] [220]
 Underfull \vbox (badness 2343) has occurred while \output is active []
 
- [220]
-[221]
-
-Package reledmac Warning: 2 sidenotes on line 7 p. 222 on input line 335.
-
+ [221]
 [222]
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 223 on input line 337.
+Package reledmac Warning: 2 sidenotes on line 7 p. 223 on input line 335.
 
-[223] [224]
+[223]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 225 on input line 339.
+Package reledmac Warning: 2 sidenotes on line 19 p. 224 on input line 337.
 
-[225] [226]
+[224] [225]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 227 on input line 341.
+Package reledmac Warning: 2 sidenotes on line 16 p. 226 on input line 339.
 
-[227]
+[226] [227]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 228 on input line 344.
+Package reledmac Warning: 2 sidenotes on line 4 p. 228 on input line 341.
 
 [228]
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 229 on input line 346.
+Package reledmac Warning: 2 sidenotes on line 18 p. 229 on input line 344.
 
-[229] [230]
+[229]
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 230 on input line 346.
+
+[230] [231]
 Underfull \vbox (badness 1270) has occurred while \output is active []
 
- [231]
-[232] [233] [234] Section 13 (./squelette.13) (./squelette.eledsec13)
+ [232]
+[233] [234] [235] Section 13 (./squelette.13) (./squelette.eledsec13)
 \openout10 = `squelette.eledsec13'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 235 on input line 360.
+Package reledmac Warning: 2 sidenotes on line 12 p. 236 on input line 360.
 
-[235
+[236
 
 \openout4 = `squelette.13'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 236 on input line 361.
+Package reledmac Warning: 2 sidenotes on line 16 p. 237 on input line 361.
 
 
-Package reledmac Warning: 2 sidenotes on line 2 p. 237 on input line 362.
+Package reledmac Warning: 2 sidenotes on line 2 p. 238 on input line 362.
 
-[236] [237]
+[237] [238]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 238 on input line 365.
-
-[238]
-
-Package reledmac Warning: 2 sidenotes on line 10 p. 239 on input line 366.
+Package reledmac Warning: 2 sidenotes on line 20 p. 239 on input line 365.
 
 [239]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 240 on input line 368.
-
-[240]
-Underfull \vbox (badness 1137) has occurred while \output is active []
-
- [241]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 243 on input line 372.
-
-[242] [243]
-
-Package reledmac Warning: 2 sidenotes on line 27 p. 244 on input line 375.
-
-[244]
-
-Package reledmac Warning: 2 sidenotes on line 13 p. 245 on input line 376.
-
-[245] [246] [247] [248] [249]
-
-Package reledmac Warning: 2 sidenotes on line 11 p. 250 on input line 380.
-
-[250] [251]
-
-Package reledmac Warning: 2 sidenotes on line 7 p. 252 on input line 382.
+Package reledmac Warning: 2 sidenotes on line 10 p. 240 on input line 366.
 
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 253 on input line 384.
+Underfull \vbox (badness 7116) has occurred while \output is active []
 
-[252]
+ [240]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 253 on input line 385.
+Package reledmac Warning: 2 sidenotes on line 8 p. 241 on input line 368.
 
-[253] [254] [255]
+[241]
+Underfull \vbox (badness 1147) has occurred while \output is active []
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 257 on input line 389.
+ [242]
 
-[256] [257]
+Package reledmac Warning: 2 sidenotes on line 28 p. 243 on input line 372.
 
-Package reledmac Warning: 2 sidenotes on line 5 p. 258 on input line 391.
+[243] [244]
 
-[258]
+Package reledmac Warning: 2 sidenotes on line 25 p. 245 on input line 375.
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 260 on input line 393.
+[245]
 
-[259] [260] [261]
+Package reledmac Warning: 2 sidenotes on line 11 p. 246 on input line 376.
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 262 on input line 397.
+[246] [247] [248] [249] [250]
 
-[262]
+Package reledmac Warning: 2 sidenotes on line 9 p. 251 on input line 380.
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 263 on input line 399.
+[251] [252]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 253 on input line 382.
+
+[253]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 254 on input line 384.
+
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 254 on input line 385.
+
+[254] [255] [256]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 258 on input line 389.
+
+[257] [258]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 259 on input line 391.
+
+[259]
+
+Package reledmac Warning: 2 sidenotes on line 1 p. 261 on input line 393.
+
+[260] [261] [262]
+
+Package reledmac Warning: 2 sidenotes on line 20 p. 263 on input line 397.
+
+[263]
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 264 on input line 399.
 
 
 Underfull \vbox (badness 1472) has occurred while \output is active []
 
- [263]
-[264]
-
-Package reledmac Warning: 2 sidenotes on line 9 p. 265 on input line 401.
-
+ [264]
 [265]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 266 on input line 403.
+Package reledmac Warning: 2 sidenotes on line 9 p. 266 on input line 401.
 
 [266]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 267 on input line 405.
+Package reledmac Warning: 2 sidenotes on line 14 p. 267 on input line 403.
 
 [267]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 268 on input line 405.
+
+[268]
 Underfull \vbox (badness 1158) has occurred while \output is active []
 
- [268]
-[269]
+ [269]
+[270]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 270 on input line 408.
+Package reledmac Warning: 2 sidenotes on line 3 p. 271 on input line 408.
 
-[270] Section 14 (./squelette.14) (./squelette.eledsec14)
+[271] Section 14 (./squelette.14) (./squelette.eledsec14)
 \openout10 = `squelette.eledsec14'.
 
- [271
+ [272
 
 \openout4 = `squelette.14'.
 
-] [272]
+] [273]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 273 on input line 421.
+Package reledmac Warning: 2 sidenotes on line 10 p. 274 on input line 421.
 
-[273] [274] Section 15 (./squelette.15) (./squelette.eledsec15)
+[274] [275] Section 15 (./squelette.15) (./squelette.eledsec15)
 \openout10 = `squelette.eledsec15'.
 
- [275
+ [276
 
 \openout4 = `squelette.15'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 276 on input line 435.
+Package reledmac Warning: 2 sidenotes on line 20 p. 277 on input line 435.
 
-[276] [277]
+[277] [278]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 278 on input line 436.
+Package reledmac Warning: 2 sidenotes on line 18 p. 279 on input line 436.
 
 
 Underfull \vbox (badness 1776) has occurred while \output is active []
 
- [278]
+ [279]
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 279 on input line 438.
+Package reledmac Warning: 2 sidenotes on line 13 p. 280 on input line 438.
 
-[279]
+[280]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 280 on input line 439.
+Package reledmac Warning: 2 sidenotes on line 15 p. 281 on input line 439.
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 281 on input line 440.
+Package reledmac Warning: 2 sidenotes on line 1 p. 282 on input line 440.
 
-[280] [281] [282]
+[281] [282] [283]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 283 on input line 442.
+Package reledmac Warning: 2 sidenotes on line 24 p. 284 on input line 442.
 
-[283] [284] [285] [286]
+[284] [285] [286] [287]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 288 on input line 446.
+Package reledmac Warning: 2 sidenotes on line 3 p. 289 on input line 446.
 
-[287]
+[288]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 288 on input line 448.
+Package reledmac Warning: 2 sidenotes on line 24 p. 289 on input line 448.
 
 
 Underfull \vbox (badness 1478) has occurred while \output is active []
 
- [288]
+ [289]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 290 on input line 450.
+Package reledmac Warning: 2 sidenotes on line 1 p. 291 on input line 450.
 
 
 Underfull \vbox (badness 2096) has occurred while \output is active []
 
- [289]
+ [290]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 290 on input line 452.
+Package reledmac Warning: 2 sidenotes on line 22 p. 291 on input line 452.
 
-[290] [291] [292]
+[291] [292] [293]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 293 on input line 455.
+Package reledmac Warning: 2 sidenotes on line 7 p. 294 on input line 455.
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 294 on input line 457.
-
-[293]
-
-Package reledmac Warning: 2 sidenotes on line 13 p. 294 on input line 458.
+Package reledmac Warning: 2 sidenotes on line 1 p. 295 on input line 457.
 
 [294]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 295 on input line 459.
+Package reledmac Warning: 2 sidenotes on line 13 p. 295 on input line 458.
 
-[295] [296] [297] [298]
+[295]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 299 on input line 463.
+Package reledmac Warning: 2 sidenotes on line 6 p. 296 on input line 459.
+
+[296] [297] [298] [299]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 300 on input line 463.
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 300 on input line 464.
-
-[299]
-
-Package reledmac Warning: 2 sidenotes on line 10 p. 300 on input line 465.
+Package reledmac Warning: 2 sidenotes on line 1 p. 301 on input line 464.
 
 [300]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 301 on input line 466.
+Package reledmac Warning: 2 sidenotes on line 10 p. 301 on input line 465.
 
 [301]
-Underfull \hbox (badness 10000) in paragraph at lines 466--467
-[]\TU/LinLibertine(0)/m/n/10.95 –Par Dieu, dist li emperieres, preu y avrez se 
-je [][]vif[][][][]
- []
 
-
-Package reledmac Warning: 2 sidenotes on line 18 p. 302 on input line 467.
+Package reledmac Warning: 2 sidenotes on line 7 p. 302 on input line 466.
 
 [302]
-Underfull \hbox (badness 10000) detected at line 467
-[][]\TU/LinLibertine(0)/m/n/10.95 –Par Dieu, dist li emperieres, preu y avrez s
-e je [][]vif[][][][]
+Underfull \hbox (badness 10000) in paragraph at lines 466--467
+[]\TU/LinLibertine(0)/m/n/10.95 –Par Dieu, dist li emperieres, preu y avrez se 
+je [][][]vif[][][][][] [][]
  []
 
-[303] [304] [305] Section 16 (./squelette.16) (./squelette.eledsec16)
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 303 on input line 467.
+
+[303]
+Underfull \hbox (badness 10000) detected at line 467
+[][]\TU/LinLibertine(0)/m/n/10.95 –Par Dieu, dist li emperieres, preu y avrez s
+e je [][][]vif[][][][][] [][]
+ []
+
+[304] [305] [306] Section 16 (./squelette.16) (./squelette.eledsec16)
 \openout10 = `squelette.eledsec16'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 306 on input line 481.
+Package reledmac Warning: 2 sidenotes on line 13 p. 307 on input line 481.
 
-[306
+[307
 
 \openout4 = `squelette.16'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 307 on input line 482.
+Package reledmac Warning: 2 sidenotes on line 11 p. 308 on input line 482.
 
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 307 on input line 483.
+Package reledmac Warning: 2 sidenotes on line 24 p. 308 on input line 483.
 
-[307]
+[308]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 308 on input line 484.
+Package reledmac Warning: 2 sidenotes on line 6 p. 309 on input line 484.
 
-[308] [309]
+[309] [310]
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 310 on input line 486.
-
-[310]
-
-Package reledmac Warning: 2 sidenotes on line 22 p. 311 on input line 488.
+Package reledmac Warning: 2 sidenotes on line 25 p. 311 on input line 486.
 
 [311]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 312 on input line 489.
+Package reledmac Warning: 2 sidenotes on line 22 p. 312 on input line 488.
 
-[312] [313] [314] [315] [316] Section 17 (./squelette.17)
+[312]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 313 on input line 489.
+
+[313] [314] [315] [316] [317] Section 17 (./squelette.17)
 (./squelette.eledsec17)
 \openout10 = `squelette.eledsec17'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 317 on input line 504.
+Package reledmac Warning: 2 sidenotes on line 14 p. 318 on input line 504.
 
-[317
+[318
 
 \openout4 = `squelette.17'.
 
 ]
 Underfull \vbox (badness 2521) has occurred while \output is active []
 
- [318]
-[319]
-
-Package reledmac Warning: 2 sidenotes on line 14 p. 320 on input line 506.
-
+ [319]
 [320]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 321 on input line 507.
+Package reledmac Warning: 2 sidenotes on line 14 p. 321 on input line 506.
 
-[321] [322] [323] Section 18 (./squelette.18) (./squelette.eledsec18)
+[321]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 322 on input line 507.
+
+[322] [323] [324] Section 18 (./squelette.18) (./squelette.eledsec18)
 \openout10 = `squelette.eledsec18'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 324 on input line 522.
+Package reledmac Warning: 2 sidenotes on line 11 p. 325 on input line 522.
 
-[324
+[325
 
 \openout4 = `squelette.18'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 325 on input line 524.
+Package reledmac Warning: 2 sidenotes on line 21 p. 326 on input line 524.
 
-[325] [326] [327]
+[326] [327] [328]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 328 on input line 527.
+Package reledmac Warning: 2 sidenotes on line 20 p. 329 on input line 527.
 
-[328] [329] [330] [331] Section 19 (./squelette.19) (./squelette.eledsec19)
+[329] [330] [331] [332] Section 19 (./squelette.19) (./squelette.eledsec19)
 \openout10 = `squelette.eledsec19'.
 
 
-[332
+[333
 
 \openout4 = `squelette.19'.
 
-] [333]
+] [334]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 334 on input line 541.
-
-
-Package reledmac Warning: 2 sidenotes on line 30 p. 334 on input line 542.
-
-[334]
-
-Package reledmac Warning: 2 sidenotes on line 3 p. 336 on input line 544.
-
-[335] [336]
-
-Package reledmac Warning: 2 sidenotes on line 9 p. 337 on input line 546.
-
-[337]
-
-Package reledmac Warning: 2 sidenotes on line 4 p. 338 on input line 547.
+Package reledmac Warning: 2 sidenotes on line 12 p. 335 on input line 541.
 
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 338 on input line 548.
+Package reledmac Warning: 2 sidenotes on line 30 p. 335 on input line 542.
+
+[335]
+
+Package reledmac Warning: 2 sidenotes on line 3 p. 337 on input line 544.
+
+[336] [337]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 338 on input line 546.
 
 [338]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 339 on input line 547.
+
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 339 on input line 548.
+
+[339]
 Underfull \vbox (badness 2980) has occurred while \output is active []
 
- [339]
-[340] [341] [342]
+ [340]
+[341] [342] [343]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 343 on input line 553.
+Package reledmac Warning: 2 sidenotes on line 3 p. 344 on input line 553.
 
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 343 on input line 554.
+Package reledmac Warning: 2 sidenotes on line 17 p. 344 on input line 554.
 
-[343] [344] Section 20 (./squelette.20) (./squelette.eledsec20)
+[344] [345] Section 20 (./squelette.20) (./squelette.eledsec20)
 \openout10 = `squelette.eledsec20'.
 
- [345
+ [346
 
 \openout4 = `squelette.20'.
 
-] [346]
-[347]
+] [347]
+[348]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 348 on input line 569.
+Package reledmac Warning: 2 sidenotes on line 17 p. 349 on input line 569.
 
-[348] [349]
+[349] [350]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 350 on input line 571.
+Package reledmac Warning: 2 sidenotes on line 7 p. 351 on input line 571.
 
-[350]
+[351]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 351 on input line 573.
+Package reledmac Warning: 2 sidenotes on line 14 p. 352 on input line 573.
 
-[351] [352] [353] [354] [355] [356] [357] [358] [359]
+[352] [353] [354] [355] [356] [357] [358] [359] [360]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 360 on input line 581.
+Package reledmac Warning: 2 sidenotes on line 24 p. 361 on input line 581.
 
-[360]
+[361]
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 361 on input line 583.
+Package reledmac Warning: 2 sidenotes on line 25 p. 362 on input line 583.
 
-[361] [362] [363] Section 21 (./squelette.21) (./squelette.eledsec21)
+[362] [363] [364] Section 21 (./squelette.21) (./squelette.eledsec21)
 \openout10 = `squelette.eledsec21'.
 
- [364
+ [365
 
 \openout4 = `squelette.21'.
 
 ]
-[365] [366]
+[366] [367]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 367 on input line 599.
-
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 368 on input line 600.
-
-[367] [368] [369]
-
-Package reledmac Warning: 2 sidenotes on line 26 p. 370 on input line 602.
-
-[370]
-
-Package reledmac Warning: 2 sidenotes on line 9 p. 371 on input line 603.
+Package reledmac Warning: 2 sidenotes on line 14 p. 368 on input line 599.
 
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 371 on input line 604.
+Package reledmac Warning: 2 sidenotes on line 1 p. 369 on input line 600.
 
-[371] [372]
+[368] [369] [370]
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 373 on input line 606.
+Package reledmac Warning: 2 sidenotes on line 26 p. 371 on input line 602.
 
-[373] [374] Section 22 (./squelette.22) (./squelette.eledsec22)
+[371]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 372 on input line 603.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 372 on input line 604.
+
+[372] [373]
+
+Package reledmac Warning: 2 sidenotes on line 25 p. 374 on input line 606.
+
+[374] [375] Section 22 (./squelette.22) (./squelette.eledsec22)
 \openout10 = `squelette.eledsec22'.
 
- [375
+ [376
 
 \openout4 = `squelette.22'.
 
-] [376]
-[377] [378] [379]
+] [377]
+[378] [379] [380]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 380 on input line 622.
+Package reledmac Warning: 2 sidenotes on line 9 p. 381 on input line 622.
 
-[380] [381]
+[381] [382]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 382 on input line 624.
-
-[382]
-
-Package reledmac Warning: 2 sidenotes on line 17 p. 383 on input line 626.
+Package reledmac Warning: 2 sidenotes on line 18 p. 383 on input line 624.
 
 [383]
 
-Package reledmac Warning: 3 sidenotes on line 22 p. 384 on input line 627.
+Package reledmac Warning: 2 sidenotes on line 17 p. 384 on input line 626.
+
+[384]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 385 on input line 627.
 
 
 Underfull \vbox (badness 2096) has occurred while \output is active []
 
- [384]
-[385] Section 23 (./squelette.23) (./squelette.eledsec23)
+ [385]
+[386] Section 23 (./squelette.23) (./squelette.eledsec23)
 \openout10 = `squelette.eledsec23'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 386 on input line 639.
+Package reledmac Warning: 2 sidenotes on line 15 p. 387 on input line 639.
 
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 387 on input line 640.
+Package reledmac Warning: 2 sidenotes on line 3 p. 388 on input line 640.
 
-[386
+[387
 
 \openout4 = `squelette.23'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 387 on input line 641.
+Package reledmac Warning: 2 sidenotes on line 14 p. 388 on input line 641.
 
-[387]
+[388]
 Underfull \hbox (badness 1303) in paragraph at lines 641--642
-[][][]\TU/LinLibertine(0)/b/n/10.95 A\TU/LinLibertine(0)/m/n/10.95 inssi [][]l’
-otroierent[][][][] cil dedens et [][]s’i acorderent[][][][] tuit. Dont prist
+[][][] [][]\TU/LinLibertine(0)/b/n/10.95 A\TU/LinLibertine(0)/m/n/10.95 inssi [
+][][]l’otroierent[][][][][] [][] cil dedens et [][][]s’i acorderent[][][][][] [
+][] tuit. Dont prist
  []
 
 
 Underfull \hbox (badness 1303) detected at line 642
-[][][][]\TU/LinLibertine(0)/b/n/10.95 A\TU/LinLibertine(0)/m/n/10.95 inssi [][]
-l’otroierent[][][][] cil dedens et [][]s’i acorderent[][][][] tuit. Dont prist
+[][][][] [][]\TU/LinLibertine(0)/b/n/10.95 A\TU/LinLibertine(0)/m/n/10.95 inssi
+ [][][]l’otroierent[][][][][] [][] cil dedens et [][][]s’i acorderent[][][][][]
+ [][] tuit. Dont prist
  []
 
-[388] [389]
+[389] [390]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 390 on input line 645.
+Package reledmac Warning: 2 sidenotes on line 8 p. 391 on input line 645.
 
+[391]
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Package reledmac Warning: 2 sidenotes on line 17 p. 392 on input line 646.
 
- [390]
+[392] [393] [394] [395]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 391 on input line 646.
-
-[391] [392] [393] [394]
-
-Package reledmac Warning: 2 sidenotes on line 5 p. 395 on input line 650.
+Package reledmac Warning: 2 sidenotes on line 5 p. 396 on input line 650.
 
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 395 on input line 651.
-
-[395]
-
-Package reledmac Warning: 2 sidenotes on line 3 p. 397 on input line 653.
+Package reledmac Warning: 2 sidenotes on line 20 p. 396 on input line 651.
 
 [396]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 397 on input line 654.
+Package reledmac Warning: 2 sidenotes on line 3 p. 398 on input line 653.
 
-[397] [398] [399] [400]
+[397]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 401 on input line 658.
+Package reledmac Warning: 2 sidenotes on line 14 p. 398 on input line 654.
+
+[398] [399] [400] [401]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 402 on input line 658.
 
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 401 on input line 659.
+Package reledmac Warning: 2 sidenotes on line 19 p. 402 on input line 659.
 
 
-Package reledmac Warning: 2 sidenotes on line 28 p. 401 on input line 660.
+Package reledmac Warning: 2 sidenotes on line 28 p. 402 on input line 660.
 
-[401] [402] Section 24 (./squelette.24) (./squelette.eledsec24)
+[402] [403] Section 24 (./squelette.24) (./squelette.eledsec24)
 \openout10 = `squelette.eledsec24'.
 
- [403
+ [404
 
 \openout4 = `squelette.24'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 404 on input line 673.
+Package reledmac Warning: 2 sidenotes on line 14 p. 405 on input line 673.
 
-[404] [405] [406] [407]
+[405] [406] [407] [408]
 Underfull \vbox (badness 1259) has occurred while \output is active []
 
- [408]
+ [409]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 409 on input line 678.
+Package reledmac Warning: 2 sidenotes on line 10 p. 410 on input line 678.
 
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 409 on input line 679.
+Package reledmac Warning: 2 sidenotes on line 15 p. 410 on input line 679.
 
-[409]
+[410]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 410 on input line 680.
+Package reledmac Warning: 2 sidenotes on line 11 p. 411 on input line 680.
 
-[410] Section 25 (./squelette.25) (./squelette.eledsec25)
+[411] Section 25 (./squelette.25) (./squelette.eledsec25)
 \openout10 = `squelette.eledsec25'.
 
- [411
+ [412
 
 \openout4 = `squelette.25'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 412 on input line 692.
-
-[412]
-
-Package reledmac Warning: 2 sidenotes on line 10 p. 413 on input line 693.
-
-
-Package reledmac Warning: 2 sidenotes on line 27 p. 413 on input line 694.
+Package reledmac Warning: 2 sidenotes on line 20 p. 413 on input line 692.
 
 [413]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 414 on input line 695.
+Package reledmac Warning: 2 sidenotes on line 10 p. 414 on input line 693.
+
+
+Package reledmac Warning: 2 sidenotes on line 27 p. 414 on input line 694.
 
 [414]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 415 on input line 696.
+Package reledmac Warning: 2 sidenotes on line 11 p. 415 on input line 695.
 
 [415]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 416 on input line 698.
+Package reledmac Warning: 2 sidenotes on line 11 p. 416 on input line 696.
 
-[416] [417] [418] Section 26 (./squelette.26) (./squelette.eledsec26)
+[416]
+
+Package reledmac Warning: 2 sidenotes on line 16 p. 417 on input line 698.
+
+[417] [418] [419] Section 26 (./squelette.26) (./squelette.eledsec26)
 \openout10 = `squelette.eledsec26'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 419 on input line 710.
+Package reledmac Warning: 2 sidenotes on line 12 p. 420 on input line 710.
 
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 419 on input line 711.
+Package reledmac Warning: 2 sidenotes on line 22 p. 420 on input line 711.
 
-[419
+[420
 
 \openout4 = `squelette.26'.
 
-] [420] [421]
+] [421] [422]
 
-Package reledmac Warning: 2 sidenotes on line 8 p. 422 on input line 715.
+Package reledmac Warning: 2 sidenotes on line 8 p. 423 on input line 715.
 
-[422] [423] Section 27 (./squelette.27) (./squelette.eledsec27)
+[423] [424] Section 27 (./squelette.27) (./squelette.eledsec27)
 \openout10 = `squelette.eledsec27'.
 
- [424
+ [425
 
 \openout4 = `squelette.27'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 425 on input line 728.
+Package reledmac Warning: 2 sidenotes on line 15 p. 426 on input line 728.
 
-[425] [426]
+[426] [427]
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 427 on input line 731.
+Package reledmac Warning: 2 sidenotes on line 13 p. 428 on input line 731.
 
-[427] [428]
+[428] [429]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 430 on input line 734.
+Package reledmac Warning: 2 sidenotes on line 1 p. 431 on input line 734.
 
-[429] [430]
+[430] [431]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 431 on input line 736.
+Package reledmac Warning: 2 sidenotes on line 3 p. 432 on input line 736.
 
-[431] [432]
+[432] [433]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 434 on input line 741.
+Package reledmac Warning: 2 sidenotes on line 3 p. 435 on input line 741.
 
-[433] [434]
+[434] [435]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 435 on input line 743.
+Package reledmac Warning: 2 sidenotes on line 22 p. 436 on input line 743.
 
-[435] [436]
+[436] [437]
 
-Package reledmac Warning: 2 sidenotes on line 29 p. 437 on input line 745.
+Package reledmac Warning: 2 sidenotes on line 29 p. 438 on input line 745.
 
-[437] [438] Section 28 (./squelette.28) (./squelette.eledsec28)
+[438] [439] Section 28 (./squelette.28) (./squelette.eledsec28)
 \openout10 = `squelette.eledsec28'.
 
- [439
+ [440
 
 \openout4 = `squelette.28'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 440 on input line 758.
+Package reledmac Warning: 2 sidenotes on line 16 p. 441 on input line 758.
 
-[440]
+[441]
 Underfull \vbox (badness 1043) has occurred while \output is active []
 
- [441]
-[442] [443] [444
+ [442]
+[443] [444] [445
 
 ] Section 29 (./squelette.29) (./squelette.eledsec29)
 \openout10 = `squelette.eledsec29'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 445 on input line 774.
+Package reledmac Warning: 2 sidenotes on line 22 p. 446 on input line 774.
 
-[445
+[446
 
 \openout4 = `squelette.29'.
 
-] [446]
+] [447]
 
-Package reledmac Warning: 2 sidenotes on line 23 p. 447 on input line 777.
+Package reledmac Warning: 2 sidenotes on line 23 p. 448 on input line 777.
 
-[447]
+[448]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 448 on input line 779.
+Package reledmac Warning: 2 sidenotes on line 22 p. 449 on input line 779.
 
-[448] [449]
+[449] [450]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 450 on input line 782.
+Package reledmac Warning: 2 sidenotes on line 18 p. 451 on input line 782.
 
-[450] [451] [452]
+[451] [452] [453]
 
-Package reledmac Warning: 2 sidenotes on line 23 p. 453 on input line 785.
+Package reledmac Warning: 2 sidenotes on line 23 p. 454 on input line 785.
 
-[453]
+[454]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 455 on input line 787.
+Package reledmac Warning: 2 sidenotes on line 3 p. 456 on input line 787.
 
-[454] [455] [456] [457]
+[455] [456] [457] [458]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 458 on input line 791.
-
-[458]
-
-Package reledmac Warning: 2 sidenotes on line 20 p. 459 on input line 793.
+Package reledmac Warning: 2 sidenotes on line 10 p. 459 on input line 791.
 
 [459]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 460 on input line 794.
+Package reledmac Warning: 2 sidenotes on line 20 p. 460 on input line 793.
 
-[460] [461]
+[460]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 462 on input line 797.
+Package reledmac Warning: 2 sidenotes on line 7 p. 461 on input line 794.
 
-[462]
+[461] [462]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 463 on input line 798.
+Package reledmac Warning: 2 sidenotes on line 7 p. 463 on input line 797.
 
-[463] [464] Section 30 (./squelette.30) (./squelette.eledsec30)
+[463]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 464 on input line 798.
+
+[464] [465] Section 30 (./squelette.30) (./squelette.eledsec30)
 \openout10 = `squelette.eledsec30'.
 
- [465
+ [466
 
 \openout4 = `squelette.30'.
 
-] [466]
-[467] [468]
+] [467]
+[468] [469]
 
-Package reledmac Warning: 2 sidenotes on line 26 p. 469 on input line 813.
+Package reledmac Warning: 2 sidenotes on line 26 p. 470 on input line 813.
 
-[469] [470]
+[470] [471]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 471 on input line 815.
+Package reledmac Warning: 2 sidenotes on line 4 p. 472 on input line 815.
 
-[471] Section 31 (./squelette.31) (./squelette.eledsec31)
+[472] Section 31 (./squelette.31) (./squelette.eledsec31)
 \openout10 = `squelette.eledsec31'.
 
- [472
+ [473
 
 \openout4 = `squelette.31'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 473 on input line 828.
-
-[473]
-Underfull \hbox (badness 1173) in paragraph at lines 829--830
-[]\TU/LinLibertine(0)/m/n/10.95 –[[][]Certes, biaus tres douz sires, voirement 
-[][]y[][][][] ai [][]ge[][][][][][]][][] perdu [][]tout[][][][]
- []
-
-
-Package reledmac Warning: 2 sidenotes on line 19 p. 474 on input line 830.
+Package reledmac Warning: 2 sidenotes on line 6 p. 474 on input line 828.
 
 [474]
-Underfull \hbox (badness 1173) detected at line 830
-[][]\TU/LinLibertine(0)/m/n/10.95 –[[][]Certes, biaus tres douz sires, voiremen
-t [][]y[][][][] ai [][]ge[][][][][][]][][] perdu [][]tout[][][][]
+Underfull \hbox (badness 1173) in paragraph at lines 829--830
+[]\TU/LinLibertine(0)/m/n/10.95 –[[][][]Certes, biaus tres douz sires, voiremen
+t [][][]y[][][][][] [][] ai [][][]ge[][][][][] [][][][][]][][] [][] perdu [][][
+]tout[][][][][] [][]
  []
 
-[475]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 476 on input line 831.
+Package reledmac Warning: 2 sidenotes on line 19 p. 475 on input line 830.
+
+[475]
+Underfull \hbox (badness 1173) detected at line 830
+[][]\TU/LinLibertine(0)/m/n/10.95 –[[][][]Certes, biaus tres douz sires, voirem
+ent [][][]y[][][][][] [][] ai [][][]ge[][][][][] [][][][][]][][] [][] perdu [][
+][]tout[][][][][] [][]
+ []
 
 [476]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 477 on input line 831.
+
+[477]
 Underfull \hbox (badness 5681) in paragraph at lines 832--833
-[][][]\TU/LinLibertine(0)/b/n/10.95 L\TU/LinLibertine(0)/m/n/10.95 ors s’atourn
-a Dorus en tel maniere que nul ne le peust
+[][][] [][]\TU/LinLibertine(0)/b/n/10.95 L\TU/LinLibertine(0)/m/n/10.95 ors s’a
+tourna Dorus en tel maniere que nul ne le peust
  []
 
 
 Underfull \hbox (badness 5681) detected at line 833
-[][][][]\TU/LinLibertine(0)/b/n/10.95 L\TU/LinLibertine(0)/m/n/10.95 ors s’atou
-rna Dorus en tel maniere que nul ne le peust
+[][][][] [][]\TU/LinLibertine(0)/b/n/10.95 L\TU/LinLibertine(0)/m/n/10.95 ors s
+’atourna Dorus en tel maniere que nul ne le peust
  []
-
-[477]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 479 on input line 834.
 
 [478]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 480 on input line 835.
+Package reledmac Warning: 2 sidenotes on line 1 p. 480 on input line 834.
 
-[479] [480]
+[479]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 481 on input line 838.
+Package reledmac Warning: 2 sidenotes on line 1 p. 481 on input line 835.
+
+[480] [481]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 482 on input line 838.
 
 
 Underfull \hbox (badness 1038) in paragraph at lines 838--839
-[][][]\TU/LinLibertine(0)/b/n/10.95 Q\TU/LinLibertine(0)/m/n/10.95 uant il oren
-t ainsi esploitié, Mardocheus dist a Dorus que il
+[][][] [][]\TU/LinLibertine(0)/b/n/10.95 Q\TU/LinLibertine(0)/m/n/10.95 uant il
+ orent ainsi esploitié, Mardocheus dist a Dorus que il
  []
 
 
 Underfull \hbox (badness 1038) detected at line 839
-[][][][]\TU/LinLibertine(0)/b/n/10.95 Q\TU/LinLibertine(0)/m/n/10.95 uant il or
-ent ainsi esploitié, Mardocheus dist a Dorus que il
+[][][][] [][]\TU/LinLibertine(0)/b/n/10.95 Q\TU/LinLibertine(0)/m/n/10.95 uant 
+il orent ainsi esploitié, Mardocheus dist a Dorus que il
  []
 
-[481]
+[482]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 482 on input line 840.
-
-
-Package reledmac Warning: 2 sidenotes on line 21 p. 482 on input line 841.
-
-[482] [483]
-
-Package reledmac Warning: 2 sidenotes on line 8 p. 484 on input line 842.
+Package reledmac Warning: 2 sidenotes on line 7 p. 483 on input line 840.
 
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 484 on input line 843.
+Package reledmac Warning: 2 sidenotes on line 21 p. 483 on input line 841.
 
-[484] [485] Section 32 (./squelette.32) (./squelette.eledsec32)
+[483] [484]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 485 on input line 842.
+
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 485 on input line 843.
+
+[485] [486] Section 32 (./squelette.32) (./squelette.eledsec32)
 \openout10 = `squelette.eledsec32'.
 
- [486
+ [487
 
 \openout4 = `squelette.32'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 23 p. 487 on input line 856.
+Package reledmac Warning: 2 sidenotes on line 23 p. 488 on input line 856.
 
-[487] [488]
+[488] [489]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 489 on input line 857.
+Package reledmac Warning: 2 sidenotes on line 21 p. 490 on input line 857.
 
-[489] [490]
+[490] [491]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 491 on input line 859.
+Package reledmac Warning: 2 sidenotes on line 15 p. 492 on input line 859.
 
-[491] [492]
+[492] [493]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 493 on input line 863.
-
-[493]
-
-Package reledmac Warning: 2 sidenotes on line 15 p. 494 on input line 865.
-
-
-Package reledmac Warning: 2 sidenotes on line 21 p. 494 on input line 866.
+Package reledmac Warning: 2 sidenotes on line 21 p. 494 on input line 863.
 
 [494]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 495 on input line 868.
+Package reledmac Warning: 2 sidenotes on line 15 p. 495 on input line 865.
 
-[495] [496]
 
-Package reledmac Warning: 2 sidenotes on line 5 p. 497 on input line 870.
+Package reledmac Warning: 2 sidenotes on line 21 p. 495 on input line 866.
 
-[497] [498] Section 33 (./squelette.33) (./squelette.eledsec33)
+[495]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 496 on input line 868.
+
+[496] [497]
+
+Package reledmac Warning: 2 sidenotes on line 5 p. 498 on input line 870.
+
+[498] [499] Section 33 (./squelette.33) (./squelette.eledsec33)
 \openout10 = `squelette.eledsec33'.
 
- [499
+ [500
 
 \openout4 = `squelette.33'.
 
-] [500]
+] [501]
 Underfull \vbox (badness 7486) has occurred while \output is active []
 
- [501]
+ [502]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 502 on input line 886.
+Package reledmac Warning: 2 sidenotes on line 4 p. 503 on input line 886.
 
-[502] Section 34 (./squelette.34) (./squelette.eledsec34)
+[503] Section 34 (./squelette.34) (./squelette.eledsec34)
 \openout10 = `squelette.eledsec34'.
 
- [503
+ [504
 
 \openout4 = `squelette.34'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 504 on input line 899.
+Package reledmac Warning: 2 sidenotes on line 12 p. 505 on input line 899.
 
 
-Package reledmac Warning: 2 sidenotes on line 23 p. 504 on input line 900.
+Package reledmac Warning: 2 sidenotes on line 23 p. 505 on input line 900.
 
-[504] [505] [506]
+[505] [506] [507]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 507 on input line 905.
+Package reledmac Warning: 2 sidenotes on line 22 p. 508 on input line 905.
 
-[507] [508] [509] [510] [511]
+[508] [509] [510] [511] [512]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 512 on input line 912.
+Package reledmac Warning: 2 sidenotes on line 20 p. 513 on input line 912.
 
-[512] [513]
+[513] [514]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 514 on input line 914.
-
-
-Package reledmac Warning: 2 sidenotes on line 14 p. 514 on input line 915.
+Package reledmac Warning: 2 sidenotes on line 6 p. 515 on input line 914.
 
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 514 on input line 916.
+Package reledmac Warning: 2 sidenotes on line 14 p. 515 on input line 915.
 
-[514]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 515 on input line 917.
+Package reledmac Warning: 2 sidenotes on line 25 p. 515 on input line 916.
 
-[515]
 
-Package reledmac Warning: 2 sidenotes on line 8 p. 516 on input line 919.
+Underfull \vbox (badness 2970) has occurred while \output is active []
 
-[516] [517]
+ [515]
+
+Package reledmac Warning: 2 sidenotes on line 18 p. 516 on input line 917.
+
+[516]
+
+Package reledmac Warning: 2 sidenotes on line 8 p. 517 on input line 919.
+
+[517] [518]
 Underfull \vbox (badness 1442) has occurred while \output is active []
 
- [518]
-[519] Section 35 (./squelette.35) (./squelette.eledsec35)
+ [519]
+[520] Section 35 (./squelette.35) (./squelette.eledsec35)
 \openout10 = `squelette.eledsec35'.
 
- [520
+ [521
 
 \openout4 = `squelette.35'.
 
-] [521]
+] [522]
 
-Package reledmac Warning: 2 sidenotes on line 8 p. 522 on input line 935.
+Package reledmac Warning: 2 sidenotes on line 8 p. 523 on input line 935.
 
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 522 on input line 936.
+Package reledmac Warning: 2 sidenotes on line 20 p. 523 on input line 936.
 
-[522] [523] [524]
+[523] [524] [525]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 525 on input line 939.
+Package reledmac Warning: 2 sidenotes on line 15 p. 526 on input line 939.
 
-[525] [526]
+[526] [527]
 
-Package reledmac Warning: 2 sidenotes on line 5 p. 527 on input line 941.
+Package reledmac Warning: 2 sidenotes on line 5 p. 528 on input line 941.
 
-[527] [528]
+[528] [529]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 529 on input line 955.
-
-[529]
-
-Package reledmac Warning: 2 sidenotes on line 27 p. 530 on input line 958.
+Package reledmac Warning: 2 sidenotes on line 11 p. 530 on input line 955.
 
 [530]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 531 on input line 960.
+Package reledmac Warning: 2 sidenotes on line 27 p. 531 on input line 958.
 
 [531]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 532 on input line 962.
+Package reledmac Warning: 2 sidenotes on line 20 p. 532 on input line 960.
 
-[532] [533]
+[532]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 534 on input line 963.
+Package reledmac Warning: 2 sidenotes on line 18 p. 533 on input line 962.
+
+[533] [534]
+
+Package reledmac Warning: 2 sidenotes on line 4 p. 535 on input line 963.
 
 
 Underfull \vbox (badness 1097) has occurred while \output is active []
 
- [534]
+ [535]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 535 on input line 966.
+Package reledmac Warning: 2 sidenotes on line 22 p. 536 on input line 966.
 
-[535] [536] [537] [538] Section 36 (./squelette.36) (./squelette.eledsec36)
+[536] [537] [538] [539] Section 36 (./squelette.36) (./squelette.eledsec36)
 \openout10 = `squelette.eledsec36'.
 
 
-[539
+[540
 
 \openout4 = `squelette.36'.
 
-] [540]
+] [541]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 541 on input line 982.
+Package reledmac Warning: 2 sidenotes on line 6 p. 542 on input line 982.
 
-[541] [542] Section 37 (./squelette.37) (./squelette.eledsec37)
+[542] [543] Section 37 (./squelette.37) (./squelette.eledsec37)
 \openout10 = `squelette.eledsec37'.
 
- [543
+ [544
 
 \openout4 = `squelette.37'.
 
-] [544]
-[545]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 547 on input line 1000.
-
+] [545]
 [546]
 
-Package reledmac Warning: 2 sidenotes on line 23 p. 547 on input line 1002.
+Package reledmac Warning: 2 sidenotes on line 1 p. 548 on input line 1000.
 
-[547] [548] [549] Section 38 (./squelette.38) (./squelette.eledsec38)
+[547]
+
+Package reledmac Warning: 2 sidenotes on line 23 p. 548 on input line 1002.
+
+[548] [549] [550] Section 38 (./squelette.38) (./squelette.eledsec38)
 \openout10 = `squelette.eledsec38'.
 
- [550
+ [551
 
 \openout4 = `squelette.38'.
 
 ]
-[551] [552] [553]
+[552] [553] [554]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 554 on input line 1022.
-
-[554]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 556 on input line 1024.
+Package reledmac Warning: 2 sidenotes on line 22 p. 555 on input line 1022.
 
 [555]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 556 on input line 1025.
+Package reledmac Warning: 2 sidenotes on line 1 p. 557 on input line 1024.
+
+[556]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 557 on input line 1025.
 
 
 Underfull \vbox (badness 1424) has occurred while \output is active []
 
- [556]
+ [557]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 558 on input line 1027.
+Package reledmac Warning: 2 sidenotes on line 1 p. 559 on input line 1027.
 
-[557]
+[558]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 558 on input line 1028.
+Package reledmac Warning: 2 sidenotes on line 16 p. 559 on input line 1028.
 
-[558] [559]
+[559] [560]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 560 on input line 1031.
-
-[560]
-
-Package reledmac Warning: 2 sidenotes on line 3 p. 561 on input line 1032.
+Package reledmac Warning: 2 sidenotes on line 10 p. 561 on input line 1031.
 
 [561]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 562 on input line 1034.
-
-
-Package reledmac Warning: 2 sidenotes on line 26 p. 562 on input line 1035.
+Package reledmac Warning: 2 sidenotes on line 3 p. 562 on input line 1032.
 
 [562]
 
-Package reledmac Warning: 2 sidenotes on line 23 p. 563 on input line 1036.
+Package reledmac Warning: 2 sidenotes on line 15 p. 563 on input line 1034.
 
-[563] [564] [565]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 567 on input line 1040.
+Package reledmac Warning: 2 sidenotes on line 26 p. 563 on input line 1035.
 
-[566]
+[563]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 567 on input line 1041.
+Package reledmac Warning: 2 sidenotes on line 23 p. 564 on input line 1036.
 
-[567] [568] [569]
+[564] [565] [566]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 570 on input line 1045.
+Package reledmac Warning: 2 sidenotes on line 1 p. 568 on input line 1040.
 
-[570]
+[567]
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 571 on input line 1047.
+Package reledmac Warning: 2 sidenotes on line 9 p. 568 on input line 1041.
 
-[571] [572] [573] [574] [575]
+[568] [569] [570]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 576 on input line 1053.
+Package reledmac Warning: 2 sidenotes on line 16 p. 571 on input line 1045.
 
-[576]
+[571]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 577 on input line 1054.
+Package reledmac Warning: 2 sidenotes on line 15 p. 572 on input line 1047.
+
+[572] [573] [574] [575] [576]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 577 on input line 1053.
 
 [577]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 578 on input line 1056.
+Package reledmac Warning: 2 sidenotes on line 9 p. 578 on input line 1054.
 
-[578] [579
+[578]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 579 on input line 1056.
+
+[579] [580
 
 ] Section 39 (./squelette.39) (./squelette.eledsec39)
 \openout10 = `squelette.eledsec39'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 15 p. 580 on input line 1069.
+Package reledmac Warning: 2 sidenotes on line 15 p. 581 on input line 1069.
 
-[580
+[581
 
 \openout4 = `squelette.39'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 581 on input line 1071.
-
-[581]
-
-Package reledmac Warning: 2 sidenotes on line 25 p. 582 on input line 1073.
+Package reledmac Warning: 2 sidenotes on line 18 p. 582 on input line 1071.
 
 [582]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 583 on input line 1074.
+Package reledmac Warning: 2 sidenotes on line 25 p. 583 on input line 1073.
 
 [583]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 584 on input line 1075.
+Package reledmac Warning: 2 sidenotes on line 10 p. 584 on input line 1074.
+
+[584]
+
+Package reledmac Warning: 2 sidenotes on line 6 p. 585 on input line 1075.
 
 
-Package reledmac Warning: 2 sidenotes on line 27 p. 584 on input line 1077.
+Package reledmac Warning: 2 sidenotes on line 26 p. 585 on input line 1077.
 
-[584] [585]
+[585] [586]
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 586 on input line 1080.
+Package reledmac Warning: 2 sidenotes on line 14 p. 587 on input line 1080.
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 587 on input line 1081.
-
-[586]
-
-Package reledmac Warning: 2 sidenotes on line 12 p. 587 on input line 1082.
+Package reledmac Warning: 2 sidenotes on line 28 p. 587 on input line 1081.
 
 [587]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 589 on input line 1085.
+Package reledmac Warning: 2 sidenotes on line 10 p. 588 on input line 1082.
 
 [588]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 589 on input line 1085.
+
+[589]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [589]
-[590]
-
-Package reledmac Warning: 2 sidenotes on line 10 p. 591 on input line 1088.
-
+ [590]
 [591]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 592 on input line 1090.
+Package reledmac Warning: 2 sidenotes on line 10 p. 592 on input line 1088.
 
-[592] Section 40 (./squelette.40) (./squelette.eledsec40)
+[592]
+
+Package reledmac Warning: 2 sidenotes on line 10 p. 593 on input line 1090.
+
+[593] Section 40 (./squelette.40) (./squelette.eledsec40)
 \openout10 = `squelette.eledsec40'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 594 on input line 1102.
+Package reledmac Warning: 2 sidenotes on line 1 p. 595 on input line 1102.
 
-[593
+[594
 
 \openout4 = `squelette.40'.
 
-] [594] [595]
+] [595] [596]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 596 on input line 1106.
+Package reledmac Warning: 2 sidenotes on line 12 p. 597 on input line 1106.
 
-[596] [597]
+[597] [598]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 599 on input line 1110.
+Package reledmac Warning: 2 sidenotes on line 1 p. 600 on input line 1110.
 
-[598] [599]
+[599] [600]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 600 on input line 1112.
+Package reledmac Warning: 2 sidenotes on line 9 p. 601 on input line 1112.
 
-[600]
+[601]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 601 on input line 1114.
+Package reledmac Warning: 2 sidenotes on line 9 p. 602 on input line 1114.
 
-[601] [602]
+[602] [603]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 603 on input line 1117.
+Package reledmac Warning: 2 sidenotes on line 16 p. 604 on input line 1117.
 
-[603] [604]
+[604] [605]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 605 on input line 1120.
+Package reledmac Warning: 2 sidenotes on line 7 p. 606 on input line 1120.
 
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 605 on input line 1121.
+Package reledmac Warning: 2 sidenotes on line 25 p. 606 on input line 1121.
 
-[605] [606] Section 41 (./squelette.41) (./squelette.eledsec41)
+[606] [607] Section 41 (./squelette.41) (./squelette.eledsec41)
 \openout10 = `squelette.eledsec41'.
 
 
+Underfull \hbox (badness 1596) in paragraph at lines 1131--1132
+[][][] [][]\TU/LinLibertine(0)/b/n/10.95 O\TU/LinLibertine(0)/m/n/10.95 r dist 
+li contes ci endroit que, quant le prince ce fu partis
+ []
 
-Package reledmac Warning: 2 sidenotes on line 14 p. 607 on input line 1133.
 
-[607
+Underfull \hbox (badness 1596) detected at line 1132
+[][][][] [][]\TU/LinLibertine(0)/b/n/10.95 O\TU/LinLibertine(0)/m/n/10.95 r dis
+t li contes ci endroit que, quant le prince ce fu partis
+ []
+
+
+Package reledmac Warning: 2 sidenotes on line 14 p. 608 on input line 1133.
+
+[608
 
 \openout4 = `squelette.41'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 608 on input line 1134.
+Package reledmac Warning: 2 sidenotes on line 11 p. 609 on input line 1134.
 
 
-Package reledmac Warning: 2 sidenotes on line 25 p. 608 on input line 1135.
-
-[608]
-
-Package reledmac Warning: 2 sidenotes on line 8 p. 609 on input line 1136.
-
-
-Package reledmac Warning: 2 sidenotes on line 19 p. 609 on input line 1137.
+Package reledmac Warning: 2 sidenotes on line 25 p. 609 on input line 1135.
 
 [609]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 611 on input line 1139.
+Package reledmac Warning: 2 sidenotes on line 8 p. 610 on input line 1136.
+
+
+Package reledmac Warning: 2 sidenotes on line 19 p. 610 on input line 1137.
 
 [610]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 611 on input line 1140.
+Package reledmac Warning: 2 sidenotes on line 3 p. 612 on input line 1139.
 
 [611]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 612 on input line 1142.
+Package reledmac Warning: 2 sidenotes on line 10 p. 612 on input line 1140.
+
+[612]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 613 on input line 1142.
 
 
 Underfull \vbox (badness 3189) has occurred while \output is active []
 
- [612]
+ [613]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 613 on input line 1144.
+Package reledmac Warning: 2 sidenotes on line 20 p. 614 on input line 1144.
 
-[613]
+[614]
+Underfull \hbox (badness 1755) in paragraph at lines 1144--1145
+[]\TU/LinLibertine(0)/m/n/10.95 –[][][]Ne[][][][][] [][] doutez ja, dit il, que
+ autrement sai je bien que la terre
+ []
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 614 on input line 1146.
 
-[614] [615]
+Underfull \hbox (badness 1755) detected at line 1145
+[][]\TU/LinLibertine(0)/m/n/10.95 –[][][]Ne[][][][][] [][] doutez ja, dit il, q
+ue autrement sai je bien que la terre
+ []
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 616 on input line 1150.
 
-[616]
+Package reledmac Warning: 2 sidenotes on line 20 p. 615 on input line 1146.
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 617 on input line 1151.
+[615] [616]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 617 on input line 1150.
 
 [617]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 618 on input line 1152.
-
-
-Package reledmac Warning: 2 sidenotes on line 24 p. 618 on input line 1153.
+Package reledmac Warning: 2 sidenotes on line 21 p. 618 on input line 1151.
 
 [618]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 619 on input line 1155.
+Package reledmac Warning: 2 sidenotes on line 11 p. 619 on input line 1152.
 
-[619] [620] [621]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 622 on input line 1159.
+Package reledmac Warning: 2 sidenotes on line 24 p. 619 on input line 1153.
 
-[622] Section 42 (./squelette.42) (./squelette.eledsec42)
+[619]
+
+Package reledmac Warning: 2 sidenotes on line 21 p. 620 on input line 1155.
+
+[620] [621] [622]
+
+Package reledmac Warning: 2 sidenotes on line 7 p. 623 on input line 1159.
+
+[623] Section 42 (./squelette.42) (./squelette.eledsec42)
 \openout10 = `squelette.eledsec42'.
 
- [623
+ [624
 
 \openout4 = `squelette.42'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 624 on input line 1171.
+Package reledmac Warning: 2 sidenotes on line 3 p. 625 on input line 1171.
 
-[624] [625] [626] [627]
+[625] [626] [627] [628]
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 628 on input line 1175.
+Package reledmac Warning: 2 sidenotes on line 18 p. 629 on input line 1175.
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 629 on input line 1177.
-
-[628]
-
-Package reledmac Warning: 2 sidenotes on line 20 p. 629 on input line 1178.
+Package reledmac Warning: 2 sidenotes on line 1 p. 630 on input line 1177.
 
 [629]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 631 on input line 1181.
+Package reledmac Warning: 2 sidenotes on line 20 p. 630 on input line 1178.
 
 [630]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 631 on input line 1182.
+Package reledmac Warning: 2 sidenotes on line 4 p. 632 on input line 1181.
 
-[631] [632] Section 43 (./squelette.43) (./squelette.eledsec43)
+[631]
+
+Package reledmac Warning: 2 sidenotes on line 12 p. 632 on input line 1182.
+
+[632] [633] Section 43 (./squelette.43) (./squelette.eledsec43)
 \openout10 = `squelette.eledsec43'.
 
- [633
+ [634
 
 \openout4 = `squelette.43'.
 
-] [634]
+] [635]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 635 on input line 1196.
-
-
-Package reledmac Warning: 2 sidenotes on line 25 p. 635 on input line 1197.
-
-[635]
-
-Package reledmac Warning: 2 sidenotes on line 1 p. 637 on input line 1198.
-
-[636] [637]
-
-Package reledmac Warning: 2 sidenotes on line 9 p. 638 on input line 1200.
+Package reledmac Warning: 2 sidenotes on line 17 p. 636 on input line 1196.
 
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 638 on input line 1201.
+Package reledmac Warning: 2 sidenotes on line 25 p. 636 on input line 1197.
 
-[638] [639] [640]
+[636]
 
-Package reledmac Warning: 2 sidenotes on line 24 p. 641 on input line 1207.
+Package reledmac Warning: 2 sidenotes on line 1 p. 638 on input line 1198.
 
-[641]
+[637] [638]
 
-Package reledmac Warning: 2 sidenotes on line 17 p. 642 on input line 1208.
+Package reledmac Warning: 2 sidenotes on line 9 p. 639 on input line 1200.
+
+
+Package reledmac Warning: 2 sidenotes on line 17 p. 639 on input line 1201.
+
+[639] [640] [641]
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 642 on input line 1207.
 
 [642]
 
-Package reledmac Warning: 2 sidenotes on line 16 p. 643 on input line 1210.
+Package reledmac Warning: 2 sidenotes on line 17 p. 643 on input line 1208.
 
-[643] [644]
+[643]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 645 on input line 1213.
+Package reledmac Warning: 2 sidenotes on line 16 p. 644 on input line 1210.
 
-[645]
+[644] [645]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 646 on input line 1214.
-
-
-Package reledmac Warning: 2 sidenotes on line 24 p. 646 on input line 1215.
+Package reledmac Warning: 2 sidenotes on line 21 p. 646 on input line 1213.
 
 [646]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 647 on input line 1217.
+Package reledmac Warning: 2 sidenotes on line 12 p. 647 on input line 1214.
 
-[647] [648] Section 44 (./squelette.44) (./squelette.eledsec44)
+
+Package reledmac Warning: 2 sidenotes on line 24 p. 647 on input line 1215.
+
+[647]
+
+Package reledmac Warning: 2 sidenotes on line 22 p. 648 on input line 1217.
+
+[648] [649] Section 44 (./squelette.44) (./squelette.eledsec44)
 \openout10 = `squelette.eledsec44'.
 
- [649
+ [650
 
 \openout4 = `squelette.44'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 650 on input line 1231.
+Package reledmac Warning: 2 sidenotes on line 12 p. 651 on input line 1231.
 
-[650] [651]
+[651] [652]
 
-Package reledmac Warning: 2 sidenotes on line 20 p. 652 on input line 1234.
+Package reledmac Warning: 2 sidenotes on line 20 p. 653 on input line 1234.
 
-[652] [653] [654]
+[653] [654] [655]
 Underfull \vbox (badness 1210) has occurred while \output is active []
 
- [655]
+ [656]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 657 on input line 1239.
+Package reledmac Warning: 2 sidenotes on line 1 p. 658 on input line 1239.
 
-[656] [657] [658] [659] [660]
+[657] [658] [659] [660] [661]
 
-Package reledmac Warning: 2 sidenotes on line 6 p. 661 on input line 1243.
+Package reledmac Warning: 2 sidenotes on line 6 p. 662 on input line 1243.
 
-[661] [662] [663]
+[662] [663] [664]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 664 on input line 1247.
+Package reledmac Warning: 2 sidenotes on line 3 p. 665 on input line 1247.
 
-[664] [665]
+[665] [666]
 
-Package reledmac Warning: 2 sidenotes on line 3 p. 666 on input line 1250.
-
-[666]
-
-Package reledmac Warning: 2 sidenotes on line 17 p. 667 on input line 1252.
+Package reledmac Warning: 2 sidenotes on line 3 p. 667 on input line 1250.
 
 [667]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 668 on input line 1253.
+Package reledmac Warning: 2 sidenotes on line 17 p. 668 on input line 1252.
+
+[668]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 669 on input line 1253.
 
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 668 on input line 1254.
+Package reledmac Warning: 2 sidenotes on line 22 p. 669 on input line 1254.
 
-[668] [669]
+[669] [670]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 670 on input line 1256.
+Package reledmac Warning: 2 sidenotes on line 7 p. 671 on input line 1256.
 
-[670]
+[671]
 
-Package reledmac Warning: 2 sidenotes on line 12 p. 671 on input line 1258.
+Package reledmac Warning: 2 sidenotes on line 12 p. 672 on input line 1258.
 
-[671] [672] Section 45 (./squelette.45) (./squelette.eledsec45)
+[672] [673] Section 45 (./squelette.45) (./squelette.eledsec45)
 \openout10 = `squelette.eledsec45'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 13 p. 673 on input line 1271.
+Package reledmac Warning: 2 sidenotes on line 13 p. 674 on input line 1271.
 
-[673
+[674
 
 \openout4 = `squelette.45'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 674 on input line 1273.
+Package reledmac Warning: 2 sidenotes on line 22 p. 675 on input line 1273.
 
-[674]
+[675]
 
-Package reledmac Warning: 2 sidenotes on line 7 p. 675 on input line 1274.
+Package reledmac Warning: 2 sidenotes on line 7 p. 676 on input line 1274.
 
-[675] [676] [677] [678]
+[676] [677] [678] [679]
 
-Package reledmac Warning: 2 sidenotes on line 21 p. 679 on input line 1281.
+Package reledmac Warning: 2 sidenotes on line 21 p. 680 on input line 1281.
 
-[679]
+[680]
 
-Package reledmac Warning: 2 sidenotes on line 8 p. 680 on input line 1283.
+Package reledmac Warning: 2 sidenotes on line 8 p. 681 on input line 1283.
 
-[680] [681]
+[681] [682]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 683 on input line 1285.
+Package reledmac Warning: 2 sidenotes on line 1 p. 684 on input line 1285.
 
 
 Underfull \vbox (badness 1024) has occurred while \output is active []
 
- [682]
+ [683]
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 684 on input line 1287.
+Package reledmac Warning: 2 sidenotes on line 1 p. 685 on input line 1287.
 
-[683] [684] Section 46 (./squelette.46) (./squelette.eledsec46)
+[684] [685] Section 46 (./squelette.46) (./squelette.eledsec46)
 \openout10 = `squelette.eledsec46'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 1 p. 686 on input line 1299.
+Package reledmac Warning: 2 sidenotes on line 1 p. 687 on input line 1299.
 
-[685
+[686
 
 \openout4 = `squelette.46'.
 
-] [686]
+] [687]
 
-Package reledmac Warning: 2 sidenotes on line 19 p. 687 on input line 1302.
+Package reledmac Warning: 2 sidenotes on line 19 p. 688 on input line 1302.
 
-[687] Section 47 (./squelette.47) (./squelette.eledsec47)
+[688] Section 47 (./squelette.47) (./squelette.eledsec47)
 \openout10 = `squelette.eledsec47'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 688 on input line 1314.
+Package reledmac Warning: 2 sidenotes on line 19 p. 689 on input line 1314.
 
-[688
+[689
 
 \openout4 = `squelette.47'.
 
 ]
 
-Package reledmac Warning: 2 sidenotes on line 10 p. 689 on input line 1315.
+Package reledmac Warning: 2 sidenotes on line 10 p. 690 on input line 1315.
 
 
-Package reledmac Warning: 2 sidenotes on line 22 p. 689 on input line 1316.
-
-[689]
-
-Package reledmac Warning: 2 sidenotes on line 16 p. 690 on input line 1318.
+Package reledmac Warning: 2 sidenotes on line 22 p. 690 on input line 1316.
 
 [690]
 
-Package reledmac Warning: 2 sidenotes on line 4 p. 691 on input line 1319.
+Package reledmac Warning: 2 sidenotes on line 16 p. 691 on input line 1318.
 
 [691]
 
-Package reledmac Warning: 2 sidenotes on line 9 p. 692 on input line 1321.
+Package reledmac Warning: 2 sidenotes on line 4 p. 692 on input line 1319.
 
-[692] Section 48 (./squelette.48) (./squelette.eledsec48)
+[692]
+
+Package reledmac Warning: 2 sidenotes on line 9 p. 693 on input line 1321.
+
+[693] Section 48 (./squelette.48) (./squelette.eledsec48)
 \openout10 = `squelette.eledsec48'.
 
 
 
-Package reledmac Warning: 2 sidenotes on line 18 p. 693 on input line 1333.
+Package reledmac Warning: 2 sidenotes on line 18 p. 694 on input line 1333.
 
-[693
+[694
 
 \openout4 = `squelette.48'.
 
 ]
 Underfull \vbox (badness 1584) has occurred while \output is active []
 
- [694]
+ [695]
 
-Package reledmac Warning: 2 sidenotes on line 26 p. 695 on input line 1336.
-
-[695]
-
-Package reledmac Warning: 2 sidenotes on line 19 p. 696 on input line 1338.
+Package reledmac Warning: 2 sidenotes on line 26 p. 696 on input line 1336.
 
 [696]
 
-Package reledmac Warning: 2 sidenotes on line 11 p. 697 on input line 1339.
+Package reledmac Warning: 2 sidenotes on line 19 p. 697 on input line 1338.
+
+[697]
+
+Package reledmac Warning: 2 sidenotes on line 11 p. 698 on input line 1339.
 
 
-Package reledmac Warning: 2 sidenotes on line 27 p. 697 on input line 1340.
+Package reledmac Warning: 2 sidenotes on line 27 p. 698 on input line 1340.
 
-[697] [698] [699]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+[698] [699] [700
 
- [700]
-[701] [702] [703] [704] [705] [706] [707] [708] [709] [710]) [711]
-(./squelette.toc) [712
+] [701] [702] [703] [704] [705] [706] [707] [708] [709]
+[710] [711] [712] [713] [714]
+Underfull \hbox (badness 1400) in paragraph at lines 1612--1612
+[]\TU/LinLibertine(0)/m/sc/10.95 Costentinnoble \TU/LinLibertine(0)/m/n/10.95 :
+ Constentinnoble; Constentinoble; Constenti-
+ []
+
+[715
+
+] [716] [717]) [718] (./squelette.toc) [719
 
 ]
-\tf@toc=\write12
-\openout12 = `squelette.toc'.
+\tf@toc=\write13
+\openout13 = `squelette.toc'.
 
  (./squelette.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+Package rerunfilecheck Info: File `squelette.out' has not changed.
+(rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 116954 strings out of 468168
- 2661540 string characters out of 5423555
- 2022502 words of memory out of 5000000
- 144860 multiletter control sequences out of 15000+600000
- 633503 words of font info for 90 fonts, out of 8000000 for 9000
+ 126054 strings out of 468168
+ 2795182 string characters out of 5423555
+ 2220069 words of memory out of 5000000
+ 153894 multiletter control sequences out of 15000+600000
+ 633863 words of font info for 91 fonts, out of 8000000 for 9000
  1389 hyphenation exceptions out of 8191
- 102i,13n,118p,20370b,63620s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 106i,13n,121p,20628b,63620s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on squelette.pdf (712 pages).
+Output written on squelette.pdf (719 pages).
