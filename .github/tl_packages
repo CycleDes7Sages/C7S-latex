@@ -24,7 +24,7 @@ xpatch
 booktabs
 xargs
 bigfoot
-
+xstring
 # Fonts / French
 libertine
 hyphen-french
