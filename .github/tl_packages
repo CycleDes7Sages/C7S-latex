@@ -26,6 +26,8 @@ xargs
 bigfoot
 xstring
 ragged2e
+tikzfill
+
 # Fonts / French
 libertine
 hyphen-french
