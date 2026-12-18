@@ -1,0 +1,36 @@
+# Minimal TeX Live packages for squelette.tex (CI).
+# If XeLaTeX fails on a missing file, add only that package here.
+# Do not expand to scheme-full / collection-latexextra.
+
+# Engines / base
+scheme-basic
+xetex
+
+# Direct \usepackage from squelette.tex
+fontspec
+polyglossia
+tools
+shorttoc
+etoolbox
+graphics
+microtype
+lettrine
+geometry
+reledmac
+hyperref
+tcolorbox
+memoir
+
+# Fonts / French
+libertine
+hyphen-french
+
+# Hard deps for tcolorbox[most] / XeLaTeX
+pgf
+environ
+xcolor
+oberdiek
+kvoptions
+l3kernel
+l3packages
+unicode-math

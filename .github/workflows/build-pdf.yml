@@ -1,0 +1,63 @@
+name: Build Pelyarmenus PDF
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "*.xsl"
+      - "squelette.tex"
+      - "makeVolume.sh"
+      - ".github/workflows/build-pdf.yml"
+      - ".github/tl_packages"
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download canonical XML
+        run: |
+          curl -fsSL \
+            "https://raw.githubusercontent.com/CycleDes7Sages/CycleDes7Sages.github.io/main/data/pelyarmenus/Roman-de-Pelyarmenus.xml" \
+            -o Roman-de-Pelyarmenus.xml
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Download pinned Saxon-HE
+        run: |
+          mkdir -p "$HOME/saxon"
+          curl -fsSL \
+            "https://repo1.maven.org/maven2/net/sf/saxon/Saxon-HE/12.5/Saxon-HE-12.5.jar" \
+            -o "$HOME/saxon/Saxon-HE-12.5.jar"
+          # Saxon 12 needs xmlresolver beside the jar (see makeVolume.sh saxon_classpath).
+          curl -fsSL \
+            "https://repo1.maven.org/maven2/org/xmlresolver/xmlresolver/5.2.2/xmlresolver-5.2.2.jar" \
+            -o "$HOME/saxon/xmlresolver-5.2.2.jar"
+          curl -fsSL \
+            "https://repo1.maven.org/maven2/org/xmlresolver/xmlresolver/5.2.2/xmlresolver-5.2.2-data.jar" \
+            -o "$HOME/saxon/xmlresolver-5.2.2-data.jar"
+          echo "SAXON_JAR=$HOME/saxon/Saxon-HE-12.5.jar" >> "$GITHUB_ENV"
+
+      - name: Install TeX Live
+        uses: zauguin/install-texlive@v4
+        with:
+          texlive_version: 2025
+          package_file: .github/tl_packages
+
+      - name: Build PDF
+        run: ./makeVolume.sh --no-lempush Roman-de-Pelyarmenus.xml
+
+      - name: Upload PDF artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Roman-de-Pelyarmenus-pdf
+          path: Roman-de-Pelyarmenus.*.pdf
+          if-no-files-found: error

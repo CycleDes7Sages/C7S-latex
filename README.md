@@ -6,6 +6,15 @@
 
 Run the whole pipeline with `./makeVolume.sh`. It uses Saxon-HE (oXygen's copy, or the jar in `SAXON_JAR`) for the XSLT 2.0 steps, then XeLaTeX.
 
+## GitHub Actions PDF build
+
+On GitHub (`CycleDes7Sages/C7S-latex`), the **Build Pelyarmenus PDF** workflow builds the volume in CI:
+
+1. Open **Actions** → **Build Pelyarmenus PDF** → **Run workflow** (or push a change to the pipeline paths listed in the workflow).
+2. When the run finishes, download the PDF from the run’s **Artifacts** (`Roman-de-Pelyarmenus-pdf`).
+
+CI always uses `./makeVolume.sh --no-lempush`. The source XML is fetched from the canonical github.io file, not from a copy checked into this repo. TeX Live packages for the runner are listed in [`.github/tl_packages`](.github/tl_packages); if XeLaTeX fails on a missing package, add only that package to the list and re-run.
+
 ## The PDF pipeline
 
 The source file is Roman-de-Pelyarmenus.xml
