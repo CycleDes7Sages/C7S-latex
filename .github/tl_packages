@@ -23,7 +23,7 @@ memoir
 xpatch
 booktabs
 xargs
-suffix
+bigfoot
 
 # Fonts / French
 libertine
