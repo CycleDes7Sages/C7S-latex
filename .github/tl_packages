@@ -21,6 +21,7 @@ hyperref
 tcolorbox
 memoir
 xpatch
+booktabs
 
 # Fonts / French
 libertine
