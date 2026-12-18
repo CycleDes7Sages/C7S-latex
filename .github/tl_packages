@@ -22,6 +22,7 @@ tcolorbox
 memoir
 xpatch
 booktabs
+xargs
 
 # Fonts / French
 libertine
