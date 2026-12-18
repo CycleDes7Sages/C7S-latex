@@ -20,6 +20,7 @@ reledmac
 hyperref
 tcolorbox
 memoir
+# packages throwing errors in CI if missing
 xpatch
 booktabs
 xargs
@@ -28,6 +29,7 @@ xstring
 ragged2e
 tikzfill
 pdfcol
+listings
 # Fonts / French
 libertine
 hyphen-french
