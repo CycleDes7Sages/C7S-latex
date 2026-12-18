@@ -25,6 +25,7 @@ booktabs
 xargs
 bigfoot
 xstring
+ragged2e
 # Fonts / French
 libertine
 hyphen-french
