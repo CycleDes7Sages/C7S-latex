@@ -149,6 +149,15 @@ run_xelatex() {
     "\\def\\lempushon{${LEMPUSH}}\\input{squelette.tex}"
 }
 
+# Portable in-place edit: BSD sed needs sed -i '', GNU sed rejects that form.
+sed_inplace() {
+  local file=$1
+  shift
+  local tmp
+  tmp=$(mktemp "${file}.XXXXXX")
+  sed "$@" "$file" > "$tmp" && mv "$tmp" "$file"
+}
+
 echo "==> xelatex squelette.tex -> $PDF"
 if [[ "$LEMPUSH" -eq 1 ]]; then
   echo "    page-break pushes: on"
@@ -156,7 +165,7 @@ if [[ "$LEMPUSH" -eq 1 ]]; then
   rm -f squelette.lempush squelette.lempushmap
   shopt -s nullglob
   for sectionfile in squelette.[0-9] squelette.[0-9][0-9]; do
-    sed -i '' '/\\led@pbnum/d' "$sectionfile"
+    sed_inplace "$sectionfile" '/\\led@pbnum/d'
   done
   pass=1
   prev=-1
@@ -192,7 +201,7 @@ else
   # Earlier builds may have written forced breaks into the section files.
   shopt -s nullglob
   for sectionfile in squelette.[0-9] squelette.[0-9][0-9]; do
-    sed -i '' '/\\led@pbnum/d' "$sectionfile"
+    sed_inplace "$sectionfile" '/\\led@pbnum/d'
   done
   pass=1
   while [[ "$pass" -le "$LATEX_PASSES" ]]; do
