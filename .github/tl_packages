@@ -23,6 +23,7 @@ memoir
 xpatch
 booktabs
 xargs
+suffix
 
 # Fonts / French
 libertine
