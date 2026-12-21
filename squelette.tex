@@ -96,6 +96,20 @@
 \Xtxtbeforenotes[A]{\textbf{Leç. rej.} }
 \Xtxtbeforenotes[B]{\textbf{Var.} }
 
+% Print a line number only for the first note on that line, and replace
+% later numbers on the same line with a semicolon. An empty paragraph
+% separator keeps a new line from adding a second mark before its number.
+\Xnumberonlyfirstinline[A]
+\Xnumberonlyfirstinline[B]
+\Xsymlinenum[A]{ ; }
+\Xsymlinenum[B]{ ; }
+\Xparafootsep[A]{}
+\Xparafootsep[B]{}
+\Xbeforesymlinenum[A]{0pt}
+\Xbeforesymlinenum[B]{0pt}
+\Xaftersymlinenum[A]{0pt}
+\Xaftersymlinenum[B]{0pt}
+
 
 \addtolength{\skip\Afootins}{1.5mm}
 \addtolength{\skip\Bfootins}{1.5mm}
