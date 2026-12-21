@@ -62,7 +62,7 @@ This step rewrites the edition into a flatter TEI that the LaTeX step can follow
 * Lemmas witnessed by the base manuscripts V2 or V3 go to the variant apparatus (`place="footB"`). 
 * Other lemmas go to the correction apparatus **A** (`place="footA"`), which is a positive apparatus: the note prints the lemma, then the sigla that support it (or italic *éd.* when the reading is editorial), then `]`, then each rejected reading with its siglum. When a reading differs from the lemma the text is wrapped in square brackets. 
 * An empty reading is always printed as lower-case italic *mq* 
-* Sigla lose their `#`, and digits in them are set as superscripts. 
+* Sigla lose their `#`, digits in them are set as superscripts, and witnesses that share a reading are printed without spaces between the sigla. 
 * Page and column breaks become folio markers in the text (`[131]`, `[131b]`). 
 * Numbered paragraphs become margin section marks. 
 * Dialogue is set with French *guillemets*, and a later speech in the same exchange starts with a dash (`\Fpar --`). 

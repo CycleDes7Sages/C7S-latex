@@ -230,9 +230,6 @@
 	    <xsl:value-of select="."/>
 	  </xsl:non-matching-substring>
 	</xsl:analyze-string>
-	<xsl:if test="not(position()=last())">
-	  <xsl:text> </xsl:text>
-	</xsl:if>
       </xsl:for-each>
     </hi>
   </xsl:function>
