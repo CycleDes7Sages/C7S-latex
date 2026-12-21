@@ -59,9 +59,14 @@
 \Xafterlemmaseparator[B]{0em}
 \Xafterlemmaseparator[C]{0em}
 
-\Xafternumber[A]{0em}
-\Xafternumber[B]{0em}
+% One interword space after each line number. The empty lemma separator
+% would otherwise insert 1em here, so that skip is cleared below.
+\Xafternumber[A]{\fontdimen2\font plus \fontdimen3\font minus \fontdimen4\font}
+\Xafternumber[B]{\fontdimen2\font plus \fontdimen3\font minus \fontdimen4\font}
 \Xafternumber[C]{0em}
+
+\Xinplaceoflemmaseparator[A]{0pt}
+\Xinplaceoflemmaseparator[B]{0pt}
 
 \Xnonbreakableafternumber[A]
 \Xnonbreakableafternumber[B]
@@ -109,6 +114,20 @@
 \Xbeforesymlinenum[B]{0pt}
 \Xaftersymlinenum[A]{0pt}
 \Xaftersymlinenum[B]{0pt}
+
+% Three interword spaces before a later line number, and none before the
+% first entry of an apparatus paragraph. The gap before that number is
+% then only this spacing, because notes no longer add their own skip.
+\Xafternote[A]{0pt}
+\Xafternote[B]{0pt}
+\Xbeforenumber[A]{3\fontdimen2\font plus 3\fontdimen3\font minus 3\fontdimen4\font}
+\Xbeforenumber[B]{3\fontdimen2\font plus 3\fontdimen3\font minus 3\fontdimen4\font}
+\makeatletter
+\let\apparatus@printXbeforenumber\printXbeforenumber
+\renewcommand{\printXbeforenumber}[1]{%
+  \ifcsdef{prevline#1}{\apparatus@printXbeforenumber{#1}}{}%
+}
+\makeatother
 
 
 \addtolength{\skip\Afootins}{1.5mm}
