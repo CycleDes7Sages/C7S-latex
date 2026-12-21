@@ -631,7 +631,18 @@
 	<xsl:text>]</xsl:text>
       </xsl:if>
     </xsl:if>
-    <note place="{$place}" target="{concat('#', generate-id())}"><xsl:apply-templates select="tei:lem" mode="texte"/><xsl:text> ] </xsl:text>
+    <note place="{$place}" target="{concat('#', generate-id())}"><xsl:apply-templates select="tei:lem" mode="texte"/>
+    <xsl:if test="$place='footA'">
+      <xsl:text> </xsl:text>
+      <xsl:choose>
+	<xsl:when test="tei:lem/@source = 'éd.' or tei:lem/@source = '#éd.'">
+	  <hi rend="ital"><xsl:text>éd.</xsl:text></hi>
+	</xsl:when>
+	<xsl:otherwise>
+	  <xsl:copy-of select="atilf:ecrireManuscrits(tei:lem/@wit)"/>
+	</xsl:otherwise>
+      </xsl:choose>
+    </xsl:if><xsl:text> ] </xsl:text>
     <xsl:for-each select="tei:rdg">
       <xsl:apply-templates mode="inRdg"/>
       <xsl:if test="not(node())">
