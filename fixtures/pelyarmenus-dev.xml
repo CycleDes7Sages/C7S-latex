@@ -1,0 +1,1104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="pelyarmenus-dev"><text><body><div><head type="rubrique" n="R1"><pb n="130v" /> Ci <app>
+                  <lem wit="#V2 #G #X2">fine li livres de <persName key="Cassidorus">Cassydorus</persName>, si parlerons aprés de <persName key="Pelyarmenus">Pelyarmenus</persName> de <placeName key="Rome">Romme</placeName> comment
+                     il avoit pourchacié vers</lem>
+                  <rdg wit="#B">vient li contes a</rdg>
+               </app>
+               <persName key="Dyalogus">Dyalogus</persName>, <app>
+                  <lem wit="#V2 #G #X2">son frere</lem>
+                  <rdg wit="#B" />
+               </app> le bastart, <app>
+                  <lem wit="#V2 #G #X2">de</lem>
+                  <rdg wit="#B">si com il cuida</rdg>
+               </app>
+               <app>
+                  <lem wit="#V2 #G #X2">metre a mort</lem>
+                  <rdg wit="#B">murtrir</rdg>
+               </app> les <app>
+                  <lem wit="#V2 #G #X2"><num>ii</num></lem>
+                  <rdg wit="#B" />
+               </app> enfanz <app>
+                  <lem wit="#V2 #G #X2">petiz a</lem>
+                  <rdg wit="#B" />
+               </app>
+               <rs type="person" key="Cassidorus"><app>
+                     <lem wit="#V2 #X2">l’empereour</lem>
+                     <rdg wit="#B">l’empereour de Constantinoble</rdg>
+                     <rdg wit="#G">l’empereur son pere</rdg>
+                  </app></rs><note type="notecritique"><hi rend="italique">Ci fine...
+                     l'empereour</hi>: Sur la macrostructure du Cycle et le contenu des rubriques
+                  dans les différents témoins, <hi rend="italique">cf.</hi> Introduction et étude
+                  codicologique</note>.</head><pb n="131" /><figure>
+               <graphic url="https://gallica.bnf.fr/ark:/12148/btv1b52513516p/f267.#" />
+               <figDesc>Enluminure de 15 UR, sur deux colonnes. Assis, à gauche, deux personnages
+                  (probablement Pelyarmenus et Dyalogus) discutent, pendant qu’à droite une nourrice
+                  s’occupe de deux jeunes enfants (probablement Cassidore et Dorus)</figDesc>
+            </figure><p n="P1" xml:id="Pelyarmenus_P1"><said who="#nar"><c ana="lettrine6">E</c>n ceste
+                  partie dist li contes <app>
+                     <lem wit="#V2 #G #X2">que</lem>
+                     <rdg wit="#B">qu’il avint</rdg>
+                  </app></said>, aprés ce que <persName key="Pelyarmenus">Pelyarmenuz</persName>
+               <app>
+                  <lem wit="#V2 #G #X2">ot porchacié la traïson envers <persName key="Dyalogus">Dyagolus</persName>, le bastart son frere, et fait le marchié des enfanz
+                        <persName key="Cassidorus">Cassydorus</persName>, l’empereour de <placeName key="Costentinnoble">Coustentinoble</placeName>, murtrir, quant il s’en ala
+                     en la queste pour querre <rs type="person" key="Cassidorus">l’empereour</rs>
+                     son pere, <persName key="Dyalogus">Dyagolus</persName> li bastars, qui demourez
+                     estoit a <placeName key="Rome">Romme</placeName></lem>
+                  <rdg wit="#B">se fu partis de Dyalogus son (<hi rend="italique">sic</hi>) le
+                     bastart son frere que cilz Dyalogus</rdg>
+               </app><note type="notecritique"><hi rend="italique">et fait le marchié ...
+                     murtrir</hi>: La construction infinitive se comprend ainsi : "et conclu
+                  l’accord d’assassiner les enfants de Cassidorus, l’empereur de
+                  Constantinople".</note>, fu moult engranz de savoir comment il peust <persName key="Pelyarmenus">Pelyarmenus</persName> son frere servir a gré. Cilz, qui estoit
+               venuz de mauvais aquest et qui a nul bien ne pensoit, regarda par pluiseurs fois <app>
+                  <lem wit="#V2 #G #X2">comment</lem>
+                  <rdg wit="#B">comment ne en quele maniere</rdg>
+               </app> il porroit <persName key="Dorus">Dorus</persName>
+               <app>
+                  <lem wit="#V2 #G #X2">son petit frere, filz <rs type="person" key="Cassidorus">
+                        l’empereour de <placeName key="Costentinnoble">Coustentinoble</placeName></rs></lem>
+                  <rdg wit="#B">le petit fil l’empereur de Constantinoble, qui freres estoit
+                     Peliarmenus de par la mere</rdg>
+               </app>, metre a mort <app>
+                  <lem wit="#V2 #G #X2">et</lem>
+                  <rdg wit="#B">ne</rdg>
+               </app> lui destruire, si que nuls ne le seust. Dont pensa une mortel traïson, comme
+               cilz qui fu en grant cuisençon et en grant soing de ce faire. Dont avoit par dessouz
+                  <placeName key="Palais Majour">le Palais Majour</placeName> une tres grant yaue,
+               et ycele yaue es<cb n="b" />toit apelee le <placeName key="Tybre">Tybre</placeName>.
+               En cel <placeName key="Palais Majour">Palais Majour</placeName> demouroit a celui
+               temps <rs type="person" key="Fastige">l’empereris de <placeName key="Rome">Romme</placeName></rs>. Veritez fu que moult soigneusement faisoit les enfanz
+                  garder<note type="notecritique"><hi rend="italique">moult soigneusement faisoit
+                     les enfanz garder</hi>: Cette précision, et notamment l’emploi de l’adverbe <hi rend="italique">soigneusement</hi>, traduit le fait que Fastige considère ces
+                  enfants comme les siens. C’est aussi le signe de sa sagesse pratique (<hi rend="italique">cf.</hi> Introduction littéraire).</note>. <app>
+                  <lem wit="#V2 #G #X2">Cil <persName key="Dyalogus">Dyagolus</persName></lem>
+                  <rdg wit="#B" />
+               </app>, despuis que <rs type="person" key="Pelyarmenus">son frere</rs> li ot <app>
+                  <lem wit="#V2 #G #X2">la proiere faite</lem>
+                  <rdg wit="#B">fait proiere</rdg>
+               </app> de la traïson, <app>
+                  <lem wit="#V2 #G #X2">ne</lem>
+                  <rdg wit="#B">Cil Dyalogus ne</rdg>
+               </app> fu onques puis heure<note type="notecritique"><hi rend="italique">Cil Dyagolus
+                     ... ne fu onques puis heure</hi>: La rupture de construction (thème suspendu)
+                  est commune à toute la tradition (on la retrouve aussi dans <hi rend="italique">B</hi>, qui donne <hi rend="italique">Cil Dyagolus</hi>). Pour d’autres
+                  exemples, <hi rend="italique">cf.</hi> Note linguistique.</note> que il trop grant
+               signe d’amour ne <app>
+                  <lem wit="#V2 #G #X2">moustrast aus enfanz</lem>
+                  <rdg wit="#B">ne li moustrast</rdg>
+               </app><note type="notecritique"><hi rend="italique">Cil Dyalogus... enfanz</hi>: Le
+                  contraste entre la trahison et les signes d’amour que porte Dyalogus aux enfants
+                  marque la perversité du personnage, mais aussi sa sagesse pratique, en vue de ne
+                  pas être accusé par la suite.</note>. Chascun jour prenoit <app>
+                  <lem wit="#V2 #B #X2">ou</lem>
+                  <rdg wit="#G" />
+               </app> l’un ou l’autre entre ses bras et le portoit par laiens par moult grant signe
+               d’amour. Il avint un jour que il espia que <rs type="person" key="Nourrices">les
+                  nourrices</rs>
+               <app>
+                  <lem wit="#V2 #G">s’endormirent</lem>
+                  <rdg wit="#B #X2">se dormoient</rdg>
+               </app> et li dui enfant se juoient
+               ensamble. Dont prist <persName key="Dyalogus">Dyalogus</persName>
+               <persName key="Dorus">Dorus</persName> entre ses braz <app>
+                  <lem wit="#V2 #G #X2">et l’emporta</lem>
+                  <rdg wit="#B" />
+               </app>, que nus ne le vit, fors <rs type="person" key="Cassidore"><app>
+                     <lem wit="#V2 #B #G">la</lem>
+                     <rdg wit="#X2">sa</rdg>
+                  </app> petite suer</rs>, <app>
+                  <lem wit="#V2 #G #X2">et</lem>
+                  <rdg wit="#B">et l’emporta entre ses bras par moult grant signe d’amour et</rdg>
+               </app> vint aus chambres courtoises et la le laissa il cheoir, <app>
+                  <lem wit="#V2 #G #X2">et chaÿ <rs type="person" key="Dorus">li enfes</rs> en
+                     l’yaue</lem>
+                  <rdg wit="#B">en tele maniere que il soushaucha la planche et il s’en ala dedens,
+                     si comme cil qui Dieux ne voloit mie que il fust perdus, ainz chaï en
+                     l’yaue</rdg>
+               </app><note type="notecritique"><hi rend="italique">l'yaue</hi>: La leçon de <hi rend="italique">B</hi> indique que celle de <hi rend="italique">V<hi rend="exp">2</hi>GX<hi rend="exp">2</hi></hi> pourrait dériver d’un saut sur <hi rend="italique">l’yaue</hi>. Si tel est le cas, il faut supposer que la place
+                  du segment <hi rend="italique">comme cilz ... perduz</hi> dans l’archétype est
+                  celle de <hi rend="italique">V<hi rend="exp">2</hi>GX<hi rend="exp">2</hi></hi>,
+                  sans quoi les trois témoins l’omettraient, et que <hi rend="italique">B</hi>
+                  innove en modifiant l’ordre des constituants. Le contrôle sur <hi rend="italique">R</hi> est ici impossible.</note> en tel maniere que il ne fu bleciez ne
+               maumis, <app>
+                  <lem wit="#V2 #G #X2">comme cilz que Diex ne vouloit mie que il fust perduz</lem>
+                  <rdg wit="#B" />
+               </app><note type="notecritique"><hi rend="italique">comme cilz... perduz</hi>: La
+                  rupture de construction est commune à toute la tradition, y compris <hi rend="italique">B</hi>, dont l’ordre des mots est différent, <hi rend="italique">cf.</hi> aussi n. précédente.</note>, fort tant que il but de
+               l’yaue plus que il <app>
+                  <lem wit="#V2 #G #X2">ne</lem>
+                  <rdg wit="#B">ne li</rdg>
+               </app> couvenist. La ot <rs type="person" key="Pêcheur"><num>i</num> pescheeur</rs>
+               qui par aventure pas<cb n="c" />soit par iluec, et oÿ <rs type="person" key="Dorus">l’enfant</rs>, si s’arresta et congnut bien que <app>
+                  <lem wit="#V2 #G #X2">il ot</lem>
+                  <rdg wit="#B">il y ot</rdg>
+               </app> vie. Dont vint a lui au plus tost que il pot et <app>
+                  <lem wit="#V2 #B #X2">l’a saisy</lem>
+                  <rdg wit="#G">le saisi</rdg>
+               </app> et <app>
+                  <lem wit="#V2 #G #X2">le mist</lem>
+                  <rdg wit="#B">l’a mis</rdg>
+               </app> dedenz sa nascelle. <rs type="person" key="Dorus">Li enfes</rs> commença noise
+               a faire, et quant il revint, si se tut et esgarda <rs type="person" key="Pêcheur">le
+                  preudomme</rs> a merveilles. Cil, qui bien vit que il de grant afaire estoit et
+               venoit, si n’ot cure de faire ent mention devant ce que il autres nouveles en orroit.
+               Maintenant s’en vint a sa maison <app>
+                  <lem wit="#V2 #G #X2">a tout <rs type="person" key="Dorus">l’enfant</rs></lem>
+                  <rdg wit="#B" />
+               </app>
+               <app>
+                  <lem wit="#B #X2">et a sa <rs type="person" key="Pêcheuse">femme</rs></lem>
+                  <rdg wit="#V2 #G" />
+               </app> conta celle aventure. <rs type="person" key="Pêcheuse">La femme</rs>, quant
+               ele vit <rs type="person" key="Dorus">l’enfant</rs>, si en ot moult grant joie <app>
+                  <lem wit="#V2 #G #X2">et</lem>
+                  <rdg wit="#B">et en ot</rdg>
+               </app> moult grant pitié <app>
+                  <lem wit="#V2 #G #X2">et</lem>
+                  <rdg wit="#B">dont</rdg>
+               </app> l’a aaisié de <app>
+                  <lem wit="#V2 #G #X2">quanques</lem>
+                  <rdg wit="#B">ce que</rdg>
+               </app> elle pot. Ma<note type="notecritique"><hi rend="italique">Ma</hi>: Sur cette
+                  forme pour <hi rend="italique">Mais</hi>, <hi rend="italique">cf.</hi> Note
+                  linguistique.</note> sa bonne robe li osta et <app>
+                  <lem wit="#V2 #B #X2">l’en</lem>
+                  <rdg wit="#G">ly en</rdg>
+               </app> vesti une pieur assez, qui estoit dedenz son hostel d’un de ses enfanz
+               meismes. <rs type="person" key="Pêcheur">Li preudons</rs> li deffendi que <said aloud="true" direct="false">nule parole <app>
+                     <lem wit="#V2 #G #X2">n’en fust</lem>
+                     <rdg wit="#B">ne gestast fors</rdg>
+                  </app>, quar par lui porroient encore a grant <app>
+                     <lem wit="#V2 #G #X2">bien</lem>
+                     <rdg wit="#B">joie</rdg>
+                  </app> venir.</said> Elle dist que <said aloud="true" direct="false">non feroit
+                  elle.</said> Il avint que, quant <rs type="person" key="Nourrices">les
+                  nourrices</rs> furent esveillies, si ont quis leur enfans et les cuiderent trouver
+               pres d’elles. Dont en vint la <rs type="person" key="Cassidore">pucelete</rs> criant
+               quant elle ne vit <app>
+                  <lem wit="#V2 #G #X2"><persName key="Dorus">Dorus</persName></lem>
+                  <rdg wit="#B">Dyalogus</rdg>
+               </app> son frere raporter<note type="notecritique"><hi rend="italique">elle ne vit
+                     Dyalogus son frere raporter</hi>: Cassidore fait référence à la scène
+                  précédente, pendant laquelle Dyalogus prit Dorus entre ses bras et l’emporta;
+                  c’est d’ailleurs ce qu’elle redit aux nourrices juste après. Les variantes de <hi rend="italique">B</hi> et de <hi rend="italique">V<hi rend="exp">2</hi>GX<hi rend="exp">2</hi></hi> sont adiaphores: dans <hi rend="italique">V<hi rend="exp">2</hi>GX<hi rend="exp">2</hi></hi>, l’infinitif <hi rend="italique">raporter</hi> a une valeur passive (<hi rend="italique">cf.</hi> Ménard, §163), et il faut comprendre "elle ne vit pas son frère Dorus
+                  de retour"; dans <hi rend="italique">B</hi>, <hi rend="italique">son frere</hi>
+                  est le complément d’objet du verbe <hi rend="italique">raporter</hi>, et il faut
+                  comprendre "elle ne vit pas Dyalogus ramener son frère". Le contrôle sur <hi rend="italique">R</hi> est impossible.</note>. Les damoiseles li ont demandé
+                  <said aloud="true" direct="false">ou son frere estoit</said>, et ele sot moult
+               bien dire que <said aloud="true" direct="false"><persName key="Dyalogus">Dyalogus</persName> l’en avoit porté.</said> Lors <app>
+                  <lem wit="#V2 #G #X2">ont</lem>
+                  <rdg wit="#B">l’ont</rdg>
+               </app> elles quis d’une part et d’autre, et quant elles <app>
+                  <lem wit="#V2 #G #X2">ont</lem>
+                  <rdg wit="#B">l’ont</rdg>
+               </app> trouvé qu’il n’estoit mie laiens, dont vindrent a <persName key="Dyalogus">Dyalogus</persName> et li ont <app>
+                  <lem wit="#V2 #G #X2">demandé</lem>
+                  <rdg wit="#B">demandé et enquis</rdg>
+               </app>, <said aloud="true" direct="false">se il <app>
+                     <lem wit="#V2 #G">nules nouveles</lem>
+                     <rdg wit="#B #X2">nule nouvele</rdg>
+                  </app> savoit de <persName key="Dorus">Dorus</persName>, <app>
+                     <lem wit="#V2 #G #X2">que il por Dieu le deist</lem>
+                     <rdg wit="#B" />
+                  </app>.</said></p><p n="P2" xml:id="Pelyarmenus_P2"><note type="apparat">Pas de nouveau § <hi rend="italique">B</hi></note><c ana="lettrine2">Q</c>uant <persName key="Dyalogus">Dyagolus</persName> oÿ les norrisces qui li deman<cb n="d" />doient <app>
+                  <lem wit="#V2 #G #X2">l’enfant</lem>
+                  <rdg wit="#B" />
+               </app>, si fist trop le <app>
+                  <lem wit="#V2 #B #X2">mescointé</lem>
+                  <rdg wit="#G">mescognu</rdg>
+               </app> et leur dist : <said aloud="true" direct="true">Qu’en avez vous fait ?</said>
+               Celles <app>
+                  <lem wit="#V2 #G #X2">si</lem>
+                  <rdg wit="#B" />
+               </app> distrent que <said aloud="true" direct="false">elles l’avoient laissié avec
+                     <rs type="person" key="Cassidore">sa sereur</rs>, qui <app>
+                     <lem wit="#V2 #G #X2">dist</lem>
+                     <rdg wit="#B">disoit</rdg>
+                  </app> que <app>
+                     <lem wit="#V2 #G #X2">vous l’en aviez porté entre vos</lem>
+                     <rdg wit="#B">il l’en avoit porté entre ses</rdg>
+                  </app> bras<note type="notecritique"><hi rend="italique">qui dist que vous ...
+                        bras</hi>: Passage subit du discours indirect au discours direct sans
+                     marqueurs énonciatifs, <hi rend="italique">cf.</hi> Note linguistique.</note>,
+                  mais elle ne savoit ou</said>. <said aloud="true" direct="true">Par Dieu, ce dist
+                     <persName key="Dyalogus">Dyalogus</persName>, moult estes outrageuses, qui ce
+                  dites. Sachiez que, se <app>
+                     <lem wit="#V2 #G #X2">vous</lem>
+                     <rdg wit="#B" />
+                  </app> jamais en parlez, je vous ferai destruire.</said> Dont n’i ot nulles
+               d’elles qui <app>
+                  <lem wit="#V2 #G #X2">n’eust</lem>
+                  <rdg wit="#B">n’ait eu</rdg>
+               </app> moult grant paour, et sorent bien et <app>
+                  <lem wit="#V2 #G #X2">aperçurent</lem>
+                  <rdg wit="#B">s’aperçurent</rdg>
+               </app> que <rs type="person" key="Dorus">li enfes</rs> estoit periz, si n’oserent
+               atendre l’aventure, ainçois s’en sont fouies. <note type="apparat">Nouveau § <hi rend="italique">B</hi></note>Quant li afaires fu seuz, sachiez que moult en y
+               ot de courouciez. Meismes <rs type="person" key="Fastige">l’empereriz</rs> ne sot que
+               faire, ainz <app>
+                  <lem wit="#B #X2">dist</lem>
+                  <rdg wit="#V2 #G" />
+               </app> : <said aloud="true" direct="true">Or sai je bien de voir que ceste chose sera
+                  getee seur moi, et diront li auquant que, <said aloud="true" direct="false" type="enchassé">se <app>
+                        <lem wit="#V2 #G #X2">il</lem>
+                        <rdg wit="#B">ce</rdg>
+                     </app> fust miens, <app>
+                        <lem wit="#V2 #G #X2">que ainssi n’en fust mie avenu comme il est <app>
+                              <lem wit="#V2 #X2">ore</lem>
+                              <rdg wit="#G">a ore</rdg>
+                           </app></lem>
+                        <rdg wit="#B">ce n’en fust mie avenu qu’il en est ore avenu</rdg>
+                     </app></said>.</said> Et sanz faille <app>
+                  <lem wit="#V2 #G #X2">trop</lem>
+                  <rdg wit="#B">que trop</rdg>
+               </app> dolante <app>
+                  <lem wit="#V2 #G #X2">elle</lem>
+                  <rdg wit="#B" />
+               </app> en estoit; mais cil qui plus dolans en estoit par samblant, ce estoit
+                  <persName key="Dyalogus">Dyalogus</persName>. Ycilz fist crier par toute
+                  <placeName key="Rome">Romme</placeName> que, <said aloud="true" direct="false">se
+                  il estoit nuls <app>
+                     <lem wit="#V2 #G #X2">ne nulle qui</lem>
+                     <rdg wit="#B">qui nule</rdg>
+                  </app> nouvelle en <app>
+                     <lem wit="#V2 #G #X2">seust</lem>
+                     <rdg wit="#B">seust dire</rdg>
+                  </app>, venist avant, <app>
+                     <lem wit="#V2 #G #X2">et</lem>
+                     <rdg wit="#B" />
+                  </app> il li donroit <num>c</num> besanz <app>
+                     <lem wit="#V2 #G #X2">d’or</lem>
+                     <rdg wit="#B" />
+                  </app>.</said></p><p n="P3" xml:id="Pelyarmenus_P3"><note type="apparat">Pas de nouveau § <hi rend="italique">B</hi></note><c ana="lettrine2">Q</c>uant <rs type="person" key="Pêcheur">li peschieres</rs> oÿ ce dire, si vint a <rs type="person" key="Pêcheuse">sa femme</rs> et li dist que <said aloud="true" direct="false">tel
+                  ban avoit oÿ</said>. <said rendition="dialogue" aloud="true" direct="true">Biau
+                  frere, dist ele, ne t’en chaut. <app>
+                     <lem wit="#V2 #G #X2">J’aime <rs type="person" key="Dorus">l’enfant</rs>
+                        miex</lem>
+                     <rdg wit="#B">Mieus aimme l’enfant</rdg>
+                  </app> que je ne fais les besanz.</said><said rendition="dialogue" aloud="true" direct="true">Va, dist il, chaitive ! N’as tu assez enfanz <app>
+                     <lem wit="#V2 #B #X2">es tiens</lem>
+                     <rdg wit="#G" />
+                  </app> ? Qu’en as tu a faire ?</said> Dont vint cil a <persName key="Dyalogus">Dyologus</persName> et li dist : <said aloud="true" direct="true">Sire, se vous <app>
+                     <lem wit="#V2 #G #X2">vouliez</lem>
+                     <rdg wit="#B">me vouliez</rdg>
+                  </app> tenir la couvenance que vous avez <app>
+                     <lem wit="#V2 #G #X2">faite</lem>
+                     <rdg wit="#B">fait</rdg>
+                  </app>
+                  <cb n="e" /> crier parmi <placeName key="Rome">Romme</placeName>, bones nouveles
+                  vous diroie de <rs type="person" key="Dorus">l’enfant</rs>.</said> Quant <app>
+                  <lem wit="#V2 #G #X2"><rs type="person" key="Dyalogus">li mauvais</rs></lem>
+                  <rdg wit="#B">mauvais Dyalogus</rdg>
+               </app> oÿ ce, si fu touz esbahiz et <app>
+                  <lem wit="#V2 #G #X2">a</lem>
+                  <rdg wit="#B">donc a</rdg>
+               </app> celui <app>
+                  <lem wit="#V2 #G #X2">trait</lem>
+                  <rdg wit="#B">atrait</rdg>
+               </app> d’une part et li dist : <said rendition="dialogue" aloud="true" direct="true">Di moi : quelles novelles me diras tu ?</said><said rendition="dialogue" aloud="true" direct="true">Sire, dist il, <app>
+                     <lem wit="#V2 #G #X2">j’aloie</lem>
+                     <rdg wit="#B">je m’en aloie</rdg>
+                  </app>
+                  <app>
+                     <lem wit="#V2 #G #X2">parmi</lem>
+                     <rdg wit="#B">en</rdg>
+                  </app> l’yaue pour peschier, si vins pres du lieu ou <rs type="person" key="Dorus">li enfes</rs> chaÿ et fis tant que je le pris et <app>
+                     <lem wit="#V2 #G #X2">l’emportai</lem>
+                     <rdg wit="#B">l’aportai</rdg>
+                  </app> en ma maison et le <app>
+                     <lem wit="#V2 #G #X2">baillai</lem>
+                     <rdg wit="#B">livrai</rdg>
+                  </app> a <rs type="person" key="Pêcheuse">ma femme</rs> a garder. Or le vous <app>
+                     <lem wit="#V2 #G">renderai</lem>
+                     <rdg wit="#B #X2">rendroie</rdg>
+                  </app>, mais que les couvenances me fussent tenues que vous avez <app>
+                     <lem wit="#V2 #G #X2">faites</lem>
+                     <rdg wit="#B">fait</rdg>
+                  </app> crier.</said><said rendition="dialogue" aloud="true" direct="true">Trestouz
+                  quois te tais, dist <persName key="Dyalogus">Dyalogus</persName>, et je te ferai
+                  riche homme, mais que croire me veilles.</said><said rendition="dialogue" aloud="true" direct="true">Sire, dist <app>
+                     <lem wit="#V2 #G #X2">il</lem>
+                     <rdg wit="#B">li peschierres</rdg>
+                  </app>, il ne vous faut que deviser. Je ferai toute vostre volenté, mais que de
+                  miex m’en soit.</said><said rendition="dialogue" aloud="true" direct="true">Tien, <app>
+                     <lem wit="#B #X2">dist</lem>
+                     <rdg wit="#V2 #G" />
+                  </app>
+                  <persName key="Dyalogus">Dyalogus</persName>, vez ci <num>c</num> besanz que je te
+                  doins, et si t’en donrai encore <num>c</num> pource que je veul que tu jamais n’en
+                  parles; et <app>
+                     <lem wit="#V2 #G">autrement</lem>
+                     <rdg wit="#B #X2">se a.</rdg>
+                  </app> le fais, je te ferai les yex <app>
+                     <lem wit="#V2 #G #X2">crever</lem>
+                     <rdg wit="#B">crever dedens ta teste</rdg>
+                  </app><note type="notecritique"><hi rend="italique">crever</hi>: La leçon de <hi rend="italique">V<hi rend="exp">2</hi>G</hi> n'est pas indéfendable: il
+                     s'agit d'une construction hypothétique qui procède par agrégation (<hi rend="italique">cf.</hi> Buridant, §569). Un autre cas se rencontre au §214
+                     (mais voir la note). Remarquer que la variante de <hi rend="italique">B</hi>
+                     <hi rend="italique">dedens ta teste</hi> souligne la violence de
+                     Dyalogus.</note>.</said><said rendition="dialogue" aloud="true" direct="true">Sire, dist il, ja n’en doutez. Que voulez <app>
+                     <lem wit="#V2 #G #X2">vous</lem>
+                     <rdg wit="#B">vous donc</rdg>
+                  </app> que je face de <rs type="person" key="Dorus">l’enfant</rs> ?</said><said rendition="dialogue" aloud="true" direct="true">Comment ! dist il. N’est il mie
+                  dont noiez ?</said><said rendition="dialogue" aloud="true" direct="true">Foy que <app>
+                     <lem wit="#V2 #X2">doi vous, sire, non</lem>
+                     <rdg wit="#B">je doi vous Dyalogus, ce dist li peschierres</rdg>
+                     <rdg wit="#G">vouz di, sire, nenil</rdg>
+                  </app>, ainz l’ai a ma maison sain et <app>
+                     <lem wit="#V2 #G #X2">haitié et</lem>
+                     <rdg wit="#B">sauf</rdg>
+                  </app> en bonne <app>
+                     <lem wit="#V2 #G #X2">vie</lem>
+                     <rdg wit="#B">vie et sanz nule bleceure que il ait</rdg>
+                  </app>.</said> Dont s’est <app>
+                  <lem wit="#V2 #G #X2">li desloiaus moult esmerveilliez</lem>
+                  <rdg wit="#B">Dyalogus li desloiaus esmerveilliez moult grandement de ce qu’il li
+                     ot dire</rdg>
+               </app>, quar en tel lieu le cuidoit avoir geté que por nule aventure du monde <app>
+                  <lem wit="#V2 #G #X2">il n’eschapast</lem>
+                  <rdg wit="#B">n’en eschapast</rdg>
+               </app>. Dont fu tant dolanz <app>
+                  <lem wit="#V2 #G #X2">que nuls plus de lui ne peust estre</lem>
+                  <rdg wit="#B">de ce qu’il l’ot trové en sa vie que nuls plus nel fu de lui</rdg>
+               </app>. Si se <app>
+                  <lem wit="#V2 #G #X2">pensa</lem>
+                  <rdg wit="#B">repensa</rdg>
+               </app> comment <said aloud="false" direct="false">il en porroit ouvrer <app>
+                     <lem wit="#V2 #G #X2">que nule</lem>
+                     <rdg wit="#B">par quoi jamais</rdg>
+                  </app> nouvele n’en fust</said>, comme cil qui desiranz estoit d’acomplir <app>
+                  <lem wit="#V2 #G #X2">le commande<cb n="f" />ment</lem>
+                  <rdg wit="#B">le (<hi rend="italique">sic</hi>) volenté et le commandement</rdg>
+               </app> de <persName key="Pelyarmenus">Pelyarmenuz</persName> son frere. Lors a dit a <app>
+                  <lem wit="#V2 #G">soi</lem>
+                  <rdg wit="#B #X2">lui</rdg>
+               </app> meismes que <said aloud="false" direct="false">com plus le savroient de gent
+                  et pis voudroit<note type="notecritique"><hi rend="italique">voudroit</hi>: La
+                     forme <hi rend="italique">voudroit</hi> pour <hi rend="italique">vaudroit</hi>
+                     est propre à <hi rend="italique">V<hi rend="exp">2</hi></hi>, <hi rend="italique">cf.</hi> Note linguistique.</note> la besoingne.</said> Si
+               s’avisa et dist <app>
+                  <lem wit="#V2 #B #X2">en <app>
+                        <lem wit="#V2 #X2">tele</lem>
+                        <rdg wit="#B">ceste</rdg>
+                     </app> maniere</lem>
+                  <rdg wit="#G" />
+               </app> au <rs type="person" key="Pêcheur">preudomme</rs> : <said aloud="true" direct="true">Je t’ai donné <num>ii<hi rend="exp">c</hi></num> besanz pour ce que
+                  tu bien sez, et je te dirai que<note type="notecritique"><hi rend="italique">que</hi>: Comprendre <hi rend="italique">que</hi> = <hi rend="italique">ce
+                        que</hi>.</note> tu feras : je t’en donrai encore cent en tel maniere que tu
+                  le porteras la ou tu le trouvas et le lai <app>
+                     <lem wit="#V2 #B #X2">si</lem>
+                     <rdg wit="#G" />
+                  </app> couvenir que jamais nus n’en sache nouveles <app>
+                     <lem wit="#V2 #G #X2">que</lem>
+                     <rdg wit="#B">ne que</rdg>
+                  </app> il soit devenus. <app>
+                     <lem wit="#V2 #G #X2">Et</lem>
+                     <rdg wit="#B">Car tu</rdg>
+                  </app> saches vraiement que, se ainsi est que tu <app>
+                     <lem wit="#V2 #B #X2">ne</lem>
+                     <rdg wit="#G" />
+                  </app> le faces, je et <rs type="person" key="Fastige">ma dame l’empereriz</rs> te <app>
+                     <lem wit="#V2 #G">ferons</lem>
+                     <rdg wit="#B #X2">ferions</rdg>
+                  </app> destruire et de male mort morir.</said></p><p n="P7" xml:id="Pelyarmenus_P7"><note type="apparat">Pas de nouveau § <hi rend="italique">B</hi></note><c ana="lettrine2">Q</c>uant li preudons oÿ ce, si
+               s’est <app>
+                  <lem wit="#V2 #B #X2">teuz</lem>
+                  <rdg wit="#G">teust</rdg>
+               </app> et penssa que <said aloud="false" direct="false">il <app>
+                     <lem wit="#V2 #G #X2">l’osteroit de laiens</lem>
+                     <rdg wit="#B">le metroit hors de lui</rdg>
+                  </app>, que ja ne s’en <app>
+                     <lem wit="#B #G #X2">donroit</lem>
+                     <rdg wit="#V2">donr›a‹[o]it</rdg>
+                  </app> garde.</said>
+               <note type="apparat">Nouveau § <hi rend="italique">B</hi></note>Aprés <app>
+                  <lem wit="#V2 #G #X2">ce avint</lem>
+                  <rdg wit="#B">avint</rdg>
+               </app> une fiere aventure de <rs type="person" key="Cassidore">la sereur</rs>, qui
+               demouree estoit ainssi comme vous avez oÿ. Quant elle sot que <rs type="person" key="Dorus">son frere</rs> estoit ainssi perdus, <app>
+                  <lem wit="#V2"><said who="#nar">si comme j’ai dit</said></lem>
+                  <rdg wit="#G" />
+               </app>, elle ot tant de sens que bien se donna garde que <persName key="Dyalogus">Dyalogus</persName> l’avoit ainssi murtri. Dont ot doute de lui meismes, que <app>
+                  <lem wit="#V2 #G #X2">il ou</lem>
+                  <rdg wit="#B">ou</rdg>
+               </app> autres n’en <app>
+                  <lem wit="#B #G #X2">feist</lem>
+                  <rdg wit="#V2">fe<add place="above" hand="#main1">i</add>st</rdg>
+               </app> autant. Elle <app>
+                  <lem wit="#V2 #G #X2">esgarda</lem>
+                  <rdg wit="#B">esgarde</rdg>
+               </app>
+               <num>i</num> jour <app>
+                  <lem wit="#V2 #G #X2">a</lem>
+                  <rdg wit="#B">de</rdg>
+               </app> son cop et vit en la court que grant plenté y avoit de <app>
+                  <lem wit="#V2 #G #X2">gent</lem>
+                  <rdg wit="#B">povre gent</rdg>
+               </app> qui estoient assamblé pour l’aumosne <app>
+                  <lem wit="#V2 #G #X2">recevoir</lem>
+                  <rdg wit="#B">a recevoir</rdg>
+               </app>. Dont fist tant que elle entre euls se fu meslee, et fist ce que <app>
+                  <lem wit="#V2 #B #X2">onques mais</lem>
+                  <rdg wit="#G">jamais</rdg>
+               </app> enfes de son aage ne fist, quar elle se despoulla de sa robe et <app>
+                  <lem wit="#V2 #G">la changa</lem>
+                  <rdg wit="#B">la ch. tantost</rdg>
+                  <rdg wit="#X2">l’a changiee</rdg>
+               </app> a une pire qui gaires ne valoit<note type="notecritique"><hi rend="italique">se despoulla... valoit</hi>: Ce changement de vêtement s’inscrit dans une
+                  série d’autres changements d’apparence qui caractérisent un héroïsme féminin
+                  motivé par le souci d’assurer son propre salut ou celui d’un proche. <hi rend="italique">Cf.</hi> Introduction.</note>. Et quant elle ainssi se fu
+               appareilliee, <app>
+                  <lem wit="#V2 #G #X2">si s’est</lem>
+                  <rdg wit="#B">elle s’est</rdg>
+               </app> maintenant muciee entre <app>
+                  <lem wit="#V2 #G #X2">la</lem>
+                  <rdg wit="#B">cele</rdg>
+               </app> povre gent, si que il ne fu nuls qui seust mie que elle <app>
+                  <lem wit="#V2 #X2">fu devenue</lem>
+                  <rdg wit="#B">fust devenue</rdg>
+                  <rdg wit="#G">devint</rdg>
+               </app>, quar bien y avoit <app>
+                  <lem wit="#V2 #G #X2"><num>vi<hi rend="exp">m</hi></num></lem>
+                  <rdg wit="#B"><num>vi<hi rend="exp">c</hi></num></rdg>
+               </app> povres, qui tous estoient de <placeName key="Rome">Romme</placeName> et
+               d’entour.</p></div><div><head type="rubrique" n="R2"><app>
+                  <lem wit="#V2 #G">Comment</lem>
+                  <rdg wit="#B #X2">Ci vient li contes a</rdg>
+               </app>
+               <app>
+                  <lem wit="#V2 #G"><persName key="Pelyarmenus">Pelyarmenuz</persName></lem>
+                  <rdg wit="#X2">P., qui</rdg>
+               </app>
+               <app>
+                  <lem wit="#V2 #G #X2">se <app>
+                        <lem wit="#V2 #X2">fu partis</lem>
+                        <rdg wit="#G">partis</rdg>
+                     </app> d’<placeName key="Espaigne">Espaigne</placeName> et <app>
+                        <lem wit="#V2 #X2">puis</lem>
+                        <rdg wit="#G" />
+                     </app> ala en <placeName key="Bretaigne">Bretaigne la <app>
+                           <lem wit="#V2 #X2">Menour</lem>
+                           <rdg wit="#G">Grant</rdg>
+                        </app></placeName>
+                     <app>
+                        <lem wit="#V2 #G">querre</lem>
+                        <rdg wit="#X2">pour q.</rdg>
+                     </app>
+                     <rs type="person" key="Cassidorus">l’empereour</rs> son pere</lem>
+                  <rdg wit="#B" />
+               </app>, <app>
+                  <lem wit="#V2 #G #X2">et comment</lem>
+                  <rdg wit="#B">ensi comme</rdg>
+               </app> il revint a <placeName key="Rome">Romme</placeName>
+               <app>
+                  <lem wit="#V2 #G #X2">a <rs type="person" key="Fastige">l’empereriz sa mere</rs>
+                     dire nouvelles</lem>
+                  <rdg wit="#B">quant il se fu partis du roy d’Espagne de faire la queste</rdg>
+               </app>
+               <app>
+                  <lem wit="#B #G #X2">de</lem>
+                  <rdg wit="#V2">de <del rend="exponctuation" hand="#main1">qui</del></rdg>
+               </app>
+               <app>
+                  <lem wit="#V2 #G #X2">ce qu’il ot trouvé de</lem>
+                  <rdg wit="#B" />
+               </app>
+               <rs type="person" key="Cassidorus"><app>
+                     <lem wit="#V2 #G #X2">l’empereour</lem>
+                     <rdg wit="#B">l’empereur de Constantinoble</rdg>
+                  </app></rs>.</head><p n="P24"><said rendition="dialogue" aloud="true" direct="true"><c ana="lettrine2">V</c>eritez est qu’il fist moult d’armes a l’autre voie <app>
+                     <lem wit="#V2 #G #X2">encontre</lem>
+                     <rdg wit="#B">avec</rdg>
+                  </app>
+                  <app>
+                     <lem wit="#V2 #G">mon</lem>
+                     <rdg wit="#B #X2">nostre</rdg>
+                  </app> oncle <rs type="person" key="Dyomarques">le roy d’<placeName key="Arragon"><app>
+                           <lem wit="#B #X2">Arragon</lem>
+                           <rdg wit="#V2 #G">Espaigne</rdg>
+                        </app></placeName></rs><note type="notecritique"><hi rend="italique">Arragon</hi>: La correction s’impose pour la cohérence lignagère. Aragon et
+                     Espagne ne sont pas interchangeables ; ces deux contrées ont un roi
+                     respectif.</note>. Il avint que vous bien savez comment la chose <app>
+                     <lem wit="#V2 #G #X2">va. Li</lem>
+                     <rdg wit="#B">fu ordenee que li</rdg>
+                  </app>
+                  <rs type="person" key="Dyomarques">roys <app>
+                        <lem wit="#V2 #G #X2">d’<placeName key="Arragon">Arragon</placeName></lem>
+                        <rdg wit="#B" />
+                     </app></rs> si ot fait pais au <rs type="person" key="Theodore">roy <app>
+                        <lem wit="#V2 #G #X2">d’<placeName key="Espaigne">Espaigne</placeName></lem>
+                        <rdg wit="#B" />
+                     </app></rs>, si <app>
+                     <lem wit="#V2 #G #X2">avint que il prist a femme une de ses filles</lem>
+                     <rdg wit="#B">ot la fille au roi d’Espagne</rdg>
+                  </app>, <app>
+                     <lem wit="#V2 #G #X2">et moi et <rs type="person" key="Fastidorus">mon
+                           frere</rs> avons</lem>
+                     <rdg wit="#B">Il avint que entre moi et mon frere preismes</rdg>
+                  </app> les <num>ii</num> autres. Une en y remest qui amoit <persName key="Helcanus">Helcanus</persName>, si comme il <app>
+                     <lem wit="#V2 #G #X2">appert</lem>
+                     <rdg wit="#B">y pert. De cele a il tant fait comme il pert</rdg>
+                  </app>, quar elle est de lui ençainte. <rs type="person" key="Theodore">Li
+                     peres</rs>
+                  <app>
+                     <lem wit="#V2 #B #X2">le sot et <rs type="person" key="Josyas"><app>
+                              <lem wit="#V2 #X2">li</lem>
+                              <rdg wit="#B">son</rdg>
+                           </app> freres</rs></lem>
+                     <rdg wit="#G">et le frere le sorent</rdg>
+                  </app>, <app>
+                     <lem wit="#V2 #G #X2">si la</lem>
+                     <rdg wit="#B">il li</rdg>
+                  </app> voudrent donner a <persName key="Helcanus"><app>
+                        <lem wit="#V2 #G #X2">Helcanus</lem>
+                        <rdg wit="#B" />
+                     </app></persName> a femme et grant terre<note type="notecritique"><hi rend="italique">si la voudrent... terre</hi>: Le verbe <hi rend="italique">donner</hi> est impliqué dans deux constructions: "Ils voulurent la donner
+                     pour épouse à Helcanus et (lui offrir) un grand territoire". Sur ce zeugme, <hi rend="italique">cf.</hi> Note linguistique.</note>. Et si ne sevent qui il
+                  est, ne a nului ne se veult faire congnoistre, <app>
+                     <lem wit="#V2 #G #X2">et il a refusé <rs type="person" key="Nera">la
+                           damoisele</rs>, et</lem>
+                     <rdg wit="#B">ainz</rdg>
+                  </app> dist que <said aloud="true" direct="false" type="enchassé">il <app>
+                        <lem wit="#V2 #G #X2">ameroit</lem>
+                        <rdg wit="#B">voudroit</rdg>
+                     </app>
+                     <cb n="c" /> miex <app>
+                        <lem wit="#V2 #G #X2">a morir que il la preist</lem>
+                        <rdg wit="#B">que l’en l’occeist que ja l’eust</rdg>
+                     </app> a femme</said>. Et si est tant belle que je de premier l’eusse prise
+                  volentiers a femme se elle <app>
+                     <lem wit="#V2 #G #X2">eust volu</lem>
+                     <rdg wit="#B">vousist</rdg>
+                  </app>, mais <app>
+                     <lem wit="#V2 #G #X2">elle me refusa pour</lem>
+                     <rdg wit="#B">tres dont amoit ele</rdg>
+                  </app>
+                  <app>
+                     <lem wit="#V2 #G #X2">celui</lem>
+                     <rdg wit="#B">celui et me refusa por lui</rdg>
+                  </app>. Or esgardez se il n’a bien honte deservie, et si eust il <app>
+                     <lem wit="#V2 #G #X2">eu</lem>
+                     <rdg wit="#B" />
+                  </app> se je ne fusse, mais je le respitai. Or croi je que il soit <app>
+                     <lem wit="#V2 #G #X2">destruit</lem>
+                     <rdg wit="#B">destruiz, car tres dont l’eust il esté, se je ne fusse</rdg>
+                  </app>.</said><said rendition="dialogue" aloud="true" direct="true">Ha ! filz, <app>
+                     <lem wit="#V2 #G #X2">dist elle, et</lem>
+                     <rdg wit="#B" />
+                  </app> porcoi ne l’avez vous geté de cest peril ? Certes, or ne li avez vous mie <app>
+                     <lem wit="#V2 #G">moustré</lem>
+                     <rdg wit="#B #X2">fait</rdg>
+                  </app> comme bons freres, quar vous savoir pouez s’il a eu sa volenté de <rs type="person" key="Nera">la pucelle</rs>. Pour tant que <app>
+                     <lem wit="#V2 #G #X2">ç’ait esté</lem>
+                     <rdg wit="#B">ce fust</rdg>
+                  </app> la volenté de lui, <app>
+                     <lem wit="#V2 #G #X2">pour</lem>
+                     <rdg wit="#B">que pour</rdg>
+                  </app> ce n’a il mie mort deservie s’il ne la veult prendre ou point ou <app>
+                     <lem wit="#V2 #G #X2">elle</lem>
+                     <rdg wit="#B">il</rdg>
+                  </app> est.</said><said rendition="dialogue" aloud="true" direct="true">Comment,
+                  mere, dist <app>
+                     <lem wit="#V2 #G #X2">il</lem>
+                     <rdg wit="#B">Peliarmenus</rdg>
+                  </app>, dites vous dont ? Se j’ai çaiens ma fille ou ma sereur et j’ai
+                     <num>i</num> chevalier qui a moi soit et il li va entour tant qu’il la <app>
+                     <lem wit="#V2 #G #X2">met</lem>
+                     <rdg wit="#B">mete</rdg>
+                  </app> en tel point comme je di que cilz a celle mise, et puis si ne la veille
+                  prendre a femme se je li veul donner, <app>
+                     <lem wit="#V2 #G #X2">dites vous que il n’a pas</lem>
+                     <rdg wit="#B">donner et il mie ne le veille que il n’ait </rdg>
+                  </app> mort deservie ?</said><said rendition="dialogue" aloud="true" direct="true">Par mon chief, biax filz, voirement le di je, mais que on droit li face, et <app>
+                     <lem wit="#V2 #G #X2">vous</lem>
+                     <rdg wit="#B" />
+                  </app> dirai comment. Se il est ainsi que je soie fille a <rs type="person" key="Fiseus">l’empereour <app>
+                        <lem wit="#V2 #B #X2">de</lem>
+                        <rdg wit="#G">de Constantinoble et de</rdg>
+                     </app>
+                     <placeName key="Rome">Romme</placeName></rs>, ce que je fui jadiz, et <app>
+                     <lem wit="#V2 #G #X2">tout soiez vous mon filz</lem>
+                     <rdg wit="#B" />
+                  </app>, ne lairai <app>
+                     <lem wit="#V2 #G #X2">je ja</lem>
+                     <rdg wit="#B" />
+                  </app> que je ne vous die <app>
+                     <lem wit="#V2 #G #X2">ce que je veul dire</lem>
+                     <rdg wit="#B">car vous estes mes filz</rdg>
+                  </app>, <app>
+                     <lem wit="#V2 #G #X2">quar je</lem>
+                     <rdg wit="#B">si</rdg>
+                  </app> vous puis miex dire une chose secree que a <num>i</num> autre. Il avient
+                  que il a <num>i</num> povre chevalier en l’ostel mon pere, et celui est biaus et
+                  preus et a la grace de touz. Je, qui sui plaine de mes volentez, le couvoiterai
+                  por la <app>
+                     <lem wit="#V2 #G #X2">grant</lem>
+                     <rdg wit="#B" />
+                  </app> biauté et pour la noblesce de lui. Il avendra <app>
+                     <lem wit="#B #G #X2">que</lem>
+                     <rdg wit="#V2">que|que</rdg>
+                  </app>
+                  <cb n="d" />
+                  <app>
+                     <lem wit="#V2 #G #X2">jamais</lem>
+                     <rdg wit="#B">il jamais</rdg>
+                  </app> ne m’oseroit parler d’amours ne de moi requerre. Je, <app>
+                     <lem wit="#V2 #G #X2">qui</lem>
+                     <rdg wit="#B" />
+                  </app> bien le savrai, <app>
+                     <lem wit="#V2 #G #X2">vendrai</lem>
+                     <rdg wit="#B">je vendrai</rdg>
+                  </app> a lui et si li dirai : <said aloud="true" direct="true" type="enchassé">Par
+                     Dieu, sire, moult m’est bel que je <app>
+                        <lem wit="#V2 #G #X2">ai</lem>
+                        <rdg wit="#B" />
+                     </app> tant oÿ <app>
+                        <lem wit="#V2 #G #X2">de</lem>
+                        <rdg wit="#B" />
+                     </app> bien dire de vous. Et <app>
+                        <lem wit="#V2 #G #X2">pource</lem>
+                        <rdg wit="#B">sachiez que pource</rdg>
+                     </app> que chevalerie est en vous parfaite, quele que je soie je vous doins
+                     m’amour, et ne soiez mie couars que, se biens vous vient <app>
+                        <lem wit="#B #G #X2">plus</lem>
+                        <rdg wit="#V2">plu›z‹[s]</rdg>
+                     </app> grant que vous ne le <app>
+                        <lem wit="#V2 #G #X2">savriez</lem>
+                        <rdg wit="#B">voudriez</rdg>
+                     </app> demander <app>
+                        <lem wit="#V2 #G #X2">ou voudriez</lem>
+                        <rdg wit="#B" />
+                     </app>, que vous ne le refusez mie.</said> Se cilz est tel que il <app>
+                     <lem wit="#V2 #G #X2">refuse ce</lem>
+                     <rdg wit="#B">le refuse</rdg>
+                  </app>, je di que il n’est mie chevaliers a droit. Aviengne que aviengne : Amours,
+                  qui a grant pouoir, fait sa volenté de nous <num>ii</num>. Aprés, aviengne que je
+                  poursuie l’amour <app>
+                     <lem wit="#V2 #G #X2">et</lem>
+                     <rdg wit="#B">a</rdg>
+                  </app> la volenté de mon amant : il n’est mie tenus que il moi ait a femme se il
+                  ne veult, quar <seg ana="proverbe">en amour ne doit avoir ne val ne <app>
+                        <lem wit="#B #G #X2">tertre</lem>
+                        <rdg wit="#V2">terre</rdg>
+                     </app><note type="notecritique"><hi rend="italique">en amour ne doit avoir ne
+                           val ne tertre</hi>: Le proverbe n’est pas répertorié ; il traduit l’idée
+                        suivante : "en amour, il ne doit pas y avoir d’obstacle". Il semble même
+                        aller à l’encontre des proverbes sur l’amour, qui constatent l’absence de
+                        limites de l’amour plutôt qu’ils n’invitent à cet excès. On retrouve une
+                        valorisation du sentiment qui reprend la forme du proverbe, pour contrer
+                        Pelyarmenus, en apportant une touche d’humanité, qui manquerait, selon
+                        Fastige, à son fils. En outre, Fastige inverse la position de la marâtre du
+                        roman souche. Cette dernière avait voulu condamner le fils de l’empereur
+                        pour l’avoir refusée. Elle illustre ainsi les nouvelles caractéristiques
+                        féminines que développe le Cycle, loin d’une misogynie sapientiale.</note>,
+                     ainz doit estre aussi <app>
+                        <lem wit="#V2 #B #X2">ounie</lem>
+                        <rdg wit="#G">unis</rdg>
+                     </app><note type="notecritique"><hi rend="italique">ounie</hi>: Le copiste de
+                           <hi rend="italique">G</hi> banalise <hi rend="italique">ounie</hi> en <hi rend="italique">unis</hi> ; la suppression de la comparaison <hi rend="italique">comme mers</hi> va dans le sens de ce changement, elle
+                        assure la cohérence du propos. Le verbe <hi rend="italique">honnier</hi>
+                        (FEW XIV 47a sv. <hi rend="latin">unire</hi> ; Gdf V 605b sv. ; Mts 2402b
+                        sv.), dans <hi rend="italique">G</hi> sous sa forme de mfr. <hi rend="italique">ounier</hi>, s’emploie depuis <hi rend="italique">ca</hi>
+                        1190 pour évoquer l’action précise d’aplatir une ville, de la raser. Le
+                        verbe reste cependant mal attesté, ce qui explique peut-être la banalisation
+                        de <hi rend="italique">G</hi> en <hi rend="italique">unir</hi>, dont le
+                        sémantisme correspond au sens du texte. Voir au sujet du verbe <hi rend="italique">Zeitschrift für romanische Philologie</hi> 44, 1924, p.
+                        217-221. Gunnar Tilander décline la thèse de Förster d’un traitement
+                        dialectal d’<hi rend="italique">uni</hi>. Selon lui, l’étymologie de
+                        l’adjectif <hi rend="italique">onni</hi> provient de *<hi rend="latin">omnitus</hi> (<hi rend="latin">omni</hi> + suffixe -<hi rend="latin">tus</hi>) qui aurait subi dans son développement de sens l’influence de
+                           <hi rend="italique">uni</hi>. Cette hypothèse est réfutée par
+                        Wartburg.</note>
+                     <app>
+                        <lem wit="#V2 #B #X2">comme mers</lem>
+                        <rdg wit="#G" />
+                     </app> sanz onde</seg>. Et par cui amours <app>
+                     <lem wit="#V2 #G #X2">defaut</lem>
+                     <rdg wit="#B">deffet</rdg>
+                  </app>, si doit estre pugnis de la mort d’amours, non mie de la mort des
+                  hommes.</said><said rendition="dialogue" aloud="true" direct="true">Mere, dist
+                     <persName key="Pelyarmenus">Pelyarmenus</persName>, de ceste chose ne sai je
+                  mie tant comme vous, si vous loeroie que vous celle part alissiez et fussiez son
+                  advocat tant que vous l’en eussiez jeté, quar je fis mon pouoir de lui delivrer,
+                  et si n’en oy pooir.</said><said rendition="dialogue" aloud="true" direct="true">Par Dieu, dist elle, je avant y voudroie aler que il mort reçoive.</said> Quant
+               il oÿ ce, si ot doute que elle n’alast celle part, si dist : <said rendition="dialogue" aloud="true" direct="true">Mere, or n’aiez doute de lui, quar
+                     <rs type="person" key="Nera">celle</rs> ne le soufferroit pour cui il est ainsi <app>
+                     <lem wit="#V2 #B #X2">menez</lem>
+                     <rdg wit="#G">si menés</rdg>
+                  </app> pour tout le monde que il mort <app>
+                     <lem wit="#V2 #G #X2">receust</lem>
+                     <rdg wit="#B">y receust</rdg>
+                  </app>, mais ele le fait tenir pource que elle <cb n="e" /> le veult avoir, ne je
+                  ne cuit mie que pour vous ne pour autre qui vive il en eschape se il ne l’a a
+                  femme.</said><said rendition="dialogue" aloud="true" direct="true">Certes, dist
+                  elle, bien me plaist qu’ele l’ait, mais moult seroie couroucie se pour <app>
+                     <lem wit="#V2 #G #X2">ceste chose</lem>
+                     <rdg wit="#B">ce</rdg>
+                  </app> recevoit mort.</said></p></div><div><head type="rubrique" n="R29"><pb n="1" /> Comment <cb n="b" />
+               <persName key="Helcanus">Helcanus</persName> issi de prison et ala en la queste de
+                  <persName key="Nera"><persName key="Nera"><persName key="Nera">Nera</persName></persName></persName>, <app>
+                  <lem wit="#B #G #X2">s’amie</lem>
+                  <rdg wit="#V3"><del rend="exponctuation" hand="#main1">sa</del> s’a.</rdg>
+               </app>.</head><note type="apparat">Trois lignes sont effacées et restent illisibles avant le début du
+               texte donné dans <hi rend="italique">V<hi rend="exp">3</hi></hi>.</note><figure>
+               <graphic url="https://gallica.bnf.fr/ark:/12148/btv1b52513332z/f7.item" />
+               <figDesc>Enluminure sur 2 colonnes (a-b) et 16 UR. Helcanus sort de prison et part à
+                  la recherche de Nera son amie, en armes vers forêt hors d’un château grillagé avec
+                  deux hommes le saluant à sa sortie.</figDesc>
+            </figure><p n="P481">
+               <cb n="a" />
+               <said who="#nar"><c ana="lettrine7">C</c>i endroit dist li comptes</said> que, quant
+                  <persName key="Helcanus">Helcanus</persName> ot entendu la verité de <persName key="Nera">Nera</persName>
+               <app>
+                  <lem wit="#V3 #G">s’amie</lem>
+                  <rdg wit="#B #X2" />
+               </app>, que plus pres li point <app>
+                  <lem wit="#V3 #G #X2">le</lem>
+                  <rdg wit="#B">se</rdg>
+               </app> cerchier et le querre que ne feist a retourner en <placeName key="Grece">Grece</placeName> pour <app>
+                  <lem wit="#V3 #G">retourner</lem>
+                  <rdg wit="#B #X2" />
+               </app> a <rs type="person" key="Cassidorus">son pere</rs>
+               <app>
+                  <lem wit="#V3 #G">et por lui</lem>
+                  <rdg wit="#B #X2" />
+               </app> faire aide ne aus autres <app>
+                  <lem wit="#V3 #G">barons</lem>
+                  <rdg wit="#B #X2" />
+               </app>. Adont se mist hors de <placeName key="Rome">Romme</placeName> et <app>
+                  <lem wit="#V3 #B #X2">ne</lem>
+                  <rdg wit="#G">ne ne</rdg>
+               </app>
+               <app>
+                  <lem wit="#V3">fine</lem>
+                  <rdg wit="#B #X2">fina</rdg>
+               </app> de cerchier et de querre tout ainssi <app>
+                  <lem wit="#V3 #X2 #G">comme</lem>
+                  <rdg wit="#B">que</rdg>
+               </app> il cuidoit que <rs type="person" key="Nera">la pucele</rs> fust venue a lui.
+               Dont ne fina d’aler l’un jour aprés l’autre tant que il s’embati par aventure en
+                  <num>i</num> trespas ou moult passoit de <app>
+                  <lem wit="#V3 #G">pluseurs</lem>
+                  <rdg wit="#B #X2" />
+               </app> manieres de gens, et <app>
+                  <lem wit="#B #G #X2">tant</lem>
+                  <rdg wit="#V3">caut</rdg>
+               </app> que il fu hebergiez en <num>i</num> chastel, aussi comme il faisoit souvent,
+               et enquist de sa besoingne si comme il <app>
+                  <lem wit="#V3 #G #X2">li</lem>
+                  <rdg wit="#B" />
+               </app>
+               <app>
+                  <lem wit="#V3 #G #X2">couvenoit</lem>
+                  <rdg wit="#B">couvient</rdg>
+               </app>
+               <app>
+                  <lem wit="#V3 #G #X2">faire</lem>
+                  <rdg wit="#B">f. ceulz qui ce vont chaçant</rdg>
+               </app>. Dont le regarda <rs type="person" key="HôteHelcanus">li hostes de
+                  l’ostel</rs> et li dist : <said rendition="dialogue" aloud="true" direct="true"><app>
+                     <lem wit="#V3 #G #X2">Autre</lem>
+                     <rdg wit="#B">Sire, a.</rdg>
+                  </app> fois <app>
+                     <lem wit="#B #G #X2">a</lem>
+                     <rdg wit="#V3" />
+                  </app> esté <app>
+                     <lem wit="#V3 #G #X2">demandee</lem>
+                     <rdg wit="#B">d. ceens</rdg>
+                  </app>
+                  <rs type="person" key="Nera">celle dont vous parlez</rs>. Mais or me dites s’ele
+                  vous est riens.</said><said rendition="dialogue" aloud="true" direct="true">Par
+                  foi, <app>
+                     <lem wit="#V3 #G #X2">sire</lem>
+                     <rdg wit="#B">s., dist il</rdg>
+                  </app>, si est.</said> Dont li dist que <said aloud="true" direct="false">ele li
+                  estoit si pres que li uns ne devoit faillir a l’autre</said>. <said rendition="dialogue" aloud="true" direct="true">Sire, dist il, je le vous di por
+                  une chose : bien <app>
+                     <lem wit="#V3 #G #X2">a</lem>
+                     <rdg wit="#B">a ce quit</rdg>
+                  </app>
+                  <num>x</num> semaines passees <app>
+                     <lem wit="#B #G">que</lem>
+                     <rdg wit="#V3">que <del rend="exponctuation" hand="#main1">c</del></rdg>
+                     <rdg wit="#X2">que que</rdg>
+                  </app>
+                  <app>
+                     <lem wit="#V3 #G">vindrent</lem>
+                     <rdg wit="#B #X2">jurent</rdg>
+                  </app> marcheant de <placeName key="Pise">Pise</placeName>, et venoient
+                     d’<placeName key="Athaines">Atheines</placeName>. Si conterent ceens que <said aloud="true" direct="false" type="enchassé"><num>ii</num> fames s’estoient
+                     mises avec eulz en mer et furent detenues pour leur mesfait par devers <rs type="person" key="Mariniers">les <app>
+                           <lem wit="#V3 #G">mariniers</lem>
+                           <rdg wit="#B #X2">maronniers</rdg>
+                        </app></rs></said>. Et <app>
+                     <lem wit="#V3 #G #X2">croi</lem>
+                     <rdg wit="#B">quit</rdg>
+                  </app> que eles ont puis eu a souffrir. Je ne sai mie se ce sont celes que vous
+                  alez querant.</said></p></div><div><head type="rubrique" n="R35"><app>
+                  <lem wit="#V3 #G #X2"><app>
+                        <lem wit="#V3">Ci devise</lem>
+                        <rdg wit="#G #X2" />
+                     </app> conment les barons de <placeName key="Rome">Rome</placeName> et <app>
+                        <lem wit="#V3 #X2">cil</lem>
+                        <rdg wit="#G" />
+                     </app> de <placeName key="Costentinnoble">Coustentinoble</placeName> firent
+                     feste de <rs type="person" key="Cassidorus">l’empereeur</rs>
+                     <app>
+                        <lem wit="#V3 #G">pour l’amour de <persName key="Fastige">l’empereris</persName>, qu’il avoit reprise, si qu’il en firent telle
+                           feste que elle dura <num>xv</num>
+                           <app>
+                              <lem wit="#V3">jors</lem>
+                              <rdg wit="#G">j. sans faillir</rdg>
+                           </app></lem>
+                        <rdg wit="#X2">quant il reprist sa femme</rdg>
+                     </app></lem>
+                  <rdg wit="#B" />
+               </app>.</head><p n="P590"><c ana="lettrine2">A</c> cele nuit ne fu nuls botez hors puis qu’il fust <app>
+                  <lem wit="#B">entrez dedens. La ne fist on nului lever du mengier puis que il
+                     fu</lem>
+                  <rdg wit="#V3 #G #X2" />
+               </app> assis. La peust on <app>
+                  <lem wit="#V3 #G">veoir</lem>
+                  <rdg wit="#B #X2">savoir</rdg>
+               </app> toute honneur et toute courtoisie d’ostel a maintenir<note type="notecritique">
+                  <hi rend="italique">toute courtoisie d’ostel a maintenir</hi>: Comprendre "toutes
+                  les qualités courtoises de bon accueil". Sur l’ordre des mots dans la proposition
+                  infinitive, <hi rend="italique">cf.</hi> Note linguistique.</note>. <pb n="19" />
+               Cilz soupers dura moult longuement, et fu parlé du tournoiement sus table<note type="notecritique"><hi rend="italique">sus table</hi>: Comprendre "à table,
+                  pendant le souper". En plus de son sens locatif, <hi rend="italique">sus</hi> a
+                  également une nuance temporelle durative, signifiant ’pendant’, bien attestée dans
+                  les dictionnaires (<hi rend="italique">cf.</hi> par ex. TL, sv. ’tempor. während,
+                  bei, gegen’; Mts sv.).</note> a l’endemain. <said who="#nar">Mes je me vueil atant
+                  partir de cest souper, si vueil parler des dames</said>, qui se sont mises aus
+               karolles aprés ce que les tables furent ostees. <persName key="Nera">Nera</persName>
+               et <persName key="Cassidore">Cassydore</persName>
+               <app>
+                  <lem wit="#V3 #B #X2">en</lem>
+                  <rdg wit="#G" />
+               </app> sont venues <app>
+                  <lem wit="#V3 #G">devant</lem>
+                  <rdg wit="#B #X2">a</rdg>
+               </app>
+               <rs type="person" key="Cassidorus">l’empereeur</rs> et le mistrent a reson que il
+               avoit fet de <persName key="Leus">Leus</persName>. <rs type="person" key="Cassidorus">Li empereres</rs> se <app>
+                  <lem wit="#V3 #G #X2">pourpenssa</lem>
+                  <rdg wit="#B">p. a ce</rdg>
+               </app> et dist : <said rendition="dialogue" aloud="true" direct="true">Mes belles
+                  filles, <app>
+                     <lem wit="#V3 #B #X2">et li une et li autre</lem>
+                     <rdg wit="#G" />
+                  </app>, il est usage en hostel de grant seingnor, si conme <app>
+                     <lem wit="#V3 #G #X2">il</lem>
+                     <rdg wit="#B" />
+                  </app> doit estre en hostel d’empereeur de <placeName key="Rome">Rome</placeName>, <app>
+                     <lem wit="#V3 #G">se</lem>
+                     <rdg wit="#B #X2">que quant</rdg>
+                  </app> il y a <num>i</num> chevalier, quel que il soit, et il fet ce que <persName key="Leus">Leus</persName> a fait, que il doit estre mis d’une part tant que
+                  reson en soit faite aussi conme je <app>
+                     <lem wit="#V3 #B #X2">vous</lem>
+                     <rdg wit="#G" />
+                  </app> avoie hui dit.</said><said rendition="dialogue" aloud="true" direct="true">Sire, distrent elles, et nous ne cuidons pas que <persName key="Leus">Leus</persName> ait fait chose dont il doie blasme recevoir.</said><said rendition="dialogue" aloud="true" direct="true">Par mon chief, dist <rs type="person" key="Cassidorus">li emperieres</rs>, je ne cuit mie, se il <app>
+                     <lem wit="#V3 #G #X2">avoit</lem>
+                     <rdg wit="#B">l’a.</rdg>
+                  </app> fet <app>
+                     <lem wit="#V3 #G #X2">chose</lem>
+                     <rdg wit="#B" />
+                  </app>
+                  <app>
+                     <lem wit="#V3 #G">qui bonne ne fust</lem>
+                     <rdg wit="#B #X2" />
+                  </app>, que je n’en feusse aussi courrouciez conme nule de vous seroit. Mes vous
+                  savez bien qu’il couvient tenir usage de pais.</said> Atant se dreça <rs type="person" key="Cassidorus">li empereres</rs> pource que il ne volt mie que <app>
+                  <lem wit="#V3 #G">elles</lem>
+                  <rdg wit="#B #X2" />
+               </app> le tenissent plus a plait de ceste chose. <app>
+                  <lem wit="#V3 #G #X2">Si</lem>
+                  <rdg wit="#B">Si en</rdg>
+               </app> prist l’une a une main <app>
+                  <lem wit="#V3 #G">et l’autre a l’autre</lem>
+                  <rdg wit="#B #X2" />
+               </app> et s’en vint aus querolles et mist painne a ce que il et ses <num>ii</num>
+               filles deissent <app>
+                  <lem wit="#V3 #G"><num>i</num></lem>
+                  <rdg wit="#B #X2">cest</rdg>
+               </app> rondel : <seg ana="chanson">
+                  <lg>
+                     <l>Moult vaut miex amener</l>
+                     <l>Joie que estre trop <app>
+                           <lem wit="#V3 #G">sus penser.</lem>
+                           <rdg wit="#B #X2">souplet</rdg>
+                        </app></l>
+                  </lg></seg></p><p n="P591"><c ana="lettrine2">Q</c>uant <rs type="person" key="Cassidorus">li
+                  emperieres</rs> et ses <num>ii</num> filles orent leur chançon finee, si i en ot
+               moult qui puis se penerent de chançons dire et de joie fere, et meismement <rs type="person" key="Fastige">l’empereris</rs> fu moult courte tenue de chanter,
+               ainz ne se volt fere tenir ne a folle ne a nice, car ele <app>
+                  <lem wit="#V3 #G #X2">pria</lem>
+                  <rdg wit="#B">p. a</rdg>
+               </app> ses <num>ii</num>
+               <app>
+                  <lem wit="#V3 #G #X2">autres</lem>
+                  <rdg wit="#B" />
+               </app> filles, qui furent fames aus <app>
+                  <lem wit="#V3 #G #X2"><num>ii</num></lem>
+                  <rdg wit="#B" />
+               </app> damoisiaus de <placeName key="Rome">Rome</placeName> dont ele estoit mere, que
+               elles deissent ceste chançon  : <seg ana="chanson">
+                  <lg>
+                     <l>Ne se doit nuls desconforter</l>
+                     <l>Qui a vraie amour s’atent.</l>
+                     <l>Rondel, je te vueil noter,</l>
+                     <l>D’autre chançon que raconter,</l>
+                     <l>Conment amours veulent<app>
+                           <lem wit="#V3 #B #X2">monter</lem>
+                           <rdg wit="#G">moter</rdg>
+                        </app> en haut touz</l>
+                     <l>Ceus <app>
+                           <lem wit="#V3 #G #X2">qui sont</lem>
+                           <rdg wit="#B" />
+                        </app> de leur couvent.</l>
+                     <l>Ne se doit nuls des<app>
+                           <lem wit="#V3 #B #X2">conforter</lem>
+                           <rdg wit="#G">conter</rdg>
+                        </app></l>
+                     <l><app>
+                           <lem wit="#V3 #G #X2">Qui a vraie amour s’atent</lem>
+                           <rdg wit="#B">etcetera</rdg>
+                        </app><note type="notecritique"><hi rend="italique" />: Sur la teneur de ces rondeaux,
+                           voir la n. suivante, au §592.</note>.</l>
+                  </lg></seg>
+            </p><note type="apparat">Rubrique + enluminure + initiale ornée B : "Ensi comme Mirus fist
+               la bataille en Constantinoble contre Malcuidant."</note><p n="P172"><c ana="lettrine 2">Q</c>uant <rs type="person" key="Melode">la <app>
+                     <lem wit="#V2 #G #X2">damoisele</lem>
+                     <rdg wit="#B">pucele</rdg>
+                  </app></rs> oÿ celui <app>
+                  <lem wit="#V2 #G #X2">en tele maniere</lem>
+                  <rdg wit="#B">si faitement</rdg>
+               </app> parler, si pensa aus messages qui <app>
+                  <lem wit="#V2 #G #X2">par lui <app>
+                        <lem wit="#G #X2">vindrent</lem>
+                        <rdg wit="#V2">vind|drent</rdg>
+                     </app>, qui bien estoient <num>x</num>
+                     <app>
+                        <lem wit="#V2 #X2">ou plus</lem>
+                        <rdg wit="#G" />
+                     </app></lem>
+                  <rdg wit="#B">la estoient, mais plus de <num>x</num> estoient</rdg>
+               </app>. Si fu aussi comme toute seure que <app>
+                  <lem wit="#V2 #G #X2">ce n’estoient nulz de ceulz</lem>
+                  <rdg wit="#B">nul de ceuls n’estoient</rdg>
+               </app>. Et <app>
+                  <lem wit="#B #G #X2">nonpourquant</lem>
+                  <rdg wit="#V2">nonpourq›u‹[uan]t</rdg>
+               </app> les atendoit ele de jour en jour et les fesoit espier par <app>
+                  <lem wit="#V2 #G #X2">les chemins</lem>
+                  <rdg wit="#B">le chemin</rdg>
+               </app> ou il devoient passer, que pour ce ne lessassent mie a venir par <app>
+                  <lem wit="#V2 #G #X2">ileuc pour cause de <rs type="person" key="Cerchus">son
+                        frere</rs> se il avoit esté occis</lem>
+                  <rdg wit="#B">li que ses freres avoit esté mors</rdg>
+               </app> en l’aguet, car il l’avoient fet sus leur droit. <said aloud="true" direct="true">
+                  <app>
+                     <lem wit="#V2 #G #X2">Amis</lem>
+                     <rdg wit="#B">Si dist la pucele</rdg>
+                  </app>, dist <rs type="person" key="Melode">la pucele</rs>
+                  <app>
+                     <lem wit="#V2 #G #X2">a celi</lem>
+                     <rdg wit="#G" />
+                  </app>, dites <app>
+                     <lem wit="#V2 #G #X2">a</lem>
+                     <rdg wit="#B" />
+                  </app> mon bon ami <persName key="Ydoine">Ydoine</persName> qu’il m’envoit ce
+                  qu’il voudra, et je ferai <app>
+                     <lem wit="#V2 #G #X2">pour eulz</lem>
+                     <rdg wit="#B">d’euls</rdg>
+                  </app> bonnement leur requeste.</said> Dont dist cilz : <said rendition="dialogue" aloud="true" direct="true">Dont les atendez a <app>
+                     <lem wit="#V2 #G #X2">demain</lem>
+                     <rdg wit="#B">demain au soir que il mouveront de nous</rdg>
+                  </app> bien tart et <pb n="164" /> aiez <rs type="person" key="PortierGonfort">le
+                     portier</rs> tel <app>
+                     <lem wit="#V2 #G">atourné</lem>
+                     <rdg wit="#B #X2" />
+                  </app> que il puissent ceenz entrer sanz <app>
+                     <lem wit="#V2 #G #X2">destourbier</lem>
+                     <rdg wit="#B">debat</rdg>
+                  </app>, et nulz fors que vous ne soit sages d’eulz.</said><said rendition="dialogue" aloud="true" direct="true">Bien en ferai la besoingne, dist
+                  ele.</said> Dont li a <app>
+                  <lem wit="#V2 #B #X2">chargié</lem>
+                  <rdg wit="#G">chargiés</rdg>
+               </app>
+               <num>ii</num> barilz de vin et pain blanc de fourment et <num>iiii</num> pastez de
+               chapons et autres viandes assez et <app>
+                  <lem wit="#V2 #G #X2">leur manda</lem>
+                  <rdg wit="#B">li dist</rdg>
+               </app> que, <said aloud="true" direct="false">se il avoient mestier de chose que ele
+                  eust tant qu’il fussent <app>
+                     <lem wit="#V2 #G #X2">en cest paÿs</lem>
+                     <rdg wit="#B">chiez lui</rdg>
+                  </app>, qu’il <app>
+                     <lem wit="#V2 #G #X2">renvoiassent</lem>
+                     <rdg wit="#B">en venist</rdg>
+                  </app><note type="notecritique"><hi rend="italique">renvoiassent</hi>: Le verbe
+                        <hi rend="italique">renvoier</hi> est employé au sens figuré de ’recourir à
+                     qn.’. <hi rend="italique">B</hi> donne peut-être une <hi rend="italique">lectio
+                        facilior</hi>.</note> a li</said>. <said aloud="true" direct="true">Damoisele, dist cil, volentiers.</said> Adont <app>
+                  <lem wit="#V2 #G #X2">se mist</lem>
+                  <rdg wit="#B">s’est cis (<hi rend="italique">sic</hi>) mis</rdg>
+               </app> au retour et ne fina si vint a <rs type="place" key="ErmitageVulgue">son
+                  hermitage</rs>. Il fu tart <app>
+                  <lem wit="#V2 #G #X2">ainçois que il y venist</lem>
+                  <rdg wit="#B">quant il y fu venuz</rdg>
+               </app>. Et quant li dui compaignon <app>
+                  <lem wit="#V2 #G #X2">le virent revenir</lem>
+                  <rdg wit="#B">l’ont veu</rdg>
+               </app>, si en furent moult lié et moult joiant. <note type="apparat">Nouveau § <hi rend="italique">B</hi></note><app>
+                  <lem wit="#V2 #G #X2">Il li</lem>
+                  <rdg wit="#B">Lors</rdg>
+               </app> enquistrent <said aloud="true" direct="false">comment il avoit
+                  besoignié</said>, et cil leur a compté <said aloud="true" direct="false">tout en
+                  autel maniere comme <rs type="person" key="Melode">la damoisele</rs> leur avoit <app>
+                     <lem wit="#V2 #G #X2">mandé</lem>
+                     <rdg wit="#B">m.par lui</rdg>
+                  </app></said>. Dont furent joiant et si en ont Dieu loé. Ceste nouvele ont <app>
+                  <lem wit="#V2 #B #X2">contee</lem>
+                  <rdg wit="#G">conté</rdg>
+               </app> au <rs type="person" key="Ydoine">viel hermite</rs>, qui <app>
+                  <lem wit="#R">moult en fist grant joie. Meismes dou vin et de la viande que ele <app>
+                        <lem source="#éd.">li</lem>
+                        <rdg wit="#R">l<unclear reason="faded">...</unclear></rdg>
+                     </app> avoit envoiiet fisent il moult</lem>
+                  <rdg wit="#V2 #B #G #X2"><app>
+                        <lem wit="#V2 #G #X2">moult en fu joianz et</lem>
+                        <rdg wit="#B" />
+                     </app> moult en fist</rdg>
+               </app> grant joie, <app>
+                  <lem source="#éd.">car il en avoient grant mestier. Dont s'apresterent de
+                     souper,</lem>
+                  <rdg wit="#B #R">car bien en avoient mestier. Dont se sont apresté de souper</rdg>
+                  <rdg wit="#V2 #G #X2">Dont s'apresterent de souper, car il en avoient grant
+                     mestier</rdg>
+               </app><note type="notecritique"><hi rend="italique">moult en fist grant joie...
+                     mestier</hi>: Le contrôle sur <hi rend="italique">R</hi> permet de rétablir la
+                  portion omise dans le reste de la tradition en raison d'un saut du même au même
+                  sur <hi rend="italique">joie</hi> (à hauteur donc de l'ancêtre de <hi rend="italique">BGV<hi rend="exp">2</hi>X<hi rend="exp">2</hi></hi>). L'ancêtre
+                  de <hi rend="italique">V<hi rend="exp">2</hi>GX<hi rend="exp">2</hi></hi> a tenté
+                  de sauver le sens en inversant deux constituants; nous rétablissons l'ordre
+                  d'après <hi rend="italique">B</hi> et <hi rend="italique">R</hi>, en suivant la
+                  graphie de <hi rend="italique">V<hi rend="exp">2</hi></hi> (d'où la présentation
+                  des variantes en deux temps). Sur ce lieu, cf. aussi S. Lecomte, «La tradition
+                  manuscrite du <hi rend="italique">Roman de Pelyarmenus</hi>», art. cit.</note>,
+               mais onques li <app>
+                  <lem wit="#V2 #G #X2">dui hermite</lem>
+                  <rdg wit="#B">viex preudons ne li jones</rdg>
+               </app> ne voudrent boivre ne mengier de viande qu’il eust aportee, car <app>
+                  <lem wit="#V2 #G #X2">onques</lem>
+                  <rdg wit="#B">il o.</rdg>
+               </app> en nul temps ne menjoient que une foiz le jour, et ce estoit pain et yaue <app>
+                  <lem wit="#V2 #G">tant seulement</lem>
+                  <rdg wit="#B" />
+                  <rdg wit="#X2">s.</rdg>
+               </app>.</p></div><div><p>la ou vous avriez honte nous n’i <app>
+                  <lem source="éd.">avrienz</lem>
+                  <rdg wit="#V2 #G">avriez</rdg>
+                  <rdg wit="#B">ariez</rdg>
+                  <rdg wit="#X2">avrions</rdg>
+               </app> point d’ouneur.</p></div></body></text></TEI>
