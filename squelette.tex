@@ -9,6 +9,7 @@
 \usepackage[tight]{shorttoc}
 \usepackage{etoolbox}
 
+% Leave room in the table of contents for the page number.
 \makeatletter
 \renewcommand{\@tocrmarg}{3em}
 \makeatother
@@ -23,6 +24,7 @@
   BoldItalicFont=LinLibertine_RBI
 ]{LinLibertine} 
 
+% Bold small capitals. The current setup does not call this, possibly obsolete or irrelevant to this edition.
 \newcommand{\bsc}{\bfseries  \scshape{}}
 \usepackage{graphicx}    
 \usepackage{microtype}
@@ -32,6 +34,7 @@
 
 \usepackage{lettrine}
         
+% Set the paper size, turn on crop marks. The book page is smaller. The text block used for the edition is set later by \newgeometry.
 \usepackage[xetex,a4paper,layoutwidth=140mm,layoutheight=223mm,layouthoffset=35mm,layoutvoffset=37mm,showcrop,inner=21mm,outer=30mm,top=33.6mm,bottom=40mm,textheight=153mm,textwidth=95mm,headsep=3mm]{geometry}
 
 
@@ -48,9 +51,18 @@
 \definecolor{block-gray}{gray}{0.85}
 \newtcolorbox{blockquote}{colback=block-gray,grow to right by=-1mm,grow to left by=-1mm,boxrule=0pt,boxsep=0pt,breakable}
 
+% Closing bracket once used after a supplied reading. The current volume does not call this.
 \newcommand{\tehcorc}{{\fontfamily{Times New Roman}\selectfont{\footnotesize{]\,}}}}
 
+% Critical notes
 
+% The printed notes use two series. 
+% Series A is the rejected-reading apparatus.
+% Series B is the variant apparatus. The explanatory notes in the source, marked type="notecritique", are also sent to series B.
+% The current volume contains no C notes; \footnoteC would be produced only for a `note` with `@resp="editor"`'.
+% The stylesheet writes the lemma, the witnesses, and the ] into the note,
+% and leaves the reledmac lemma empty. An empty separator stops reledmac
+% from printing a second bracket. Series C is left configured the same way.
 \Xlemmaseparator[A]{}
 \Xlemmaseparator[B]{}
 \Xlemmaseparator[C]{}
@@ -59,51 +71,64 @@
 \Xafterlemmaseparator[B]{0em}
 \Xafterlemmaseparator[C]{0em}
 
-% One interword space after each line number. The empty lemma separator
-% would otherwise insert 1em here, so that skip is cleared below.
+% One interword space after the line number, so the number stays attached
+% to its entry. \fontdimen2 is the current font's word space; plus and minus
+% let that space stretch and shrink with the rest of the apparatus line.
+
 \Xafternumber[A]{\fontdimen2\font plus \fontdimen3\font minus \fontdimen4\font}
 \Xafternumber[B]{\fontdimen2\font plus \fontdimen3\font minus \fontdimen4\font}
-\Xafternumber[C]{0em}
+\Xafternumber[C]{\fontdimen2\font plus \fontdimen3\font minus \fontdimen4\font}
 
+% With an empty lemma separator, reledmac inserts this skip after the number.
+% Its default is 1em, which would widen the single space set above.
 \Xinplaceoflemmaseparator[A]{0pt}
 \Xinplaceoflemmaseparator[B]{0pt}
+\Xinplaceoflemmaseparator[C]{0pt}
 
+% Keep a line number on the same line as the note that follows it.
 \Xnonbreakableafternumber[A]
 \Xnonbreakableafternumber[B]
 \Xnonbreakableafternumber[C]
 
-
+% Map the plain TeX bold switch to \textbf.
 \renewcommand{\bf}{\textbf}
-        
 
 %\footparagraph{A}
 %\footparagraph{B}
 %\footparagraph{C}
 
+% Series A is the rejected-reading apparatus and series B the variant
+% apparatus. Both are set as running paragraphs. Series C stays in the
+% default note arrangement.
 \Xarrangement[A]{paragraph}
 \Xarrangement[B]{paragraph}
 
-%numéros de ligne en gras dans les notes
+% Line numbers in the apparatus are bold.
 %\renewcommand{\notenumfont}{\bfseries\footnotesize}
 \Xnotenumfont[A]{\bfseries}
 \Xnotenumfont[B]{\bfseries}
 
+% Paragraph notes estimate their height from their width. The default
+% factor of 64 is too small for these notes. 80, with the raised insert
+% counts, reserves enough room and avoids overfull boxes.
+% 1500 leaves no overfull box, but uses too many pages; 1300 is nearly enough.
 \renewcommand{\footfudgefiddle}{80}
 %\count\Afootins=1250
 %\count\Bfootins=1250
 %\count\Cfootins=1250
-
-%1500 -> trop de pages mais plus de overfull \vbox ! 1300 = presque assez.
 \count\Afootins=1360
 \count\Bfootins=1360
 \count\Cfootins=1360
 
+% Bold heading at the start of each apparatus layer, repeated on every page.
 \Xtxtbeforenotes[A]{\textbf{Leç. rej.} }
 \Xtxtbeforenotes[B]{\textbf{Var.} }
 
-% Print a line number only for the first note on that line, and replace
-% later numbers on the same line with a semicolon. An empty paragraph
+% Print a line number only on the first note of that line. Later notes on
+% the same line print a semicolon instead. The semicolon already contains
+% its own spaces, so the skips around it are zero. An empty paragraph
 % separator keeps a new line from adding a second mark before its number.
+% Those skips would otherwise copy the line-number spacing set below.
 \Xnumberonlyfirstinline[A]
 \Xnumberonlyfirstinline[B]
 \Xsymlinenum[A]{ ; }
@@ -115,9 +140,11 @@
 \Xaftersymlinenum[A]{0pt}
 \Xaftersymlinenum[B]{0pt}
 
-% Three interword spaces before a later line number, and none before the
-% first entry of an apparatus paragraph. The gap before that number is
-% then only this spacing, because notes no longer add their own skip.
+% Three interword spaces before each later line number, and one after it.
+% The space after the note is cleared so that the gap before the next
+% number is only those three spaces. The first entry of an apparatus
+% paragraph gets no leading spaces: reledmac clears prevline when line
+% numbers restart, and that name is still undefined for the first note.
 \Xafternote[A]{0pt}
 \Xafternote[B]{0pt}
 \Xbeforenumber[A]{3\fontdimen2\font plus 3\fontdimen3\font minus 3\fontdimen4\font}
@@ -129,15 +156,18 @@
 }
 \makeatother
 
-
+% Extra space between the text and each apparatus block.
 \addtolength{\skip\Afootins}{1.5mm}
 \addtolength{\skip\Bfootins}{1.5mm}
 \addtolength{\skip\Cfootins}{1.5mm}
 
+% French quote commands and the degree sign. The stylesheet now writes
+% the quote characters directly.
 \newcommand{\og}{«}
 \newcommand{\fg}{»}
 \newcommand{\degres}{°}
 
+% Some packages call \frakfamily. This edition has no fraktur face.
 \newcommand{\frakfamily}{}
 
 %pour l'affichage des ref pages dans les index
@@ -238,6 +268,7 @@
 
 
 \makeatother
+% Use \emph so a second italic inside an italic passage switches back to roman.
 \renewcommand{\textit}[1]{\emph{#1}}
 
 \renewcommand{\contentsname}{Table des matières}
@@ -247,9 +278,12 @@
 %En fait, une meilleure idée serait de donner de l'elasticité au blanc qu'on met derrière un titre du niveau des expositions....
 
 
+% A p with a tilde. The current volume does not call this.
 \newcommand{\per}{\setbox0\hbox{p}%
   \rlap{\hbox to \wd0{\raisebox{-3 mm}{\~}\hss}}\box0}
 
+% Start a new paragraph. The stylesheet uses this before a later speech
+% in the same exchange, which then begins with a dash.
 \def\Fpar{\hfil\vadjust{\vskip\parskip}\break\indent}
 
 %\numberpstarttrue
@@ -402,12 +436,15 @@
 \hyphenation{des-hon-neur res-pont res-pon-ce a-prin-drent vien-nent onc-ques o-rent cho-ses fem-mes fem-me bes-te gran-des e-thi-mo-lo-gies tien-nent toute-voies Joa-chim Pau-lus Ora-cius Salus-tius des-soubz jus-ques Rom-me amon-nes-te-ment Mittel-hoch-deutsche Bayer-ische pe-rilz res-pon-di-rent Pe-re-gri-nus gas-tees trans-mu-ta-cions res-jouïs-sons res-pon-di dient biau biaux biaus res-pon-de res-pon-du GAHOM res-train-dre res-pon-doit}
 
 
+% Allow looser lines rather than overfull boxes.
 \sloppy
 
+% Line numbers restart on each page, in the inner margin. Side notes sit outside.
 \lineation{page}
         \linenummargin{inner} 
 \sidenotemargin{outer} 
- 
+
+% Running head: page number outside, section title in small capitals.
 \makepagestyle{ERCPol}
 \makeoddhead{ERCPol}{\textsc{\footnotesize \leftmark}\hfill}{}{\thepage}
 \makeevenhead{ERCPol}{\thepage}{}{\hfill\textsc{\footnotesize \rightmark}}
@@ -417,9 +454,10 @@
 
 %\setcounter{page}{7}
 
+% Text block of the edition. This replaces the proof geometry loaded above.
 \newgeometry{layoutwidth=155 mm,layoutheight=235mm,layouthoffset=27.5mm,layoutvoffset=31mm,inner=21.5mm,outer=21.5mm,bottom=22.5mm}
 
-
+% Tighten the space before a contents entry, and drop the space between list items.
 \begingroup
 \makeatletter
 \patchcmd{\l@section}{%
@@ -432,10 +470,12 @@
 %\shorttoc{\thispagestyle{empty}\hfill \textsc{Sommaire}\hfill}{-1}
 \endgroup
 
+% The edition starts on a right-hand page, with no running head.
 \movetooddpage[\thispagestyle{empty}]
 
 \input{volume.tex}
 
+% Full table of contents, including the starred sections.
 \clearpage
 \tableofcontents*
 \pagestyle{ERCPol}
