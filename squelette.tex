@@ -125,20 +125,54 @@
 \Xtxtbeforenotes[B]{\textbf{Var.} }
 
 % Print a line number only on the first note of that line. Later notes on
-% the same line print a semicolon instead. The semicolon already contains
-% its own spaces, so the skips around it are zero. An empty paragraph
+% the same line print a semicolon instead. A kern of one word space comes
+% before the semicolon, and a normal space comes after it, so a line can
+% break only after the semicolon. The kern is as wide as a space, and TeX
+% does not break at a kern. French punctuation is switched off for this
+% mark; otherwise it would add its thin kern before ;. An empty paragraph
 % separator keeps a new line from adding a second mark before its number.
-% Those skips would otherwise copy the line-number spacing set below.
+\DeclareRobustCommand{\apparatussemicolon}{%
+  \kern\fontdimen2\font
+  \NoAutoSpacing
+  ;%
+  \AutoSpacing
+  \ %
+}
 \Xnumberonlyfirstinline[A]
 \Xnumberonlyfirstinline[B]
-\Xsymlinenum[A]{ ; }
-\Xsymlinenum[B]{ ; }
+\Xsymlinenum[A]{\apparatussemicolon}
+\Xsymlinenum[B]{\apparatussemicolon}
 \Xparafootsep[A]{}
 \Xparafootsep[B]{}
 \Xbeforesymlinenum[A]{0pt}
 \Xbeforesymlinenum[B]{0pt}
 \Xaftersymlinenum[A]{0pt}
 \Xaftersymlinenum[B]{0pt}
+\makeatletter
+% Each paragraph note ends with \penalty-10, and reledmac also inserts the
+% zero skips above. Those are break points in front of the kern, so a line
+% could start with the semicolon. \Afootfmt and \Bfootfmt are copies made
+% by \Xarrangement, so they are rebound after \parafootfmt is changed.
+% The zero skip after each note is removed, and the zero skips around the
+% mark are not printed.
+\renewcommand{\parafootfmt}[4]{%
+  \Xstorelineinfo{#1}{#4}%
+  \Xinsertparafootsep{#4}%
+  \ledsetnormalparstuff@common%
+  \print@Xcomponents{#1}{#2}{#3}{#4}%
+}
+\let\Afootfmt\parafootfmt
+\let\Bfootfmt\parafootfmt
+\let\apparatus@Xunvxh\Xunvxh
+\renewcommand{\Xunvxh}[2]{%
+  \apparatus@Xunvxh{#1}{#2}%
+  \unskip
+}
+\renewcommand{\printsymlinefootnotearea}[1]{%
+  \csuse{Xnotenumfont@#1}%
+  \csuse{Xsymlinenum@#1}%
+}
+\makeatother
 
 % Three interword spaces before each later line number, and one after it.
 % The space after the note is cleared so that the gap before the next
