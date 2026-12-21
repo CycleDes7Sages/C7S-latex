@@ -9,6 +9,8 @@
 # One-line lemmas that cross a page are pushed onto the next page.
 #   ./makeVolume.sh [--lempush|--no-lempush] [source.xml]
 # --lempush is the default. --no-lempush runs the ordinary four XeLaTeX passes.
+# Development fixture (lowered index thresholds, a few pages):
+#   ./makeVolume.sh --no-lempush fixtures/pelyarmenus-dev.xml
 #
 # The stylesheets are XSLT 2.0, so this uses Saxon-HE (Java).
 # oXygen's Saxon-HE is picked up automatically. Override with SAXON_JAR=/path/to/Saxon-HE.jar
@@ -123,13 +125,15 @@ saxon_classpath() {
 
 run_xslt() {
   local input=$1 stylesheet=$2 output=$3
+  # Remaining arguments are Saxon stylesheet parameters, such as index thresholds.
+  shift 3
   echo "==> $stylesheet"
   echo "    $input -> $output"
   if [[ "$SAXON" == CMD:* ]]; then
-    "${SAXON#CMD:}" -s:"$input" -xsl:"$stylesheet" -o:"$output"
+    "${SAXON#CMD:}" -s:"$input" -xsl:"$stylesheet" -o:"$output" "$@"
   else
     java -Xmx2g -cp "$(saxon_classpath "$SAXON")" net.sf.saxon.Transform \
-      -s:"$input" -xsl:"$stylesheet" -o:"$output"
+      -s:"$input" -xsl:"$stylesheet" -o:"$output" "$@"
   fi
 }
 
@@ -140,8 +144,20 @@ PDF="${STEM}.$(date +%Y-%m-%d).pdf"
 echo "Saxon: $SAXON"
 echo "Source: $SOURCE"
 
+# The short fixture never reaches the default frequency of 40, so lower the
+# thresholds and keep both index paths testable.
+SEUIL_PERSONNES=40
+SEUIL_LIEUX=40
+if [[ "$(basename "$SOURCE")" == "pelyarmenus-dev.xml" ]]; then
+  SEUIL_PERSONNES=2
+  SEUIL_LIEUX=2
+  echo "Index thresholds: 2 (development fixture)"
+fi
+
 run_xslt "$SOURCE" convertQuotes.xsl "$QUOTED"
-run_xslt "$QUOTED" toSimple.xsl simple.xml
+run_xslt "$QUOTED" toSimple.xsl simple.xml \
+  "seuilPersonnesFrequentes=${SEUIL_PERSONNES}" \
+  "seuilLieuxFrequents=${SEUIL_LIEUX}"
 run_xslt simple.xml simpleToLatex.xsl "$BODY"
 
 run_xelatex() {

@@ -6,6 +6,16 @@
 
 Run the whole pipeline with `./makeVolume.sh`. It uses Saxon-HE (oXygen's copy, or the jar in `SAXON_JAR`) for the XSLT 2.0 steps, then XeLaTeX.
 
+## Development build
+
+The full volume is long to typeset. For development checks, build the short fixture instead:
+
+`./makeVolume.sh --no-lempush fixtures/pelyarmenus-dev.xml`
+
+That file is a few excerpts from the original document: the opening rubric and paragraphs, a later chapter with a Latin note, the V3 section, and the rondeaux, plus a nested editorial reading and a quoted margin note. 
+
+`makeVolume.sh` lowers the index thresholds to 2 for this source so both the every-occurrence and once-per-chapter index paths can appear. The fixture build overwrites `quoted.xml`, `simple.xml`, and `volume.tex`. CI still builds the full volume.
+
 ## GitHub Actions PDF build
 
 On GitHub (`CycleDes7Sages/C7S-latex`), the **Build Pelyarmenus PDF** workflow builds the volume in CI:
