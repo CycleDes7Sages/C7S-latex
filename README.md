@@ -51,7 +51,7 @@ This step rewrites the edition into a flatter TEI that the LaTeX step can follow
 * The lemma of each `app` stays in the text, marked as a span (`seg` of type `segApp`), and the readings are gathered into a note: lemma, then `]`, then each reading with its siglum. 
 * Lemmas witnessed by the base manuscripts V2 or V3 go to the variant apparatus (`place="footB"`). 
 * Other lemmas go to the correction apparatus **A** (`place="footA"`), and when a reading differs from the lemma the text is wrapped in square brackets. 
-* An empty reading is printed as italic *mq.* 
+* An empty reading is always printed as lower-case italic *mq* 
 * Sigla lose their `#`, and digits in them are set as superscripts. 
 * Page and column breaks become folio markers in the text (`[131]`, `[131b]`). 
 * Numbered paragraphs become margin section marks. 

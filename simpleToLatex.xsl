@@ -102,7 +102,7 @@
     <xsl:template match="tei:hi[@rend='ital']|tei:hi[@rend='italic']|tei:hi[@rend='italique']">
       <xsl:choose>
 	<xsl:when test="ancestor::tei:note">
-	  <xsl:text>\textit{</xsl:text><xsl:apply-templates/><xsl:text>}</xsl:text>
+	  <xsl:text>{\normalfont\textit{</xsl:text><xsl:apply-templates/><xsl:text>}}</xsl:text>
 	</xsl:when>
 	<xsl:otherwise>
 	  <xsl:text>\textit{ </xsl:text><xsl:apply-templates/><xsl:text>}</xsl:text>

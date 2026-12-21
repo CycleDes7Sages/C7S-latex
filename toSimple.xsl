@@ -635,7 +635,7 @@
     <xsl:for-each select="tei:rdg">
       <xsl:apply-templates mode="inRdg"/>
       <xsl:if test="not(node())">
-	<hi rend="ital"><xsl:text>mq. </xsl:text></hi>
+	<hi rend="ital"><xsl:text>mq </xsl:text></hi>
       </xsl:if>
       <xsl:text> </xsl:text>
       <xsl:copy-of select="atilf:ecrireManuscrits(@wit)"/>
@@ -649,7 +649,7 @@
 
   <xsl:template match="tei:supplied">
     <xsl:text>SUPPLIED[</xsl:text><seg type="segApp" xml:id="{generate-id()}"><xsl:apply-templates/></seg><xsl:text>]</xsl:text>
-    <note place="footA" target="{concat('#', generate-id())}"><xsl:apply-templates mode="texte"/><xsl:text> ] </xsl:text> mq. <xsl:copy-of select="atilf:ecrireManuscrits(V2)"/></note>
+    <note place="footA" target="{concat('#', generate-id())}"><xsl:apply-templates mode="texte"/><xsl:text> ] </xsl:text><hi rend="ital"><xsl:text>mq </xsl:text></hi><xsl:copy-of select="atilf:ecrireManuscrits(V2)"/></note>
   </xsl:template>
 
   
@@ -707,7 +707,7 @@
    <xsl:text> (</xsl:text>
    <xsl:for-each select="tei:rdg">
      <xsl:if test="not(text())">
-       <hi rend="ital"><xsl:text>mq. </xsl:text></hi>
+       <hi rend="ital"><xsl:text>mq </xsl:text></hi>
      </xsl:if>
      <xsl:apply-templates mode="inRdg"/>
      <xsl:text> </xsl:text>
